@@ -48,6 +48,11 @@ ml-cls-figs-allyears
 ml-nu-allyears
 ml-nu-figs-allyears
 ml-all-years
+ml-input-study
+ml-input-stage-a
+ml-input-stage-b
+ml-input-stage-c
+ml-input-decision
 ch-fit
 fit-why
 fit-observables

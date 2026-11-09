@@ -217,6 +217,26 @@ src: ./slides/ml-all-years.md
 ---
 
 ---
+src: ./slides/ml-input-study.md
+---
+
+---
+src: ./slides/ml-input-stage-a.md
+---
+
+---
+src: ./slides/ml-input-stage-b.md
+---
+
+---
+src: ./slides/ml-input-stage-c.md
+---
+
+---
+src: ./slides/ml-input-decision.md
+---
+
+---
 src: ./slides/ch-fit.md
 ---
 
