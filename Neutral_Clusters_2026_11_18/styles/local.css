@@ -1,0 +1,6 @@
+/* Neutral_Clusters_2026_11_18: long finding-style titles and table-plus-figure slides (internal note). */
+.st.pres h1 { font-size: 24px !important; line-height: 1.18 !important; }
+.st.pres.dense h1 { font-size: 22px !important; }
+.st.pres .st-sub { font-size: 12.5px; margin-bottom: 8px; }
+.st .st-cols { align-items: start; }
+.st .co { font-size: 12.5px; padding: 5px 10px; }
