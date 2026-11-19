@@ -401,3 +401,74 @@ New slides 105 (c20-nominal) and 106 (c20-mlinputs) at the end of the C20 full-r
 | 2, 3, 77, 78, 91, 92, 107, 109, 115, 116, 118 | summary, outline, decision-c20, decision-status, decisions table, c20-run, conclusions 1 and 3, status table, open items, provenance | Wording updated: C20 is the nominal (15c42f0); decisions table row 8 added; open items rewritten (ML reconversion and retraining, sub-GeV rule, launcher, spin check, five year/point cases, stale tests); provenance gains 15c42f0, 82736a3 and the clean-up (B20 run deleted on NERSC, records kept in fullrun/b20_run_record and plots-b20; previous nominal run kept; test folders removed). |
 
 Disagreement: the brief and the guide give capacity drops on v2 as 0 for data; stages-data.json gives 0.000113 per event (7 of 61,886 events). The slide shows 0.0001. Z_tautau v2 is 0.
+
+## 2026-11-19 (tenth version) — ML on the new inputs and related muon study, 131 slides
+
+New slides 107–117 (ML on the new inputs) and 118–119 (related: muon chambers and HPC link) between the C20 full-run section and the conclusions; former 107–118 are now 120–131 (cross-references updated: definition and mvis to slide 123, nongam-class to 130). Guide entries (docs/PROJECT_GUIDE.md, 2026-11-18): muon tag-and-probe (line 3014), "owner decisions for the ML step" (3024) through "classifier with summary globals (c20sum) ..." (3118). "ML" = tmp/ml_v2_inputs_20261118.
+
+### Figures
+
+| File | sha256[:16] |
+|---|---|
+| ml_loss.png | e55de3c2284f4cd1 |
+| ml_rho_parts.png | da02af499a2a7945 |
+| ml_types.png | 358fb3b53674308c |
+| muon_A_linked_1994_runblock.png | 5b9441d71a462a66 |
+| muon_B_nl2_1995_runblock.png | 6836f356befed602 |
+
+- ml_loss.png: V0 and C20 validation loss from ML/loss_diagnosis/v0.log, new.log (checkpoint names epoch=E_train=T_val=V; new.log ends at epoch 12); C20 best 0.4886 at epoch 15 and the c20sum values (epochs 4, 10, 13–21) from the guide c20sum entry.
+- ml_types.png: ML/rho_study/neutral_types/out/tables/rates_data_mc.csv (scope removed, year all: data_over_mc, rate_mc for marker area) and loss_attribution.csv (only:<type> contribution_to_total_acc_change × 100); rejected HCAL-only plotted at 0 (no only-group: never V0 tokens, neutral_types.csv frac_V0_token 0).
+- ml_rho_parts.png: ML/eval_c20sum/rho-parts/rho_parts.csv (rho_pur_at_ref_eff).
+- copied/muon_*.png: tmp/muon_tnp_20261118/out/plots/A_linked_1994_runblock.png, B_nl2_1995_runblock.png (copied unmodified).
+
+### Slide map
+
+| # | File | Source |
+|---|---|---|
+| 107 | ml-why | Guide entries "owner decisions for the ML step", "ML step started" (conversion 61534727 row counts), diagnosis entry (tokens per event, conversion tag, d0, std). |
+| 108 | ml-loss | Logs and guide as for ml_loss.png; logging artefact (867 vs 3 events per rank; 1.793; 0.035) from the diagnosis entry. |
+| 109 | ml-first | ML/eval_V0/all/summary.md and eval_c20/all/summary.md (accuracy, yields chi2, purities, efficiencies, AUCs, data/MC); compare.md (AUC, null, readout); V0b values from the guide. |
+| 110 | ml-where | ML/rho_study/out/rho_study.json (matching, groups); group shares and leak fractions as in the guide full-study entry (checked: matched 2,645,406, identical group 0.821 to 0.823). |
+| 111 | ml-parts | ML/rho_study/neutral_types/out/tables/rho_parts.csv, summary.json. |
+| 112 | ml-types | rates_data_mc.csv, loss_attribution.csv, neutral_types.csv; code-69 properties (99 %, 1.5 GeV, 34 % vs 10.5 %) from the guide entry. |
+| 113 | ml-candidates | candidates.csv rows energy/count removed_neutral_any cone10, energy cone20 emin0.3, energy coneall (no cone), conv_tagged_removed_tracks, selected_conversion_photons. |
+| 114 | ml-decisions | Guide decision and implementation entries (a2c9254, 56afa5c; closure 0 of 505,054; 144 channels, 98 conditions). |
+| 115 | ml-result | eval_c20sum/compare.md; eval_*/all/summary.md. |
+| 116 | ml-rhoparts | eval_c20sum/rho-parts/rho_parts.csv (wrong_rho_legs_minus_ref, rho_pur_at_ref_eff). |
+| 117 | ml-limits | Guide entries (launcher defect job 61542582; ssh loss job 61542634; resume 61543883); compare.md 1995 row. V0/V0b rhorho purity difference 0.629 − 0.603 = 0.026 (derived). |
+| 118 | rel-muon-link | tmp/muon_tnp_20261118/out/tables.md rows all, A\|p1\|c\|nominal linked and A\|old\|u\|nominal linked (1992); guide muon entry. |
+| 119 | rel-muon-chambers | tables.md rows all, B\|p1\|c\|nominal nl1/nl2/muid; D_tables.md inclusive_1p1p_mumu 1992 (1.1712 ± 0.0506; MC moved by muID and link 1.1633); guide (10,951 of 32,846). |
+| 2, 3, 122, 129, 131 | summary, outline, conclusion 3, open items, provenance | As above; provenance adds a2c9254, 56afa5c, jobs 61526762 and 61534727–61548134, run all-years-nominal-c20sum-20261118. |
+
+### Disagreements with the guide (tenth version)
+
+1. 1993 HPC link data/MC: guide 0.964 ± 0.005; tables.md 0.9639 ± 0.0055. The slide shows 0.964 ± 0.005 (table rounded). Consistent.
+2. C20 per-epoch validation loss: the local log copy ends at epoch 12 (training was running when copied); the full C20 curve is not in a local file. The figure shows epochs 0–12 plus the recorded best (0.4886, epoch 15).
+3. c20sum validation loss: only the values quoted in the guide (epochs 4, 10, 13–21) exist locally; no log copy.
+No other number differs from the guide.
+
+Space note (slide 131): the provenance row "V0 classes" (predictions on nocalib-default-20261114, joined by identity) was removed to fit; it is stated on slides 9 and 32. The two response subsets are merged into one row.
+
+## 2026-11-19 (eleventh version) — neutrino model on the c20sum inputs, 133 slides
+
+New slides 117 (ml-nu-setup) and 118 (ml-nu-result) at the end of "ML on the new inputs", before the limits slide (now 119); former 117–131 are now 119–133 (cross-references updated: definition and mvis to slide 125, nongam-class to 132, status table "slides 5–129", conclusion 3 "slides 107–119"). Guide entries (docs/PROJECT_GUIDE.md, 2026-11-19): "neutrino model on the c20sum inputs: preparation and training start" (line 3127) and "... result against the 2026-11-09 model" (3135). "NU" = tmp/ml_v2_inputs_20261118/eval_c20sum_nu.
+
+### Figures
+
+| File | sha256[:16] |
+|---|---|
+| ml_nu_branch.png | 169643e926dc5e62 |
+
+- ml_nu_branch.png: NU/compare.md, truth-channel table (channel_* rows, branch acc 2026-11-09 and new), drawn by `ml_nu_branch()`; the x axis starts at 0.64, so bar lengths are not proportional to accuracy.
+
+### Slide map
+
+| # | File | Source |
+|---|---|---|
+| 117 | ml-nu-setup | Guide 2026-11-19 entries only (no local training log): owner quote; reference jobs 61039586, 61050578, 61077292, 94 epochs (0 to 93), 0.2253 at epoch 90, v3 skim 136/82, old good-run rule; new: 144/98, config identical apart from paths (200 epochs, patience 20, top 10), job 61549776, 93 epochs, 0.2266 at epoch 92, prediction 61556327 (45 min; classifier epoch 18, neutrino epoch 92, ema true, label cls, samples 1, steps 10), evaluation CPU interactive 48 min, about 8.5 h for 200 epochs; EveNet-Align 6750f42. |
+| 118 | ml-nu-result | NU/compare.md: per-year table (branch acc, direction median/84 % per leg mode, row all) and truth-channel table; reading and caveats worded as in the guide result entry. |
+| 2, 3, 119, 124, 131, 133 | summary, outline, limits, conclusion 3, open items, provenance | Summary: inclusive branch accuracy 0.7381 to 0.7357. Limits/open items/conclusion 3: 93 of 200 epochs; open points full 200-epoch schedule, second seed, spin check, joint fit rerun (as listed by the coordinator from the guide). Provenance: EveNet-Align 6750f42; jobs 61549776, 61556327 (evaluation job ID not recorded in the guide). |
+
+### Disagreements with the guide (eleventh version)
+
+None: every number on slides 117–118 equals the guide entry and NU/compare.md (checked by data/checks.py, including the guide strings). Notes: the guide's "unchanged or marginally better on the ten target channels" covers mu mu, which moves 0.6947 to 0.6929 (−0.0018), and the per-year accuracy falls most in 1992 (0.7105 to 0.7019); both are shown in the tables, not reinterpreted. The evaluation job ID is not in the guide, so provenance names only the training and prediction jobs.

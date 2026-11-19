@@ -2,16 +2,16 @@
 class: st pres dense
 ---
 
-# Open items with C20 as the nominal: ML retraining, the converter rule, the launcher, the spin check, and measured problems
+# Open items with C20 as the nominal: ML classifier follow-up, neutrino model, launcher, spin check, and measured problems
 
-<div class="st-sub"><span class="tag open">open</span> as of 18 November, after jobs 61522592, 61523507 and 61523238 · numbers from this note</div>
+<div class="st-sub"><span class="tag open">open</span> as of 19 November, after jobs 61522592 to 61556327 · numbers from this note</div>
 
 <table class="sm">
 <thead><tr><th>Item</th><th>Size</th><th>Next step</th></tr></thead>
 <tbody>
-<tr class="hl"><td>ML reconversion and retraining</td><td>converters read v2; tokens about 5 to 3.8 per event</td><td>reconversion, prediction, retraining (no layout change)</td></tr>
-<tr class="hl"><td>Converter sub-GeV neutral rule on v2</td><td>removes 0.088–0.093 per event on v2</td><td>owner: keep, switch off or recheck</td></tr>
-<tr><td>Nominal launcher</td><td>not exercised inside an allocation</td><td>first nominal run</td></tr>
+<tr class="hl"><td>ML classifier with summary globals</td><td>one seed; three input changes together; 1995 AUC 0.528 vs 0.518; readout 5.52 vs 3.62</td><td>second seed, separation of the changes</td></tr>
+<tr class="hl"><td>Neutrino model</td><td>retrained, 93 of 200 epochs (time limit); one seed; reference comparison only</td><td>full 200-epoch schedule, second seed, spin check, joint fit rerun</td></tr>
+<tr><td>Nominal launcher</td><td>failed at its first step (container database error)</td><td>fix; fallback commands used</td></tr>
 <tr><td>Spin check</td><td>none; polarimeter vector not evaluated in the <LaTeX formula="\rho" /> pass</td><td>validation steps 4 and 6; joint fit rerun</td></tr>
 <tr><td>Year and point cases worse under C20</td><td>five cases, 5–13 units, not analysed (<LaTeX formula="p_{\rm rad}" /> 1994 explained)</td><td>bin-level look at each</td></tr>
 <tr><td>Stale tests</td><td><span class="id">check_exclusive_plot</span>, <span class="id">check_preselection_collection</span></td><td>update or retire</td></tr>
@@ -22,4 +22,4 @@ class: st pres dense
 </tbody>
 </table>
 
-<div class="st-source">Source: OBJECT_DEFINITION_PROPOSAL.md Section 6; T1_rate_status_origin.csv; M6_transfer.csv; R3_hemi_mass_datamc.csv; V2_summary_rate_all.csv; V4_classes.csv; out_cone S0, S4, S5; fullrun/report_c20; ml_v2_inputs_20261118/evidence; guide 2026-11-18 nominal entries.</div>
+<div class="st-source">Source: OBJECT_DEFINITION_PROPOSAL.md Section 6; T1_rate_status_origin.csv; M6_transfer.csv; R3_hemi_mass_datamc.csv; V2_summary_rate_all.csv; V4_classes.csv; out_cone S0, S4, S5; fullrun/report_c20; ml_v2_inputs_20261118 (evidence, eval_c20sum, eval_c20sum_nu); guide 2026-11-18 nominal and 2026-11-19 neutrino entries.</div>

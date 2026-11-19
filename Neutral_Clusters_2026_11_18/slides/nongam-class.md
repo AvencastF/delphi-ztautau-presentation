@@ -21,7 +21,7 @@ class: st pres
 <tr><td>Forward</td><td>58.9 %</td><td>53.9 %</td><td><LaTeX formula="1.093\pm0.013" /></td></tr>
 </tbody>
 </table>
-<div class="st-cap">Lepton-pair class (a dummy background bin): <LaTeX formula="0.983\pm0.019" />. Its own excess is a separate problem (slide 117).</div>
+<div class="st-cap">Lepton-pair class (a dummy background bin): <LaTeX formula="0.983\pm0.019" />. Its own excess is a separate problem (slide 132).</div>
 </div>
 </div>
 

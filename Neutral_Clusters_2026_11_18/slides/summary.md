@@ -22,7 +22,8 @@ class: st pres
 <tr><td>Variants</td><td>Dropping them fixes the mass; costs <LaTeX formula="\rho" /> with no selected photon and <LaTeX formula="K^0_L" /></td></tr>
 <tr><td>Cone scan</td><td>Keeping no-record neutrals within 20 deg of the lead (B20): mass 43.1/23, <LaTeX formula="\rho" /> part 0 shift <LaTeX formula="-0.032" /> GeV, <LaTeX formula="K^0_L" /> <LaTeX formula="-0.10" /> GeV</td></tr>
 <tr><td>Full run</td><td>B20 behind a switch (8eb8db5), closure exact; visible mass 70.7 to 43.7/23, <LaTeX formula="p_{\rm rad}/p_{\rm beam}" /> 186.8 to 58.2/40</td></tr>
-<tr><td>C20 nominal</td><td>Owner chose C20 and a single object list; run on all years: visible mass 70.7 to 34.6/23, data/MC 1.0084 unchanged; nominal since 15c42f0; ML retraining not done</td></tr>
+<tr><td>C20 nominal</td><td>Owner chose C20 and a single object list; run on all years: visible mass 70.7 to 34.6/23, data/MC 1.0084 unchanged; nominal since 15c42f0</td></tr>
+<tr><td>ML</td><td>Classifier retrained on C20 with four summary globals: data/MC AUC 0.5405 (V0) to 0.5267, <LaTeX formula="\rho" /> extra wrong legs 688 (C20) to 287; neutrino model retrained, branch-sign accuracy 0.7381 to 0.7357, target channels unchanged or marginally better; one seed</td></tr>
 </tbody>
 </table>
 

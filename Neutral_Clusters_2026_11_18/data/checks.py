@@ -571,6 +571,148 @@ fate = {s_: ml[s_]['matched']['removed_by_tau_analysis_per_event_by_v1_converter
 shows('c20-mlinputs', f"charged or other {fate['ztautau']['charged_or_other/token']:.2f} | {fate['data']['charged_or_other/token']:.2f}")
 shows('c20-mlinputs', f"neutral {fate['ztautau']['neutral/token']:.2f} | {fate['data']['neutral/token']:.2f}")
 
+
+# ---------------------------------------------------------------- ML on the new inputs (2026-11-18)
+MLD = Path('/Users/avencastmini/ZtautauLEP/tmp/ml_v2_inputs_20261118')
+import re as _re
+def _summ(model):
+    t = open(MLD / model / 'all/summary.md').read()
+    rows = {}
+    for l in t.splitlines():
+        c = [x.strip() for x in l.split('|')[1:-1]]
+        if len(c) == 12: rows[c[0]] = c
+        if len(c) == 4 and c[0] in ('Classic', 'ML'): rows[c[0]] = c
+    return rows
+SM = {m: _summ(m) for m in ['eval_V0', 'eval_c20', 'eval_c20sum']}
+for m, col in [('eval_V0', 0), ('eval_c20', 1), ('eval_c20sum', 2)]:
+    acc = SM[m]['ML'][1]; chi = SM[m]['ML'][3].split('/')[0]
+    for sl in (['ml-first'] if col < 2 else []) + ['ml-result']:
+        if not (sl == 'ml-first' and col == 2):
+            shows(sl, acc, (m, 'acc')); shows(sl, chi, (m, 'chi2'))
+    for ch in ['rhorho', 'pirho']:
+        shows('ml-result', SM[m][ch][4].split('±')[0], (m, ch, 'purity'))
+    shows('ml-result', f"{SM[m]['pipi'][2].split('±')[0]} / {SM[m]['pipi'][4].split('±')[0]}", (m, 'pipi'))
+    for ch in ['rhorho', 'pipi']:
+        r = SM[m][ch][11].replace('±', '\\pm'); shows('ml-result', r, (m, ch, 'data/mc'))
+for m in ['eval_V0', 'eval_c20']:
+    shows('ml-first', f"{SM[m]['rhorho'][4].split('±')[0]} / ", (m, 'rr'))
+    shows('ml-first', f"{SM[m]['erho'][4].split('±')[0]} / {SM[m]['murho'][4].split('±')[0]}", m)
+cmp_ = open(MLD / 'eval_c20sum/compare.md').read()
+allrow = [l for l in cmp_.splitlines() if l.startswith('| all | data |')][0].split('|')
+nullrow = [l for l in cmp_.splitlines() if l.startswith('| all | null |')][0].split('|')
+for k, v in enumerate(allrow[3:6]):
+    shows('ml-result', f'<td>{float(v):.4f}</td>', ('auc', k))
+for k, v in enumerate(allrow[6:9]):
+    shows('ml-result', f'<td>{float(v):.2f}</td>', ('readout', k))
+for k, v in enumerate(nullrow[3:6]):
+    shows('ml-result', f'<td>{float(v):.4f}</td>', ('null', k))
+per95 = [l for l in cmp_.splitlines() if l.startswith('| 1995 | data |')][0].split('|')
+shows('ml-limits', f'{float(per95[5]):.3f} against {float(per95[4]):.3f}')
+for cls, lab in [('Ztautau_rhorho', 'rhorho'), ('Ztautau_pirho', 'pirho'), ('Ztautau_others', 'others')]:
+    r = [l for l in cmp_.splitlines() if l.startswith(f'| {cls} |')][0].split('|')
+    shows('ml-result', '</td>'.join(f'<td>{x.strip()}' for x in r[2:5]) + '</td>', cls)
+rp = pd.read_csv(MLD / 'eval_c20sum/rho-parts/rho_parts.csv').set_index(['part', 'model'])
+for part in ['0', '1', '2', '3+', 'all']:
+    shows('ml-rhoparts', f"<td>{rp.loc[(part, 'C20'), 'wrong_rho_legs_minus_ref']:.0f}</td><td>{rp.loc[(part, 'new'), 'wrong_rho_legs_minus_ref']:.0f}</td>", part)
+shows('ml-rhoparts', f"{rp.loc[('1', 'new'), 'rho_pur_at_ref_eff']:.3f} against V0's {rp.loc[('1', 'V0'), 'rho_pur_at_ref_eff']:.3f}")
+NT = MLD / 'rho_study/neutral_types/out/tables'
+rpn = pd.read_csv(NT / 'rho_parts.csv').set_index('part')
+for part in ['0', '1', '2', '3+']:
+    q = rpn.loc[part]
+    shows('ml-parts', f"<td>{q.rho_pur_V0:.3f}</td><td>{q.rho_pur_new:.3f}</td><td>{q.rho_pur_new_at_V0_eff:.3f}</td><td>{100 * q.share_of_total_extra_wrong:.1f} %</td>", part)
+sj = json.load(open(NT / 'summary.json'))
+for part, v in sj['photon_part_shares_true_rho'].items():
+    shows('ml-parts', f'<td>{100 * v:.1f} %</td>', part)
+rt = pd.read_csv(NT / 'rates_data_mc.csv'); rt = rt[(rt.scope == 'removed') & (rt.year == 'all')].set_index('type')
+for ty in ['rejected_HCAL_only', 'C20_dropped_HCAL_only', 'C20_dropped_HPC', 'rejected_HPC_code69', 'rejected_HPC_code59', 'charged_conv_tagged']:
+    shows('ml-types', f"<td>{rt.loc[ty, 'rate_mc']:.3f}</td><td>{rt.loc[ty, 'rate_data']:.3f}</td><td>{rt.loc[ty, 'data_over_mc']:.2f}</td>", ty)
+nt = pd.read_csv(NT / 'neutral_types.csv').set_index(['type', 'sample'])
+if nt.loc[('rejected_HCAL_only', 'mc'), 'frac_V0_token'] != 0 or nt.loc[('rejected_HCAL_only', 'data'), 'frac_V0_token'] != 0:
+    fails.append('rejected HCAL-only were V0 tokens')
+la = pd.read_csv(NT / 'loss_attribution.csv').set_index('group')
+shows('ml-types', f"{la.loc['only:rejected_HPC_code69', 'acc_V0']:.3f} to {la.loc['only:rejected_HPC_code69', 'acc_new']:.3f}")
+cd = pd.read_csv(NT / 'candidates.csv').set_index('candidate')
+for cand in ['energy|removed_neutral_any|cone10|emin0.0', 'count|removed_neutral_any|cone10|emin0.0', 'energy|removed_neutral_any|cone20|emin0.3',
+             'energy|removed_neutral_any|coneall|emin0.0', 'count|conv_tagged_removed_tracks|all|0', 'count|selected_conversion_photons|all|0']:
+    q = cd.loc[cand]
+    g = lambda x: '0.000' if abs(x) < 0.0005 else f'+{x:.3f}'
+    shows('ml-candidates', f"<td>{100 * q.nonzero_mc:.1f} | {100 * q.nonzero_data:.1f} %</td><td>{q.mean_ratio_all:.3f}</td><td>{q.auc_data_vs_mc:.3f}</td><td>{g(q.gain_part0)}</td><td>{g(q.gain_part1)}</td><td>{g(q.gain_part2)}</td>", cand)
+rs = json.load(open(MLD / 'rho_study/out/rho_study.json'))
+if rs['matching']['matched'] != 2645406:
+    fails.append('rho study matched events')
+gi = rs['groups']['a_identical']
+shows('ml-where', f"{gi['acc_V0']:.3f} to {gi['acc_new']:.3f}")
+v0 = _val_losses_check = None
+import re as _r2
+for log, ep, val in [('v0.log', 12, '0.4462')]:
+    t = open(MLD / 'loss_diagnosis' / log, 'rb').read().decode('utf-8', 'replace')
+    if f'epoch={ep}_train=' not in t or f'_val={val}.ckpt' not in t:
+        fails.append(f'loss log {log}')
+# ---------------------------------------------------------------- neutrino model on the c20sum inputs (2026-11-19)
+NUC = open(MLD / 'eval_c20sum_nu/compare.md').read().splitlines()
+nuy = {c[0]: c for c in ([x.strip() for x in l.strip().strip('|').split('|')] for l in NUC if l.startswith('| ')) if len(c) == 13}
+nuch = {c[0]: c for c in ([x.strip() for x in l.strip().strip('|').split('|')] for l in NUC if l.startswith('| ')) if len(c) == 3}
+for yr, lab in [('all', 'All years'), ('1992', '1992'), ('1993', '1993'), ('1994', '1994'), ('1995', '1995')]:
+    shows('ml-nu-result', f'<td>{lab}</td><td>{nuy[yr][1]}</td><td>{nuy[yr][2]}</td>', yr)
+for k, leg in enumerate(['<LaTeX formula="e" /> leg', '<LaTeX formula="\\mu" /> leg', '<LaTeX formula="\\pi" /> leg',
+                         '<LaTeX formula="\\rho" /> leg', 'Other leg']):
+    shows('ml-nu-result', f'<td>{leg}</td><td>{nuy["all"][3 + 2 * k]}</td><td>{nuy["all"][4 + 2 * k]}</td>', leg)
+NUL = {'pipi': '\\pi\\pi', 'pirho': '\\pi\\rho', 'rhorho': '\\rho\\rho', 'erho': 'e\\rho', 'murho': '\\mu\\rho', 'epi': 'e\\pi',
+       'mupi': '\\mu\\pi', 'emu': 'e\\mu', 'ee': 'ee', 'mumu': '\\mu\\mu'}
+for ch, lx in NUL.items():
+    a, b = nuch[f'channel_{ch}'][1:]
+    shows('ml-nu-result', f'<td><LaTeX formula="{lx}" /></td><td>{a}</td><td>{b}</td>', ch)
+    if float(b) < float(a) and ch != 'mumu':
+        fails.append(f'neutrino target channel {ch} worse')
+for ch, lab in [('other_1p1p', 'Other 1p1p'), ('other_tau_tau', 'Other tau tau')]:
+    a, b = nuch[f'channel_{ch}'][1:]
+    shows('ml-nu-result', f'<td>{lab}</td><td>{a}</td><td>{b}</td>', ch)
+if nuch['inclusive'][1:] != nuy['all'][1:3]:
+    fails.append('neutrino inclusive row')
+shows('summary', f"branch-sign accuracy {nuy['all'][1]} to {nuy['all'][2]}")
+# training and job facts exist only in the guide: check each against the 2026-11-19 entries
+G = open('/Users/avencastmini/ZtautauLEP/docs/PROJECT_GUIDE.md').read()
+_g0 = G.index('### 2026-11-19: neutrino model on the c20sum inputs: preparation')
+_g1 = G.index('### 2026-11-19: neutrino model on the c20sum inputs: result')
+_g2 = G.find('\n#', _g1 + 5)
+GNU = G[_g0:_g2 if _g2 > 0 else None]   # the two 2026-11-19 neutrino entries
+for g in ['93 epochs, best val/loss 0.2266 at epoch 92', '94 epochs, 0.2253 at epoch 90', 'job 61039586', 'job 61549776',
+          'prediction job 61050578', 'Prediction job 61556327 (45 min; classifier epoch 18, neutrino epoch 92, ema true, label cls, samples 1, steps 10',
+          'evaluation job 61077292', 'Evaluation (CPU interactive, 48 min)', '200 epochs, patience 20, top 10 by val/loss',
+          '144 per-particle channels, 98 conditions', 'v3 skim, 136/82 channels, old good-run rule', '200 epochs need about 8.5 h',
+          '6750f42', 'epochs 0 to 93 of 200', 'please go ahead and prepare it, then run the GPU job']:
+    if g not in GNU:
+        fails.append(f'guide neutrino: {g}')
+for sl, txt in [('ml-nu-setup', '<td>94</td><td>93</td>'), ('ml-nu-setup', '0.2253 at epoch 90</td><td>0.2266 at epoch 92'),
+                ('ml-nu-setup', 'job 61039586'), ('ml-nu-setup', 'job 61549776'), ('ml-nu-setup', 'job 61050578'),
+                ('ml-nu-setup', 'job 61556327, 45 min; classifier epoch 18, neutrino epoch 92'), ('ml-nu-setup', 'job 61077292'),
+                ('ml-nu-setup', 'CPU interactive, 48 min'), ('ml-nu-setup', '200 epochs, patience 20, top 10 by val/loss'),
+                ('ml-nu-setup', '144 channels, 98 conditions'), ('ml-nu-setup', '136 per-particle channels, 82 conditions'),
+                ('ml-nu-setup', 'About 8.5 h'), ('ml-nu-setup', '6750f42'), ('ml-nu-setup', 'ema true, samples 1, steps 10'),
+                ('ml-limits', '93 of 200 epochs'), ('open-items', '93 of 200 epochs'), ('concl-remaining', '93 of 200 epochs'),
+                ('provenance', '6750f42'), ('provenance', '61549776, 61556327')]:
+    shows(sl, txt)
+
+# muon tag and probe (selection names contain '|', so split the line from the right)
+MT = open('/Users/avencastmini/ZtautauLEP/tmp/muon_tnp_20261118/out/tables.md').read().split('\n## ')
+nmu = 0
+for blk in MT[1:]:
+    yr = blk[:4]
+    for l in blk.splitlines():
+        if not l.startswith('| all |'):
+            continue
+        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        sel, qty, dat, mcv, rat = '|'.join(c[1:5]), c[5], c[6], c[7], c[8]
+        f = lambda x: float(x.split(' ')[0]); e = lambda x: float(x.split(' ')[-1])
+        if sel == 'A|p1|c|nominal' and qty == 'linked':
+            shows('rel-muon-link', f'<td>{f(dat):.3f}</td><td>{f(mcv):.3f}</td><td><LaTeX formula="{f(rat):.3f}\\pm{e(rat):.3f}" /></td>', yr); nmu += 1
+        if sel == 'A|old|u|nominal' and qty == 'linked' and yr == '1992':
+            shows('rel-muon-link', f'<td colspan="3">{f(rat):.3f}</td>', yr); nmu += 1
+        if sel == 'B|p1|c|nominal' and qty in ('nl1', 'nl2', 'muid'):
+            shows('rel-muon-chambers', f'<td>{f(rat):.3f}</td>', (yr, qty)); nmu += 1
+if nmu != 17:
+    fails.append(f'muon rows matched {nmu}')
+
 # ---------------------------------------------------------------- report numbers
 print(f'number checks: {len(fails)} failure(s)')
 for f in fails:

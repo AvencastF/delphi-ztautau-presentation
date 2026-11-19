@@ -649,9 +649,128 @@ def c20_copies():
         shutil.copyfile(RHOP / f, FIG / 'copied' / f'rhopass_{f}')
 
 
+# ------------------------------------------------------------------ 13. ML on the new inputs (2026-11-18)
+MLD = ROOT / 'tmp/ml_v2_inputs_20261118'
+MUON = ROOT / 'tmp/muon_tnp_20261118/out/plots'
+
+
+def _val_losses(log):
+    import re
+    t = re.sub(r'\x1b\[[0-9;]*m', '', open(log, 'rb').read().decode('utf-8', 'replace'))
+    d = {int(m.group(1)): float(m.group(2)) for m in re.finditer(r'epoch=(\d+)_train=[0-9.]+_val=([0-9.]+)\.ckpt', t)}
+    return sorted(d.items())
+
+
+# c20sum per-epoch validation loss as recorded in the guide entry
+# "classifier with summary globals (c20sum) ..." (epochs 4, 10 and 13-21; best 0.4673 at epoch 18)
+C20SUM_VAL = {4: 0.491, 10: 0.471, 13: 0.476, 14: 0.471, 15: 0.469, 16: 0.468, 17: 0.469, 18: 0.4673,
+              19: 0.4673, 20: 0.468, 21: 0.468}
+
+
+def ml_loss():
+    v0 = _val_losses(MLD / 'loss_diagnosis/v0.log')
+    c20 = _val_losses(MLD / 'loss_diagnosis/new.log')
+    fig, ax = plt.subplots(figsize=(11, 6.0))
+    ax.plot([e for e, _ in v0], [v for _, v in v0], 'o-', color='0.4', ms=6, lw=2, label='V0 (log, 30 epochs)')
+    ax.plot([e for e, _ in c20], [v for _, v in c20], 's-', color=C4[1], ms=7, lw=2, label='C20 (log, epochs 0-12 at the time)')
+    ax.plot([15], [0.4886], 's', color=C4[1], ms=11, mfc='white', mew=2, label='C20 best, epoch 15 (guide)')
+    e = sorted(C20SUM_VAL)
+    ax.plot(e, [C20SUM_VAL[k] for k in e], '^', color=C4[2], ms=9, label='C20 + summary globals (guide values)')
+    ax.set_xlabel('epoch')
+    ax.set_ylabel('validation loss')
+    ax.set_ylim(0.43, 0.62)
+    ax.legend(frameon=False, loc='upper right', fontsize=14)
+    ax.grid(alpha=.3)
+    save(fig, 'ml_loss.png')
+
+
+def ml_types():
+    t = pd.read_csv(MLD / 'rho_study/neutral_types/out/tables/rates_data_mc.csv')
+    t = t[(t.scope == 'removed') & (t.year == 'all')].set_index('type')
+    la = pd.read_csv(MLD / 'rho_study/neutral_types/out/tables/loss_attribution.csv').set_index('group')
+    types = [('rejected_HCAL_only', 'rejected HCAL-only'), ('C20_dropped_HCAL_only', 'C20-dropped HCAL-only'),
+             ('C20_dropped_HPC', 'C20-dropped HPC'), ('rejected_HPC_code69', 'rejected HPC, code 69'),
+             ('rejected_HPC_code59', 'rejected HPC, code 59'), ('rejected_HPC_code39_49', 'rejected HPC, codes 39/49'),
+             ('rejected_HPC_code_other', 'rejected HPC, other codes')]
+    fig, ax = plt.subplots(figsize=(11, 6.2))
+    for k, (ty, lab) in enumerate(types):
+        x = t.loc[ty, 'data_over_mc']
+        y = 100 * la.loc[f'only:{ty}', 'contribution_to_total_acc_change'] if f'only:{ty}' in la.index else 0.0
+        col = C4[1] if ty == 'rejected_HPC_code69' else (C4[3] if ty == 'rejected_HCAL_only' else C4[0])
+        ax.scatter([x], [y], s=1400 * t.loc[ty, 'rate_mc'] + 60, color=col, alpha=.85, edgecolor='k')
+        ax.annotate(lab, (x, y), textcoords='offset points', xytext=((-150 if ty == 'rejected_HCAL_only' else 10), 8 if k % 2 else -18), fontsize=13)
+    ax.axhline(0, color='k', lw=1)
+    ax.axvline(1, color='0.6', ls=':')
+    ax.set_xscale('log')
+    ax.set_xticks([0.7, 1, 1.5, 2, 4, 8], ['0.7', '1', '1.5', '2', '4', '8'])
+    ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+    ax.set_xlabel('removed particles per event, data / MC')
+    ax.set_ylabel('accuracy change [points]')
+    ax.set_ylim(-0.55, 0.12)
+    ax.text(0.98, 0.04, 'marker area ~ removed per MC event\nrejected HCAL-only: never V0 tokens, plotted at 0',
+            transform=ax.transAxes, ha='right', fontsize=12)
+    save(fig, 'ml_types.png')
+
+
+def ml_rho_parts():
+    t = pd.read_csv(MLD / 'eval_c20sum/rho-parts/rho_parts.csv')
+    parts = ['0', '1', '2', '3+', 'all']
+    fig, ax = plt.subplots(figsize=(11, 6.0))
+    x = np.arange(len(parts))
+    for k, (m, col, lab) in enumerate([('V0', '0.55', 'V0'), ('C20', C4[1], 'C20'), ('new', C4[2], 'C20 + summary globals')]):
+        v = [t[(t.part == p) & (t.model == m)].rho_pur_at_ref_eff.iloc[0] for p in parts]
+        ax.bar(x + (k - 1) * 0.27, v, 0.25, color=col, label=lab)
+        for i, val in enumerate(v):
+            ax.text(x[i] + (k - 1) * 0.27, val + 0.01, f'{val:.3f}', ha='center', fontsize=11, rotation=90)
+    ax.set_xticks(x, ['part 0', 'part 1', 'part 2', 'part 3+', 'all'])
+    ax.set_ylabel("rho-leg purity at V0's efficiency")
+    ax.set_ylim(0.4, 0.95)
+    ax.legend(frameon=False, ncol=3, loc='upper left')
+    save(fig, 'ml_rho_parts.png')
+
+
+NU_CH = [('pipi', 'pi pi'), ('pirho', 'pi rho'), ('rhorho', 'rho rho'), ('erho', 'e rho'), ('murho', 'mu rho'),
+         ('epi', 'e pi'), ('mupi', 'mu pi'), ('emu', 'e mu'), ('ee', 'e e'), ('mumu', 'mu mu'),
+         ('other_1p1p', 'other 1p1p'), ('other_tau_tau', 'other tau tau')]
+
+
+def nu_channel_acc():
+    """Branch-sign accuracy per truth channel from eval_c20sum_nu/compare.md: {key: (2026-11-09, new)}."""
+    out = {}
+    for l in open(MLD / 'eval_c20sum_nu/compare.md').read().splitlines():
+        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        if len(c) == 3 and c[0].startswith('channel_'):
+            out[c[0][len('channel_'):]] = (float(c[1]), float(c[2]))
+    return out
+
+
+def ml_nu_branch():
+    a = nu_channel_acc()
+    fig, ax = plt.subplots(figsize=(6.2, 8.6))
+    y = np.arange(len(NU_CH))[::-1]
+    for k, (col, lab) in enumerate([('0.55', '2026-11-09'), (C4[2], 'new (c20sum)')]):
+        ax.barh(y + (0.2 if k == 0 else -0.2), [a[c][k] for c, _ in NU_CH], 0.38, color=col, label=lab)
+    ax.set_yticks(y, [lab for _, lab in NU_CH])
+    ax.axhline(1.5, color='k', lw=0.8, ls=':')
+    ax.set_xlim(0.64, 0.80)
+    ax.set_xlabel('branch-sign accuracy')
+    ax.legend(frameon=False, loc='lower right', fontsize=13)
+    ax.grid(axis='x', alpha=.3)
+    save(fig, 'ml_nu_branch.png')
+
+
+def ml_figures():
+    ml_loss()
+    ml_types()
+    ml_rho_parts()
+    ml_nu_branch()
+    for f in ['A_linked_1994_runblock.png', 'B_nl2_1995_runblock.png']:
+        shutil.copyfile(MUON / f, FIG / 'copied' / f'muon_{f}')
+
+
 if __name__ == '__main__':
     for f in (mvis_stack, status_vs_angle, nongam_by_class, origin_rates, origin_angle, runblocks,
               mass_without_origin, mumu_prob, mumu_density, mumu_runblocks, transfer, mvis_ratio_variants,
-              rho_hmass_chi2, rho_matched, copies, cone_figures, fullrun_figures, cost_copies, prep_figures, census_counts, c20_copies):
+              rho_hmass_chi2, rho_matched, copies, cone_figures, fullrun_figures, cost_copies, prep_figures, census_counts, c20_copies, ml_figures):
         f()
         print('ok', f.__name__)

@@ -23,4 +23,4 @@ class: st pres
 
 <div class="co warn"><b>Inconsistent</b>Event variables sum all neutrals, the classic identification uses selected photons only, and <LaTeX formula="E_{\rm rad}" /> uses raw showers.</div>
 
-<div class="st-source">Source: OBJECT_DEFINITION_PROPOSAL.md Section 2; tau_analysis/analysis/physics.py and configs/analysis_base.yaml read at bd064ef. ML inputs: slide 110.</div>
+<div class="st-source">Source: OBJECT_DEFINITION_PROPOSAL.md Section 2; tau_analysis/analysis/physics.py and configs/analysis_base.yaml read at bd064ef. ML inputs: slide 125.</div>

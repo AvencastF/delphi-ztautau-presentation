@@ -21,10 +21,12 @@ class: st pres
 <tr><td>70–76</td><td>Cost terms in pictures</td><td>What do now, B20 and C20 look like side by side?</td></tr>
 <tr><td>77–78</td><td>Decision: C20</td><td>The owner's choice, the exact rule, and what is not yet done</td></tr>
 <tr><td>79–91</td><td>Preparing C for production</td><td>Single list, implementation, audit, photon codes, shower sums, purity, non-accepted particles, decisions</td></tr>
-<tr class="hl"><td>92–106</td><td>C20 full run and nominal</td><td>Cutflow, plots, <LaTeX formula="\chi^2" />, consistency, <LaTeX formula="\rho" /> pass, nominal, ML inputs</td></tr>
-<tr><td>107–109</td><td>Conclusions</td><td>The definition, its effect on <LaTeX formula="\rho" />, what remains</td></tr>
-<tr><td>110–114</td><td>ML inputs and proposal</td><td>Where does it reach EveNet, and what is proposed?</td></tr>
-<tr><td>115–118</td><td>Status</td><td>What is proven, what is open, and where did the numbers come from?</td></tr>
+<tr><td>92–106</td><td>C20 full run and nominal</td><td>Cutflow, plots, <LaTeX formula="\chi^2" />, consistency, <LaTeX formula="\rho" /> pass, nominal, ML inputs</td></tr>
+<tr class="hl"><td>107–119</td><td>ML on the new inputs</td><td>Retraining, the <LaTeX formula="\rho" /> purity loss, summary globals, three-model result, neutrino model</td></tr>
+<tr><td>120–121</td><td>Related: muon chambers and HPC link</td><td>Detector-modelling result of the same day</td></tr>
+<tr><td>122–124</td><td>Conclusions</td><td>The definition, its effect on <LaTeX formula="\rho" />, what remains</td></tr>
+<tr><td>125–129</td><td>ML inputs and proposal</td><td>Where does it reach EveNet, and what is proposed?</td></tr>
+<tr><td>130–133</td><td>Status</td><td>What is proven, what is open, and where did the numbers come from?</td></tr>
 </tbody>
 </table>
 

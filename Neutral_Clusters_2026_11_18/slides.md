@@ -441,6 +441,66 @@ src: ./slides/c20-mlinputs.md
 ---
 
 ---
+src: ./slides/ml-why.md
+---
+
+---
+src: ./slides/ml-loss.md
+---
+
+---
+src: ./slides/ml-first.md
+---
+
+---
+src: ./slides/ml-where.md
+---
+
+---
+src: ./slides/ml-parts.md
+---
+
+---
+src: ./slides/ml-types.md
+---
+
+---
+src: ./slides/ml-candidates.md
+---
+
+---
+src: ./slides/ml-decisions.md
+---
+
+---
+src: ./slides/ml-result.md
+---
+
+---
+src: ./slides/ml-rhoparts.md
+---
+
+---
+src: ./slides/ml-nu-setup.md
+---
+
+---
+src: ./slides/ml-nu-result.md
+---
+
+---
+src: ./slides/ml-limits.md
+---
+
+---
+src: ./slides/rel-muon-link.md
+---
+
+---
+src: ./slides/rel-muon-chambers.md
+---
+
+---
 src: ./slides/concl-definition.md
 ---
 

@@ -21,7 +21,7 @@ class: st pres
 <tr><td><LaTeX formula="\ge 96" /></td><td>159</td><td>109.1</td><td><LaTeX formula="1.46\pm0.12" /></td></tr>
 </tbody>
 </table>
-<div class="co warn"><b>Why it matters</b>The same neutrals enter the hemisphere masses and three EveNet event inputs (slide 110).</div>
+<div class="co warn"><b>Why it matters</b>The same neutrals enter the hemisphere masses and three EveNet event inputs (slide 125).</div>
 <div class="st-cap">Uncalibrated run: <LaTeX formula="\chi^2" /> 87.8 / 23. Shape-only, calibrated: 68.0 / 22.</div>
 </div>
 </div>
