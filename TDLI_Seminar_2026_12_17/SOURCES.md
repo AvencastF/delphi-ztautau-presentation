@@ -21,7 +21,7 @@ Abbreviations:
 | 1 | `slides.md` | speaker, affiliation as SJTU cover; date 17 December 2026 from SJTU `delphi-results.md` notes |
 | 2 | `overview.md` | 1.48 ± 0.10, 1.47 ± 0.06, 2.64 ± 0.11 FIT (total errors 0.098, 0.057, 0.113); ≫ 5σ, 5.2σ TOYS; 8.3σ FIT (asymptotic) |
 | 3 | `ch-question.md` | "a hundred thousand": order of magnitude, LIT (DELPHI EPJC 14 (2000) 585: about 105 000 τ pairs 1990–95); README open point 5 |
-| 4 | `why-colliders.md` | LIT (table rows A1, A2, C7, D1) |
+| 4 | `why-colliders.md` | LIT review table of 2026-12-03, rows A1 (> 5σ), A2 (5.1σ), A3 (6.7σ high mass), B1 (4.7σ), C7 (CH 5.2σ), C8 (CHSH 3.7σ), D1 (13σ against spontaneous disentanglement); "no lepton-pair measurement": review section "What has not been observed"; owner's LHC study: `docs/REFERENCES.md` (arXiv:2504.01496, JHEP 04 (2026) 190) |
 | 5 | `two-qubits.md` | formula: `docs/authoring.md` example / standard; axes: STATUS, CTT note |
 | 6 | `sm-state.md` | SM Ref. column of FIT (C_nn 0.769, C_rr −0.768, C_kk 0.997, off-diagonal ≤ 0.012, B_k 0.142/0.141); \|cos Θ\| < 0.5878 FIT |
 | 7 | `analysers.md` | lifetime, flight length, branching fractions, analysing powers: MEM (README open point 8) |
