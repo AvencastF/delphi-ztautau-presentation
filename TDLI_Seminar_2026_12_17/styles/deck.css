@@ -1,0 +1,68 @@
+.faculty-result .interpretation p + p { margin-top: 13px; }
+.faculty-result .interpretation p { font-size: 17.5px; line-height: 1.4; }
+.faculty-result .interpretation strong { font-weight: 650; }
+.faculty-result .result-grid { min-height: 302px; }
+.faculty-result h1 { font-size: 36px; }
+.hh-figure { width: 100%; height: auto; display: block; color: var(--ink); font-family: var(--font); }
+.hh-figure text { fill: currentColor; }
+.hh-figure .emphasis { fill: var(--burgundy); }
+.hh-figure .muted { fill: var(--muted); }
+
+/* Slidev keeps the jump menu mounted while its search input is disabled. */
+#slidev-goto-dialog:has(#slidev-goto-input:disabled) { visibility: hidden; }
+
+
+.faculty-cover:has(.inference-scene) .art { inset:0; background:var(--cover-bg); }
+.faculty-cover:has(.inference-scene) h1 {
+  font-family: Baskerville, "Times New Roman", serif;
+  font-weight:400; font-size:75px; letter-spacing:-.04em; line-height:1.02;
+  color:var(--engraving-title); margin:72px 0 13px;
+}
+.faculty-cover:has(.inference-scene) .eyebrow { color:var(--engraving-name); font-size:11.5px; letter-spacing:.115em; }
+.faculty-cover:has(.inference-scene) .seminar-title { color:var(--engraving-title); font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.025em; }
+.seminar-title .title-accent { color:var(--engraving-name); }
+.faculty-cover:has(.inference-scene) .byline { margin-top:42px; gap:1px; }
+.faculty-cover:has(.inference-scene) .byline strong { color:var(--engraving-name); font-size:23px; font-weight:700; }
+.faculty-cover:has(.inference-scene) .byline span { color:var(--engraving-caption); font-size:15px; }
+.faculty-cover:has(.inference-scene) time { color:var(--engraving-caption); font-size:14px; margin-top:15px; }
+
+/* The repository's page-number layer is replaced by the page numbers of the layouts. */
+div.page-number[aria-label="Page number"] { display:none; }
+/* Cover of this deck: the drawing takes the right part, as in the SJTU cover. */
+.faculty-cover:has(.tau-art) .art { background:var(--cover-bg); }
+.faculty-cover:has(.tau-art) h1 { font-family: Baskerville, "Times New Roman", serif; font-weight:400; font-size:62px; letter-spacing:-.035em; line-height:1.04; color:var(--engraving-title); margin:74px 0 14px; max-width:520px; }
+.faculty-cover:has(.tau-art) .eyebrow { color:var(--engraving-name); font-size:11.5px; letter-spacing:.115em; }
+.faculty-cover:has(.tau-art) .seminar-title { color:var(--engraving-title); font-size:25px; font-weight:500; line-height:1.32; letter-spacing:-.025em; max-width:520px; }
+.faculty-cover:has(.tau-art) .byline { margin-top:42px; gap:1px; }
+.faculty-cover:has(.tau-art) .byline strong { color:var(--engraving-name); font-size:23px; font-weight:700; }
+.faculty-cover:has(.tau-art) .byline span { color:var(--engraving-caption); font-size:15px; }
+.faculty-cover:has(.tau-art) time { color:var(--engraving-caption); font-size:14px; margin-top:15px; }
+
+/* Slidev's default theme fades the paragraph after a title; the faculty layouts do not. */
+.slidev-layout.faculty h1 + p { opacity:1; }
+.slidev-layout.faculty a { border-bottom:0; }
+
+/* Shared pieces of the model pages of this deck. */
+.model .stage .tiles { display:grid; grid-template-columns:repeat(var(--n, 3), minmax(0, 1fr)); gap:26px; padding-top:12px; border-top:1.5px solid var(--model-fg); }
+.model .stage .tiles > div { display:flex; flex-direction:column; gap:5px; }
+.model .stage .tiles b { font-size:40px; line-height:1; font-weight:700; letter-spacing:-.04em; color:var(--task-cls); white-space:nowrap; }
+.model .stage .tiles strong { font-size:16.5px; font-weight:700; color:var(--model-fg); }
+.model .stage .tiles span { font-size:14px; line-height:1.3; color:var(--model-muted); }
+.model .stage .note { margin:10px 0 0; font-size:13px; line-height:1.35; color:var(--model-muted); }
+.model .stage .note b { color:var(--model-fg); font-weight:650; }
+.model .stage .src { position:absolute; left:0; bottom:-4px; font-size:11.5px; font-style:italic; color:var(--model-muted); }
+.model .stage .src a { color:var(--blue); border-bottom:0; }
+.model .stage .prelim { display:inline-block; padding:1px 7px; border:1.2px solid var(--model-accent); border-radius:4px; font-size:11.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-accent); vertical-align:middle; }
+.model .stage figure.plot img { mix-blend-mode:multiply; max-height:408px; width:auto; max-width:100%; margin:0 auto; }
+.model .stage .eq { margin:6px 0 10px; padding:9px 14px; background:var(--model-panel); border-left:3px solid var(--model-accent); font-size:17px; }
+.model .stage .stack > * + * { margin-top:14px; }
+.model .stage .compact > li { margin-bottom:9px; font-size:17.5px; }
+.model .stage .compact ul > li { font-size:15px; }
+.model header .prelim { margin-left:10px; display:inline-block; padding:1px 7px; border:1.2px solid var(--model-accent); border-radius:4px; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-accent); vertical-align:middle; }
+.model .stage h2 .katex, .model .stage th .katex { text-transform:none; letter-spacing:0; font-size:1.12em; }
+.model .stage .tight td { padding:9px 12px 9px 0; font-size:15.5px; }
+.model .stage .tight td:first-child { font-size:16.5px; }
+.model .stage .tight td small { display:inline; margin-left:4px; font-size:12px; }
+.model .stage .tight td.win, .model .stage .tight .win { font-weight:700; color:var(--task-cls); }
+.model .stage .win { font-weight:700; color:var(--task-cls); }
+.model .stage figure.plot img { max-height:420px; }
