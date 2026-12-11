@@ -1,6 +1,6 @@
 ---
 layout: model
-clicks: 2
+clicks: 3
 ---
 
 # The obstacle: the neutrinos
@@ -11,30 +11,41 @@ Every <LaTeX formula="\tau" /> decay hides at least one · two to four neutrinos
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.05fr 1fr; gap: 30px">
+<div class="cols top" style="--cols: 1fr 1.05fr; gap: 34px">
 <div>
+
+- **What the neutrinos take away**: the <LaTeX formula="\tau" /> direction
+  - the energy is known, <LaTeX formula="E_\tau=\sqrt s/2" />; the *direction* is not
+  - no rest frame, no axes <LaTeX formula="n,r,k" />, no <LaTeX formula="\cos\theta" />
 
 <v-clicks>
 
-- **What is missing**: the two <LaTeX formula="\tau" /> momenta
-  - known energy, <LaTeX formula="E_\tau=\sqrt s/2" />; unknown *direction*
-  - without it: no rest frame, no axes, no <LaTeX formula="\cos\theta" />
-- **What LEP did in 1997**
-  - observables that need no <LaTeX formula="\tau" /> direction
-  - the angle between the two decay planes
-  - two combinations of the nine <LaTeX formula="C_{ij}" />:
+- **LEP, 1997: go around the neutrinos**
+  - no attempt to reconstruct them
+  - use only what is seen: the angle between the two decay planes
+- **The price**: 2 numbers out of 9
+  - <LaTeX formula="C_{TT}\propto C_{nn}-C_{rr}" /> and <LaTeX formula="C_{TN}\propto C_{nr}+C_{rn}" />
+  - not enough to test entanglement
+- **To get the full matrix**: reconstruct the neutrinos
 
 </v-clicks>
 
-<div class="eq" v-click="2"><LaTeX block formula="C_{TT}\propto C_{nn}-C_{rr}\qquad C_{TN}\propto C_{nr}+C_{rn}" /></div>
-
 </div>
-<div>
+<div v-click="2">
 
-<Tracks :lo="0.5" :hi="1.4" :ticks="[0.6, 0.8, 1.0, 1.2]" label-width="112px" value-width="104px"
+## Measured in 1997, without the neutrinos
+
+<Tracks :lo="0.5" :hi="1.4" :ticks="[0.6, 0.8, 1.0, 1.2]" label-width="150px" value-width="104px"
   :refs="[0.968, 0.968]"
-  :rows="[{ name: 'ALEPH 1997', v: 1.06, e: 0.14, txt: '1.06 ± 0.14', tone: 'old' }, { name: 'DELPHI 1997', v: 0.87, e: 0.225, txt: '0.87 ± 0.23', tone: 'old' }]" />
-<p class="note"><LaTeX formula="C_{TT}" /> as published. Grey tick: Standard Model. <LaTeX formula="C_{TN}" />: ALEPH only, <LaTeX formula="0.08\pm0.14" />.<br><b>The full matrix was never measured.</b></p>
+  :rows="[{ f: 'C_{TT}', sub: 'ALEPH', v: 1.06, e: 0.14, txt: '1.06 ± 0.14', tone: 'plain' }, { f: 'C_{TT}', sub: 'DELPHI', v: 0.87, e: 0.225, txt: '0.87 ± 0.23', tone: 'plain' }]" />
+
+<div style="height:10px"></div>
+
+<Tracks :lo="-0.4" :hi="0.4" :ticks="[-0.2, 0, 0.2]" label-width="150px" value-width="104px"
+  :refs="[0.013]"
+  :rows="[{ f: 'C_{TN}', sub: 'ALEPH', v: 0.08, e: 0.14, txt: '0.08 ± 0.14', tone: 'plain' }]" />
+
+<p class="note">ALEPH and DELPHI were two of the four LEP experiments. Grey tick: Standard Model.<br><b>The only two measurements of the transverse spin correlations of <LaTeX formula="\tau" /> pairs at the <LaTeX formula="Z" />.</b></p>
 
 </div>
 </div>
@@ -44,13 +55,15 @@ Every <LaTeX formula="\tau" /> decay hides at least one · two to four neutrinos
 <!--
 The obstacle is the neutrinos. Every tau decay contains at least one neutrino, and the decays to electrons and muons contain two. So in each event there are between two and four neutrinos. They interact so weakly that the detector does not see them at all.
 
-[click] What we lose is the momentum of each tau. At an electron-positron collider we do know its energy: it is half of the collision energy. What we do not know is its direction. And without the direction there is no rest frame, the axes k, r and n are not defined, and the cosines of the previous slide cannot be computed.
+What the neutrinos take away is the direction of each tau. At an electron-positron collider we do know the tau energy: it is half of the collision energy. What we do not know is where it was going. And without the direction there is no rest frame, the axes k, r and n are not defined, and the cosines of the previous slide cannot be computed.
 
-[click] The LEP experiments knew this. Their solution was to find observables that do not need the tau direction. One can show that the angle between the two decay planes, which is built only from visible particles, is sensitive to two particular combinations of the correlation matrix. They are called C T T and C T N.
+[click] The LEP experiments knew this, and their answer was to go around the problem. They did not try to reconstruct the neutrinos. Instead they looked for an observable that can be built from the visible particles alone and is still sensitive to the spin correlations. There is one: the angle between the two decay planes.
 
-On the right is what was published in 1997. ALEPH measured C T T with a precision of 0.14. DELPHI, the experiment whose data we use, with 0.23. The grey tick is the Standard Model.
+[click] On the right is what came out, in 1997. ALEPH and DELPHI were two of the four experiments at LEP; DELPHI is the one whose data we use. ALEPH measured C T T with a precision of 0.14, and DELPHI with 0.23. ALEPH also measured C T N. The grey tick is the Standard Model.
 
-That was the state of the art, and it stayed so. Two combinations of the nine correlations, at the level of fifteen to twenty-five per cent. The full matrix was never measured, and with two numbers one cannot say anything about entanglement.
+But going around the neutrinos has a price. That observable is sensitive to only two combinations of the nine correlations: C T T, which is the difference of the two transverse diagonal elements, and C T N. Two numbers out of nine. With two numbers one cannot reconstruct the state, and one cannot say anything about entanglement.
 
-To do better, one has to do what was avoided in 1997: reconstruct the neutrinos.
+And this is where it stayed. These are the only two measurements of the transverse spin correlations of tau pairs at the Z, and it stayed so for almost thirty years.
+
+[click] To get the full matrix there is no way around: one has to reconstruct the neutrinos. That is what the rest of this talk is about.
 -->

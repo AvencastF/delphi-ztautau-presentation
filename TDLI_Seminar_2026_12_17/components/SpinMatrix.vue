@@ -1,14 +1,14 @@
 <script setup>
 // The 3 x 3 correlation matrix C and the two polarisation vectors, as a table of numbers.
 // c: rows n, r, k (tau+) by columns n, r, k (tau-); e: uncertainties (optional); b: [B+, B-] each (n, r, k).
-const props = defineProps({ c: Array, e: { type: Array, default: null }, b: { type: Array, default: null }, be: { type: Array, default: null }, title: String, tone: { type: String, default: 'ref' } })
+const props = defineProps({ c: Array, e: { type: Array, default: null }, b: { type: Array, default: null }, be: { type: Array, default: null }, title: String, tone: { type: String, default: 'ref' }, big: { type: Boolean, default: false } })
 const ax = ['n', 'r', 'k']
 const shade = v => `color-mix(in srgb, ${v >= 0 ? 'var(--task-cls)' : 'var(--model-accent)'} ${Math.min(Math.abs(v), 1) * 62}%, transparent)`
 const f = (v, d = 2) => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(d)
 </script>
 
 <template>
-  <div class="sm" :class="tone">
+  <div class="sm" :class="[tone, { big }]">
     <h4>{{ title }}</h4>
     <div class="grid">
       <span></span><span v-for="a in ax" :key="a" class="h"><LaTeX :formula="`\\tau^-\\!,\\,${a}`" /></span>
@@ -37,4 +37,9 @@ h4 { margin:0 0 7px; font-size:13px; font-weight:650; letter-spacing:.07em; text
 .cell.big small { color:var(--model-fg); opacity:.72; }
 .pol { display:flex; gap:18px; margin-top:8px; font-size:13px; color:var(--model-muted); font-variant-numeric:tabular-nums; }
 .pol small { font-size:12px; }
+.big .grid { grid-template-columns:64px repeat(3, 1fr); gap:6px; }
+.big .cell { height:86px; border-radius:7px; }
+.big .cell b { font-size:25px; } .big .cell.big b { font-size:31px; }
+.big .h { font-size:14.5px; height:26px; }
+.big .pol { font-size:15px; margin-top:12px; }
 </style>
