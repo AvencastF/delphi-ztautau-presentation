@@ -6,7 +6,7 @@ layout: model
 
 ::subtitle::
 
-Up to 5 × 10⁷ simulated experiments at the bound, each fitted like the data, systematic uncertainties included
+Up to 5 × 10⁷ simulated experiments at the bound, each refitted, systematic uncertainties included
 
 ::stage::
 
@@ -16,6 +16,7 @@ Up to 5 × 10⁷ simulated experiments at the bound, each fitted like the data, 
 
 - **Curve**: how often a state *at the bound* fluctuates this far
 - **Point**: the data
+- **Faint lines**: two ways of placing a state on the bound; they agree
 - **Thin grey line**: the Gaussian approximation
   - good for the fixed-axis expressions
   - too optimistic for the best-axes CHSH: <LaTeX formula="5.8\sigma" /> would be quoted instead of <LaTeX formula="5.2\sigma" />
@@ -28,7 +29,7 @@ Up to 5 × 10⁷ simulated experiments at the bound, each fitted like the data, 
 <!--
 Since the claim rests on these significances, here is how they are obtained.
 
-For each test we place the state exactly at the bound: a state that is just separable, or just local. We generate simulated experiments from it, with the statistical fluctuations of our sample and with the systematic uncertainties varied. Each one is fitted like the data. The curves show the fraction of these experiments that land at least as far from the bound as the horizontal axis says. The point is where the data are.
+For each test we place the state exactly at the bound: a state that is just separable, or just local. We generate simulated experiments from it, with the statistical fluctuations of our sample and with the systematic uncertainties varied. Each one is refitted, with a linearised step that we validated against the full fit. The curves show the fraction of these experiments that land at least as far from the bound as the horizontal axis says. The point is where the data are.
 
 For the witness, on the left, twenty thousand experiments are enough to see that the data are far outside.
 

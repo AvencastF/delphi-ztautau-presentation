@@ -16,7 +16,7 @@ Pulls of the coefficients and of the derived quantities · 2000 pseudo-experimen
 
 - **Widths** compatible with 1
 - **Means** close to 0; two documented exceptions
-  - longitudinal polarisations: +0.17
+  - longitudinal polarisations: +0.15 to +0.17
   - steering: +0.21, a norm is biased upwards by the noise of its components
 - **Neither is subtracted**; both are small against the uncertainty
 

@@ -1,6 +1,6 @@
 ---
 layout: model
-clicks: 3
+clicks: 4
 ---
 
 # Does the model put the answer in?
@@ -22,7 +22,9 @@ The neutrino model is trained on simulation with Standard Model spin correlation
   - same recipe, a simulated sample with the correlations *switched off*
   - apply it to the nominal sample and repeat the fit
 - **The outcome**: the same expected precision on all 15 coefficients
-  - what the fit recovers comes from the event, not from the training sample
+  - the sensitivity comes from the event, not from the training sample
+- **And no bias**: injected non-standard values are recovered
+  - slopes 0.93–1.05, shown in the backup
 
 </v-clicks>
 
@@ -47,7 +49,9 @@ Here is the question that a careful listener should ask. The neutrino model was 
 
 [click] We retrained the neutrino model, with the same recipe, on a simulated sample in which the spin correlations are switched off. A world where the two taus do not know about each other. Then we used that model in the analysis of the nominal sample.
 
-[click] The result is in the table. The expected uncertainties on the correlation coefficients are the same, to the last digit shown, whether the neutrino model was trained with Standard Model correlations, with a second generator, or with no correlations at all.
+[click] The result is in the table. The expected uncertainties on the correlation coefficients are the same within 0.001, whether the neutrino model was trained with Standard Model correlations, with a second generator, or with no correlations at all.
 
-So the information the fit recovers is taken from each event, from its kinematics, and not from a prior learned in training. This is the consequence of choosing inputs that are insensitive to the spin state.
+So the sensitivity is taken from each event, from its kinematics, and not from a prior learned in training. This is the consequence of choosing inputs that are insensitive to the spin state.
+
+[click] Equal precision is not yet absence of bias. For that there is a separate test: we inject non-standard values of the coefficients into simulated experiments and check that the fit returns them. It does, with slopes between 0.93 and 1.05. That test is done by reweighting the simulation, so in the end it relies on the simulation describing the detector and the decays, which is what the systematic uncertainties cover.
 -->

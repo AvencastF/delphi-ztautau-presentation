@@ -6,14 +6,14 @@ layout: model
 
 ::subtitle::
 
-Share of events and of the sensitivity to the spin correlations, by pair of decays · expected, from the fit
+Share of events and of the sensitivity to the spin correlations, by reconstructed class of decay pair · expected, from the fit
 
 ::stage::
 
 <div class="cols top" style="--cols: 1.3fr 1fr; gap: 34px">
 <div>
 
-| Decay pair | Events | Analysing power | Sensitivity |
+| Reconstructed class | Events | Analysing power | Sensitivity |
 |---|---|---|---|
 | <LaTeX formula="\pi\,\pi" /> | <span class="num">4%</span> | 0.68 | <span class="win">18%</span> |
 | <LaTeX formula="\pi\,\rho" /> | <span class="num">10%</span> | 0.60 | <span class="win">33%</span> |
@@ -32,13 +32,13 @@ Share of events and of the sensitivity to the spin correlations, by pair of deca
 - **Leptonic decays**: little spin information
   - but they fix the composition and the calibration
 
-<p class="note">Effective analysing power after reconstruction; the ideal value is 1 for hadronic pairs. <LaTeX formula="\ell=e,\mu" />.</p>
+<p class="note">Effective analysing power after reconstruction; the ideal value is 1 for hadronic pairs. <LaTeX formula="\ell=e,\mu" />.<br>Classes are mixtures: 59% of the <LaTeX formula="\rho\rho" /> class is true <LaTeX formula="\rho\rho" />, 30% is <LaTeX formula="a_1" />. The fit models the mixture.</p>
 
 </div>
 </div>
 
 <!--
-Not all events are equal. This table shows, for each kind of decay pair, the fraction of events, the effective analysing power after reconstruction, and the share of the sensitivity to the correlations. Sensitivity goes like the number of events times the square of the analysing power.
+Not all events are equal. This table shows, for each reconstructed class of decay pair, the fraction of events, the effective analysing power after reconstruction, and the share of the sensitivity to the correlations. Sensitivity goes like the number of events times the square of the analysing power.
 
 The three hadronic pairs, pion-pion, pion-rho and rho-rho, are a quarter of the events and carry four fifths of the information. A pion-pion event is worth about fifty lepton-lepton events.
 

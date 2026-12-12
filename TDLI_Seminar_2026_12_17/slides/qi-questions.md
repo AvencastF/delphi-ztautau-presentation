@@ -20,6 +20,8 @@ Three nested properties of a two-qubit state, each with a criterion on the measu
   - the claim is the distance from the bound
 - **<LaTeX formula="m_1, m_2" />**: the two largest eigenvalues of <LaTeX formula="C^{\mathsf T}C" />
   - the CHSH value for the best choice of axes
+- **The Standard Model state**: 1.53, 1.48, 2.52
+  - inside all three classes
 
 <p class="note">Criteria: Peres–Horodecki (entanglement), Costa–Angelo (steering), Horodecki (CHSH).</p>
 
@@ -27,7 +29,7 @@ Three nested properties of a two-qubit state, each with a criterion on the measu
 </div>
 
 <!--
-Suppose we have the matrix. What can we say with it? Quantum information gives a hierarchy of properties for a two-qubit state. I will use three.
+Suppose we had this matrix, measured. What could we say about the state? Quantum information gives a hierarchy of properties for a two-qubit state. I will use three.
 
 [click] The weakest is entanglement. A state is entangled if it cannot be written as a mixture of product states. For our kind of state there is a simple witness: this combination of the diagonal elements, minus one. For any separable state it is zero or negative. If it is positive, the state is entangled.
 
@@ -37,5 +39,9 @@ Suppose we have the matrix. What can we say with it? Quantum information gives a
 
 The three classes are nested. Every Bell-nonlocal state is steerable, every steerable state is entangled, and not the other way round.
 
+For the Standard Model matrix of the previous slide the three numbers are 1.53, 1.48 and 2.52: the predicted state is inside all three classes.
+
 Note the logic. We do not run a Bell experiment with detectors set at chosen angles. We measure the state, and we evaluate these quantities on the measured state. I will come back to what this implies at the end.
+
+So much for what we want. Now, how does one measure a spin correlation at all?
 -->

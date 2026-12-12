@@ -32,7 +32,7 @@ Learn once what is common to all collisions, then adapt to each analysis · <a h
 ## Why it matters for this measurement
 
 - **Limited simulation** of a detector of the 1990s
-  - pretraining replaces part of the training sample
+  - a pretrained model needs less of it: shown next, on a benchmark
 - **A generative head**
   - for one event, many possible neutrino solutions
   - a *distribution* of answers, not one answer

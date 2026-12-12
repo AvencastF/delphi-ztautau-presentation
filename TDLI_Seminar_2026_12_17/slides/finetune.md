@@ -37,7 +37,11 @@ From LHC proton collisions at 13 TeV to LEP electron–positron collisions at 91
 </div>
 </div>
 
-<p class="note" style="margin-top:22px; font-size:15px"><b>Both are trained on simulation only. The data are never used to train.</b></p>
+<p class="note" style="margin-top:22px; font-size:15px"><b>Both are trained on simulation only</b>: one half of the simulated events trains the models, the other half builds the fit templates. The data are never used to train.</p>
+
+<style>
+h2 .tag { font-size:10.5px !important; padding:0 5px !important; min-width:0 !important; vertical-align:middle; letter-spacing:.05em; }
+</style>
 
 <!--
 For the tau measurement the pretrained model is fine-tuned for two tasks. The change of domain is large: from proton collisions at 13 TeV in the ATLAS and CMS detectors, to electron-positron collisions at 91 GeV in DELPHI. Different energy by a factor of a hundred, different detector, different particles.
@@ -50,5 +54,5 @@ Events where the classifier is not confident are not thrown away. They form a co
 
 One design choice is important for what follows. The inputs of the neutrino model were chosen so that they depend as little as possible on the spin state itself. I will show the test of this.
 
-And a general point: both models are trained on simulation only. The data are never used for training.
+And a general point: both models are trained on simulation only, on one half of the simulated events. The other half is kept for the fit. The data are never used for training.
 -->

@@ -55,7 +55,7 @@ Every <LaTeX formula="\tau" /> decay hides at least one · two to four neutrinos
 <!--
 The obstacle is the neutrinos. Every tau decay contains at least one neutrino, and the decays to electrons and muons contain two. So in each event there are between two and four neutrinos. They interact so weakly that the detector does not see them at all.
 
-What the neutrinos take away is the direction of each tau. At an electron-positron collider we do know the tau energy: it is half of the collision energy. What we do not know is where it was going. And without the direction there is no rest frame, the axes k, r and n are not defined, and the cosines of the previous slide cannot be computed.
+What the neutrinos take away is the direction of each tau. At an electron-positron collider we do know the tau energy: it is half of the collision energy. What we do not know is where it was going. For decays to hadrons it is known up to a cone around the visible particles, and that is not enough for the angles we need. And without the direction there is no rest frame, the axes k, r and n are not defined, and the cosines of the previous slide cannot be computed.
 
 [click] The LEP experiments knew this, and their answer was to go around the problem. They did not try to reconstruct the neutrinos. Instead they looked for an observable that can be built from the visible particles alone and is still sensitive to the spin correlations. There is one: the angle between the two decay planes.
 

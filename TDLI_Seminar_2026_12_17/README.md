@@ -72,3 +72,16 @@ New for this deck: `components/{TauPairArt,TauAxes,SpinMatrix,StateHierarchy,Tra
 6. **Slide 27**: DELPHI 1997 is shown as 0.87 ± 0.23 as in the SJTU deck (published 0.87 ± 0.20 stat, +0.10/−0.12 syst); the C_TN sign convention against ALEPH is still unchecked.
 7. **Slide 32**: "about 10⁵ times more Z bosons" at a future Z factory assumes 10¹² Z against the few million of one LEP experiment; not a project number.
 8. **Slide 7**: branching fractions (11 %, 25 %, 35 %) and analysing powers are textbook values written from memory, rounded.
+
+## Review round, 2026-12-12
+
+An independent review (listener, evidence, look) was applied: order is now
+two-qubits, SM state, quantum statements, analysers, neutrinos; the architecture
+slide and three new slides (expected and observed significances, injection
+linearity, full precision ladder) are in the backup. Still open for the owner:
+the Afik et al. PRD 113 (2026) 096015 citation (3.6σ) is not in the project
+literature notes and must be checked against the paper; acknowledgements slide
+and the speaker's own role; whether a "not a DELPHI collaboration result"
+statement is needed; the 0.96–1.04 / 0.93–1.05 ranges come from the 12-08 toy
+construction; Obs. systematic errors in the two summary figures differ by 0.001
+from report.md.

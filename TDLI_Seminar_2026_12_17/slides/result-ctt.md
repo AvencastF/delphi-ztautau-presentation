@@ -30,11 +30,11 @@ The two quantities LEP measured in 1997, from the same kind of data
 <div>
 
 <div class="tiles" style="--n: 1; gap: 16px" v-click="1">
-<div><b>&gt; 4×</b><strong>more precise than DELPHI’s own result</strong><span>on <LaTeX formula="C_{TT}" />, from DELPHI data</span></div>
+<div><b>&gt; 4×</b><strong>more precise than DELPHI’s own result</strong><span>on <LaTeX formula="C_{TT}" />, DELPHI data 1992–1995</span></div>
 <div><b>2.4×</b><strong>more precise than the world average</strong><span><LaTeX formula="1.01\pm0.12" /></span></div>
 </div>
 
-<p class="note" v-click="2"><b>Nothing was added to the data.</b> The gain is in the reconstruction: every decay mode, the full <LaTeX formula="\rho" /> analyser, the inferred neutrinos.<br><LaTeX formula="D=0.79" />: average over the scattering angle in our selection. Grey tick: Standard Model.</p>
+<p class="note" v-click="2"><b>Same detector, one more year.</b> DELPHI’s 1997 result used 1992–1994; we add 1995 and keep every decay mode. Most of the gain is in the reconstruction: the full <LaTeX formula="\rho" /> analyser and the inferred neutrinos.<br><LaTeX formula="D=0.79" />: average over the scattering angle in our selection. Grey tick: Standard Model.</p>
 
 </div>
 </div>
@@ -46,9 +46,9 @@ First, a comparison with history. From our matrix we can compute the two quantit
 
 We find C T T equal to 0.895 plus or minus 0.050. The Standard Model value is 0.97; we are one and a half sigma below.
 
-[click] Compare the uncertainties. DELPHI published 0.23 on its own data. We obtain 0.05 from DELPHI data: more than four times more precise. ALEPH had 0.14. The world average of the two is 0.12. One experiment's data, reanalysed, are now 2.4 times more precise than the combination of what was published.
+[click] Compare the uncertainties. DELPHI published 0.23, from its data of 1992 to 1994. We obtain 0.05 from DELPHI data of 1992 to 1995: more than four times more precise. ALEPH had 0.14. The world average of the two is 0.12. One experiment's data, reanalysed, are now 2.4 times more precise than the combination of what was published.
 
 For C T N, which only ALEPH measured, to 0.14, we reach 0.05.
 
-[click] Nothing was added to the data. These are the same collisions. In terms of statistics, a factor four in precision corresponds to a factor sixteen in the number of events. What changed is the reconstruction: we use every decay mode, the full information of the rho decay, and the inferred neutrinos. I will quantify each of these in a moment.
+[click] Part of this is simply more events: one more year, and every decay mode. But a factor four in precision is a factor sixteen in statistics, and no selection gives you that. On the same events, the reconstruction alone is worth a factor eight in information: the full information of the rho decay, and the inferred neutrinos. I will show that in a moment.
 -->

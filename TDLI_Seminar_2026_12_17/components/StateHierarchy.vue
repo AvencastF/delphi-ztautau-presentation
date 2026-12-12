@@ -4,7 +4,7 @@ defineProps({ step: { type: Number, default: 99 }, results: { type: Boolean, def
 const levels = [
   { name: 'Entangled', what: 'not a mixture of product states', f: 'C_{kk}+C_{nn}-C_{rr}-1>0', r: '1.48 ± 0.10', s: '≫ 5σ' },
   { name: 'Steerable', what: 'one side’s measurement steers the other’s state', f: '\\lVert C\\rVert=\\sqrt{\\textstyle\\sum_{ij}C_{ij}^2}>1', r: '1.47 ± 0.06', s: '8.3σ' },
-  { name: 'Bell-nonlocal', what: 'no local hidden-variable description of the state', f: '2\\sqrt{m_1+m_2}>2', r: '2.64 ± 0.11', s: '5.2σ' },
+  { name: 'Bell-nonlocal', what: 'no local hidden-variable description of the state', f: '2\\sqrt{m_1+m_2}>2', r: '2.64 ± 0.11', s: '5.2σ', n: 'fixed axes: 4.1–5.1σ' },
 ]
 </script>
 
@@ -13,7 +13,7 @@ const levels = [
     <div v-for="(l, i) in levels" :key="l.name" class="lvl" :class="['l' + i, { off: i + 1 > step }]">
       <div class="txt"><b>{{ l.name }}</b><span>{{ l.what }}</span></div>
       <div class="crit"><LaTeX :formula="l.f" /></div>
-      <div v-if="results" class="res"><b>{{ l.s }}</b><span>{{ l.r }}</span></div>
+      <div v-if="results" class="res"><b>{{ l.s }}</b><span>{{ l.r }}</span><span v-if="l.n">{{ l.n }}</span></div>
     </div>
     <p class="cap">Each class contains the next: Bell-nonlocal ⊂ steerable ⊂ entangled.</p>
   </div>

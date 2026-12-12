@@ -16,9 +16,9 @@ A thirty-year-old dataset, a model of today <span class="prelim">preliminary</sp
 
 - **The spin density matrix of <LaTeX formula="\tau" /> pairs**, complete
   - 15 coefficients, DELPHI data 1992–1995
-  - transverse correlations 4 times more precise than in 1997
+  - transverse correlations 4 times more precise than DELPHI’s 1997 result
 - **Entangled, steerable, Bell-nonlocal**
-  - <LaTeX formula="\gg 5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="5.1" />–<LaTeX formula="5.2\sigma" />
+  - <LaTeX formula="\gg 5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="4.1" />–<LaTeX formula="5.2\sigma" />
   - the first such results for leptons
 - **A foundation model inside a precision measurement**
   - pretrained for the LHC, fine-tuned to LEP
@@ -44,9 +44,9 @@ A thirty-year-old dataset, a model of today <span class="prelim">preliminary</sp
 <!--
 Let me summarise.
 
-We have measured the complete spin density matrix of tau pairs produced at the Z pole, fifteen coefficients, on DELPHI data from 1992 to 1995. On the two quantities that LEP measured, we are four times more precise than the original DELPHI result, on its own data.
+We have measured the complete spin density matrix of tau pairs produced at the Z pole, fifteen coefficients, on DELPHI data from 1992 to 1995. On the two quantities that LEP measured, we are four times more precise than the original DELPHI result.
 
-The measured state is entangled, steerable and Bell-nonlocal, each beyond five sigma. These are the first such results for a pair of leptons.
+The measured state is entangled, steerable and Bell-nonlocal: far beyond five sigma, eight sigma, and four to five sigma. These are the first such results for a pair of leptons.
 
 And the tool that made it possible is a foundation model, pretrained for the LHC and fine-tuned to LEP. I hope I have convinced you that the model is used inside a measurement, and not instead of one. The model reconstructs. The fit, with simulation, control samples and systematic uncertainties, carries the result.
 

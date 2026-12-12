@@ -32,6 +32,7 @@ date: 17 December 2026
 <TauPairArt />
 
 
+
 ---
 src: ./slides/overview.md
 ---
@@ -53,15 +54,15 @@ src: ./slides/sm-state.md
 ---
 
 ---
+src: ./slides/qi-questions.md
+---
+
+---
 src: ./slides/analysers.md
 ---
 
 ---
 src: ./slides/neutrino-problem.md
----
-
----
-src: ./slides/qi-questions.md
 ---
 
 ---
@@ -82,10 +83,6 @@ src: ./slides/ch-model.md
 
 ---
 src: ./slides/foundation.md
----
-
----
-src: ./slides/evenet-architecture.md
 ---
 
 ---
@@ -173,6 +170,10 @@ src: ./slides/backup.md
 ---
 
 ---
+src: ./slides/b-significances.md
+---
+
+---
 src: ./slides/b-quantities.md
 ---
 
@@ -186,4 +187,16 @@ src: ./slides/b-definitions.md
 
 ---
 src: ./slides/b-pulls.md
+---
+
+---
+src: ./slides/b-linearity.md
+---
+
+---
+src: ./slides/b-ladder.md
+---
+
+---
+src: ./slides/evenet-architecture.md
 ---

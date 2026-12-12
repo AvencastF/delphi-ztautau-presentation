@@ -37,25 +37,26 @@ CHSH combinations evaluated on the measured state · with axes fixed in advance,
 </div>
 <div>
 
-- **Fixed axes**: chosen before looking
+- **Fixed axes**: set by the form of the Standard Model state
   - linear in <LaTeX formula="C" />: no bias from maximising
+  - <LaTeX formula="|C_{kk}-C_{rr}|" />: the test defined in advance, <LaTeX formula="4.1\sigma" />
 
 <v-click at="1">
 
-- **Their mean** uses all three diagonal elements
-  - <LaTeX formula="5.1\sigma" />
+- **Mean of the first two**: all three diagonal elements
+  - <LaTeX formula="5.1\sigma" />, expected <LaTeX formula="5.0\sigma" />
 
 </v-click>
 <v-click at="2">
 
 - **Best axes**: the largest value the state allows
-  - <LaTeX formula="5.2\sigma" />
+  - <LaTeX formula="5.2\sigma" />, expected <LaTeX formula="4.5\sigma" />
 
 </v-click>
 <v-click at="3">
 
 - **Two routes, one conclusion**
-  - the state is Bell-nonlocal at <LaTeX formula="5\sigma" />
+  - every tested expression is above the bound, <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" />
   - first in a pair of leptons
 
 </v-click>
@@ -72,9 +73,9 @@ Take the k-n plane instead: C k k plus C n n. We measure 1.79, five sigma from t
 
 The third pair, n-r, is not expected to show a violation: the Standard Model value is 1.54, barely above the bound, and we measure 1.42. It is shown for completeness and we make no test of it.
 
-[click] The two useful expressions share C k k, and in the Standard Model they are equal. Their mean uses all three diagonal elements and has a smaller uncertainty. We measure 1.77 plus or minus 0.07. The significance, from twenty million pseudo-experiments, is 5.1 sigma. These expressions are fixed in advance and are linear in the matrix elements, so there is no bias from any optimisation.
+[click] The two useful expressions share C k k, and in the Standard Model they are equal. Their mean uses all three diagonal elements and has a smaller uncertainty. We measure 1.77 plus or minus 0.07. The significance, from twenty million pseudo-experiments, is 5.1 sigma. The expected value was 5.0, so this is what the Standard Model state gives. I want you to know the order of things: the first expression is the test we had defined before the fit to data. The second and the mean were added to the report afterwards. They are linear in the matrix elements and involve no optimisation, but they were not defined in advance.
 
-[click] The other route is the one usually quoted in the literature. For a given state, choose the axes that maximise CHSH. The result is two times the square root of the sum of the two largest eigenvalues of C transpose C. We measure 2.64 plus or minus 0.11, against a bound of 2. Because of the maximisation, the significance cannot be read from a formula: a fluctuation in any direction increases the maximum. So we generated fifty million pseudo-experiments at the bound, each analysed exactly like the data, maximisation and systematic uncertainties included. Five of the fifty million reach the value seen in data. That is 5.2 sigma.
+[click] The other route is the one usually quoted in the literature. For a given state, choose the axes that maximise CHSH. The result is two times the square root of the sum of the two largest eigenvalues of C transpose C. We measure 2.64 plus or minus 0.11, against a bound of 2. Because of the maximisation, the significance cannot be read from a formula: a fluctuation in any direction increases the maximum. So we generated fifty million pseudo-experiments at the bound, each refitted with a linearised step that we validated against the full fit, maximisation and systematic uncertainties included. Five of the fifty million reach the value seen in data. That is 5.2 sigma. The expected value was 4.5: the measured value is about one standard deviation above the Standard Model one, so part of the 5.2 is a fluctuation in our favour.
 
-[click] So there are two routes: axes fixed in advance, and the best axes with the full statistical treatment. They agree. The measured state is Bell-nonlocal at the five sigma level. To our knowledge this is the first such result for a pair of leptons.
+[click] So there are two routes: axes fixed in advance, and the best axes with the full statistical treatment. They agree: every expression we tested is above its bound, between 4.1 and 5.2 sigma. To our knowledge this is the first such result for a pair of leptons.
 -->

@@ -52,4 +52,6 @@ The value is 0.77 and not 1 because we average over the scattering angle. At nin
 [click] The polarisation is small, about 0.14 along the flight direction. It exists because the two amplitudes are not equal: the Z couples differently to left- and right-handed fermions. That number was measured very precisely at LEP, because it gives the weak mixing angle. The correlations were not.
 
 I call these numbers the Standard Model reference. They come from our simulation, which uses KKMC, the standard generator for this process.
+
+Suppose we could measure this matrix. What would it tell us about the state?
 -->

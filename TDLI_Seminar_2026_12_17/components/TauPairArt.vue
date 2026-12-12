@@ -87,7 +87,7 @@ const sparks = Array.from({ length: 18 }, (_, i) => {
         <circle class="vtx" cx="572.3" cy="437.9" r="3.2" />
       </g>
       <text x="764" y="112" class="lab">τ⁺</text><text x="590" y="448" class="lab">τ⁻</text>
-      <text x="918" y="52" class="nu-lab">ν</text><text x="452" y="494" class="nu-lab">ν̄</text>
+      <text x="918" y="52" class="nu-lab">ν</text><text x="452" y="494" class="nu-lab">ν</text>
 
       <g class="quantum">
         <use href="#ta-link" class="link glow" /><use href="#ta-link" class="link" /><use href="#ta-link" class="link flow" />

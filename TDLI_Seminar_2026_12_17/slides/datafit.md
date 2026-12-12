@@ -16,8 +16,8 @@ Products of the two decay-angle cosines, one panel per element of <LaTeX formula
 
 - **Each panel**: <LaTeX formula="\cos\theta^+_i\cos\theta^-_j" />
   - its mean is proportional to <LaTeX formula="C_{ij}" />
-- **A correlation is an asymmetry** of the panel
-  - visible by eye only on the diagonal
+- **A correlation tilts the panel** towards positive or negative values
+  - by a few per cent: too small to see by eye, which is why it takes a fit
 - **Lower panels**: data over fit
   - within a few per cent everywhere
 
@@ -29,7 +29,7 @@ Products of the two decay-angle cosines, one panel per element of <LaTeX formula
 <!--
 This is what the data look like. Nine panels, one for each element of the correlation matrix. In each, the quantity on the horizontal axis is the product of two cosines: the cosine of the decay angle of the tau plus with respect to axis i, times the same for the tau minus with respect to axis j. The mean of that product is proportional to C i j.
 
-So a correlation shows up as an asymmetry of the distribution between negative and positive values. The effect is subtle. With an analysing power well below one after reconstruction, even a correlation of one moves the mean only a little. That is why this needs tens of thousands of events and a fit.
+So a correlation shows up as a tilt of the distribution between negative and positive values. Look at the centre panel, r with r: there are slightly more events on the left half than on the right, and that difference is C r r. The effect is subtle. With an analysing power well below one after reconstruction, even a correlation of one moves the mean only a little. That is why this needs tens of thousands of events and a fit.
 
 The points are the data. The histogram is the fit. The lower panels show the ratio: the description is good within a few per cent everywhere.
 

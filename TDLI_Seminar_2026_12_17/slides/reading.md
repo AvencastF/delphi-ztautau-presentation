@@ -32,8 +32,8 @@ What is claimed, what is not, and what stands behind each number
 <v-clicks at="3">
 
 - **How each significance is obtained**
-  - pseudo-experiments: witness, <LaTeX formula="|C_{kk}-C_{rr}|" />, the mean, best-axes CHSH
-  - from the fit: steering, <LaTeX formula="|C_{kk}+C_{nn}|" />
+  - pseudo-experiments: <LaTeX formula="|C_{kk}-C_{rr}|" />, the mean, best-axes CHSH
+  - from the fit: witness (pseudo-experiments as a check), steering, <LaTeX formula="|C_{kk}+C_{nn}|" />
 - **Preliminary**
   - it relies on the simulation of the detector and of the decays; the uncertainties are in the fit
   - the paper is in preparation
@@ -50,7 +50,7 @@ Before the comparison with other experiments, one slide on how to read all this.
 
 [click] Second, it is a measurement. The fit does not assume the Standard Model for the fifteen coefficients, and it does not force the answer to be a valid density matrix. Each coefficient is free and has its uncertainty. All fifteen agree with the Standard Model reference within two sigma.
 
-[click] Third, the significances. For the witness, the first fixed-axis expression, the mean and the best-axes CHSH, they come from pseudo-experiments. For steering and for the second fixed-axis expression, they come from the fit with Gaussian propagation. For steering at eight sigma, that is sufficient.
+[click] Third, the significances. For the first fixed-axis expression, the mean and the best-axes CHSH, they come from pseudo-experiments. For the witness, for steering and for the second fixed-axis expression, they come from the fit with Gaussian propagation. At fifteen and eight sigma, that is sufficient.
 
 [click] And fourth, the results are preliminary. Like every collider measurement, it relies on the simulation of the detector and of the tau decays. The corresponding uncertainties are in the fit and in the numbers I showed. The paper is in preparation.
 -->

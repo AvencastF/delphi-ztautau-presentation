@@ -1,6 +1,6 @@
 ---
 layout: model
-clicks: 3
+clicks: 4
 ---
 
 # Reading a spin from a decay
@@ -23,6 +23,8 @@ The <LaTeX formula="\tau" /> lives <LaTeX formula="3\times10^{-13}" /> s and fli
 - **<LaTeX formula="\kappa" />, the analysing power**: how much they remember
 - **Two decays, two directions**
   - their joint distribution gives <LaTeX formula="C_{ij}" />
+- **The catch**: <LaTeX formula="\theta" /> lives in the <LaTeX formula="\tau" /> rest frame
+  - and we do not know where the <LaTeX formula="\tau" /> went
 
 </v-clicks>
 
@@ -35,7 +37,7 @@ The <LaTeX formula="\tau" /> lives <LaTeX formula="3\times10^{-13}" /> s and fli
 | <LaTeX formula="\tau\to\rho\,\nu\to\pi\pi^0\nu" /> | 25% | 0.46 <span class="to">→</span> <span class="win">1</span><small>0.46 with the <LaTeX formula="\rho" /> direction alone; <b>1 if the <LaTeX formula="\pi" /> and the <LaTeX formula="\pi^0" /> are measured separately</b></small> |
 | <LaTeX formula="\tau\to e\,\nu\nu,\ \mu\,\nu\nu" /> | 35% | 0.33<small>two neutrinos share the information</small> |
 
-<p class="note"><b>The <LaTeX formula="\rho" /> problem</b>: the most frequent decay loses half of its analysing power unless the <LaTeX formula="\pi^0" /> is reconstructed.<br>These four decays of each <LaTeX formula="\tau" />: 16 combinations for the pair, all used.<br><b>The catch</b>: <LaTeX formula="\theta" /> is defined in the rest frame of the <LaTeX formula="\tau" />, which we do not know.</p>
+<p class="note"><b>The <LaTeX formula="\rho" /> problem</b>: the most frequent decay loses half of its analysing power unless the <LaTeX formula="\pi^0" /> is reconstructed.<br>These four decays of each <LaTeX formula="\tau" />: 16 combinations for the pair, all used.</p>
 
 </div>
 </div>
@@ -59,5 +61,5 @@ How does one measure the spin of a particle that lives for three tenths of a pic
 
 We use these four decays on each side. That is sixteen combinations for the pair, and together they cover about half of all tau pairs.
 
-And here is the catch, at the bottom. The angle theta is defined in the rest frame of the tau. To go to that frame, we need the momentum of the tau. And we do not have it.
+[click] And here is the catch. The angle theta is defined in the rest frame of the tau. To go to that frame, we need the momentum of the tau. And we do not have it.
 -->

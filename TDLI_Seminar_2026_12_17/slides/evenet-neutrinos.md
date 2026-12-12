@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-Inferring two neutrinos in top-quark pairs · <LaTeX formula="t\bar t\to b\ell^+\nu\;\bar b\ell^-\bar\nu" /> · benchmark of <a href="https://doi.org/10.1140/epjc/s10052-022-10245-9" style="font-style:italic;color:var(--blue);border-bottom:1px solid color-mix(in srgb, var(--blue) 45%, transparent);text-decoration:none">Eur. Phys. J. C 82 (2022) 285</a>: only the reconstruction is ours
+<LaTeX formula="t\bar t\to b\ell^+\nu\;\bar b\ell^-\bar\nu" /> · dataset and metric from <a href="https://doi.org/10.1140/epjc/s10052-022-10245-9" style="font-style:italic;color:var(--blue);border-bottom:1px solid color-mix(in srgb, var(--blue) 45%, transparent);text-decoration:none">Eur. Phys. J. C 82 (2022) 285</a>; only the reconstruction is ours
 
 ::stage::
 
@@ -35,21 +35,15 @@ Inferring two neutrinos in top-quark pairs · <LaTeX formula="t\bar t\to b\ell^+
 <!--
 Before DELPHI, a benchmark where the answer is known, because it is simulation.
 
-In top-quark pair events where both tops decay to a lepton, two neutrinos escape. On the left is one such event, seen along the beam: two leptons, two jets from b quarks, and the missing momentum, which is all we know about the two neutrinos together. The spin of each top is read from the direction of its lepton in the top rest frame, and to reach that frame we need the neutrinos. It is the same under-constrained problem as for the tau pair.
+This has the same structure as our tau pair: two parents, here two top quarks; neutrinos that escape; and spins that are read from a decay product in the parent's rest frame. To reach that frame we need the neutrinos. What differs: it is fast simulation, there are no detector systematics, and the analyser of the top quark is a clean lepton.
 
-The spin correlations are combined into one number, Delta. If Delta is greater than zero, the pair is entangled. ATLAS and CMS have both observed this.
-
-Here two heads work together.
+The spin correlations are combined into one number, Delta. If it is greater than zero the pair is entangled. The formula differs from the tau one only because it is a different state; the logic is the same.
 
 [click] First the assignment head decides which jet and which lepton belong to the same top quark.
 
-[click] Then the supervised generative head samples the momenta of the two neutrinos, given everything that was observed. It gives many consistent answers, not one.
+[click] Then the generative head samples the momenta of the two neutrinos, given everything that was observed.
 
-[click] With the event completed, we rebuild both top quarks, go to their rest frames, and read the spin correlations from the lepton directions. This follows a published benchmark; the dataset and the evaluation are theirs, and we replace the reconstruction. So the question, whether the spin correlations survive the inference, is tested directly: the quantity we evaluate is the precision on Delta itself.
+[click] With the event completed we go to the rest frames and read the spin correlations. The dataset and the metric are those of a published benchmark; we replace the reconstruction. The quantity evaluated is the precision on Delta itself, so the question is tested directly: do the spin correlations survive the inference? They do: 3.3 percent, against 5.3 for the published method. And with 1.5 percent of the training events the pretrained model is at 3.9 percent, where training from scratch gives 5.6.
 
-The fully pretrained model reaches a relative precision of 3.3 percent, against 5.3 percent for the published reference method. I should be precise about what that comparison contains: the reference uses a different reconstruction, so the 37 percent is the gain of the whole approach, not of pretraining alone.
-
-The effect of pretraining is what the curves show. With plenty of training data, on the right, all three versions converge. With 1.5 percent of the data, on the left, the pretrained model is already at 3.9 percent, while training from scratch gives 5.6. The pretrained model is also about five times more stable when we vary the jet energy scale and the missing momentum.
-
-This is simulation with a fast detector model, so it is a benchmark, not a measurement. The tau pair in DELPHI is the measurement.
+What carries over to the tau pair is one statement: sampled neutrinos keep the spin-correlation information. This is a benchmark, not a measurement. The tau pair in DELPHI is the measurement.
 -->
