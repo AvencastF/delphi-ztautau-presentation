@@ -14,7 +14,7 @@ defineProps({ step: { type: Number, default: 99 } })
       <div class="ar" :class="{ off: step < 3 }">→</div>
       <div class="bx s4" :class="{ off: step < 3 }"><h5><i>4</i>Least squares</h5><div class="fq"><LaTeX formula="\chi^2=\Delta^{\sf T}V^{-1}\Delta,\ \ \Delta=\mathbf n-\mathbf N" /></div><p>data minus prediction</p><p>event-level covariance</p></div>
     </div>
-    <div class="back" :class="{ off: step < 3 }"><span>minimise with respect to <LaTeX formula="\delta\mathbf c" />, the calibration factors and the nuisance parameters</span></div>
+    <div class="back" :class="{ off: step < 3 }"><span>minimise with respect to <LaTeX formula="\delta\mathbf c" />, the scale factors and the nuisance parameters</span></div>
   </div>
 </template>
 

@@ -141,11 +141,11 @@ src: ./slides/rho.md
 ---
 
 ---
-src: ./slides/fit.md
+src: ./slides/fit-calibration.md
 ---
 
 ---
-src: ./slides/fit-calibration.md
+src: ./slides/fit.md
 ---
 
 ---

@@ -14,17 +14,18 @@ clicks: 4
 <div><b>16</b><span>decay classes</span></div>
 <div><b>15 × 10</b><span>distributions × bins</span></div>
 <div><b>16</b><span>neutrino candidates / event</span></div>
-<div><b>1</b><span>joint fit: signal + control</span></div>
+<div><b>28</b><span>nuisance parameters</span></div>
 </div>
 
 <div class="feat" v-click="4">
 <p><b>Generator-level spin analysers</b> in the templates, instead of a fixed analysing power</p>
 <p><b>Forward folding</b>: detector and reconstruction effects are in the templates; the data are not unfolded</p>
 <p><b>Event-level covariance</b>: the 16 neutrino candidates of an event are treated as one event</p>
+<p><b>Simultaneous</b>: spin coefficients, scale factors and systematic uncertainties, in signal and control regions</p>
 </div>
 
 <!--
-Now the fit. I want to be precise here, because this is the step that turns a machine-learning output into a measurement.
+Now everything is in place for the fit: the classes, the angles from the neutrino reconstruction, and the scale factors of the previous slide.
 
 The question is: which spin state of the tau pair describes the data? We answer it by forward folding. We do not correct the data. We change the simulation until it looks like the data.
 
