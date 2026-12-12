@@ -29,7 +29,7 @@ clicks: 2
 </div>
 
 <div class="pl" v-click="2">
-<p><b>Pulls</b><span>(fitted − true) / quoted uncertainty, in 2000 pseudo-experiments; mean axis <LaTeX formula="\pm1\sigma" /></span><em>widths 0.99 to 1.03: the quoted uncertainties are correct</em></p>
+<p><b>Pulls</b><span>(fitted − true) / quoted uncertainty, in 2000 pseudo-experiments</span><em>widths 0.99 to 1.03: the quoted uncertainties are correct</em></p>
 <PullStrip />
 </div>
 
