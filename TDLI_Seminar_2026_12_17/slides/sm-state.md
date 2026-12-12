@@ -7,23 +7,23 @@ clicks: 4
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.32fr 1fr; gap: 32px">
+<div class="cols top" style="--cols: 1.2fr 1fr; gap: 28px">
 <SMState :step="$clicks" />
 <div>
 
 <v-clicks>
 
 - **The <LaTeX formula="Z" /> has spin 1**: the two <LaTeX formula="\tau" /> spins point the same way along the flight axis
-  - two ways, <LaTeX formula="\tau^-_L\tau^+_R" /> or <LaTeX formula="\tau^-_R\tau^+_L" />; in both, <LaTeX formula="C_{kk}=+1" />
-  - <i>L</i>, left-handed: the spin points backwards; <i>R</i>, right-handed: forwards
-- **A superposition of <LaTeX formula="\tau^-_L\tau^+_R" /> and <LaTeX formula="\tau^-_R\tau^+_L" />**
-  - their interference correlates the spins in the transverse plane
-  - <LaTeX formula="C_{nn}=-C_{rr}" />: the mark of a spin-1 <LaTeX formula="Z" /> with vector and axial couplings, which never make <LaTeX formula="LL" /> or <LaTeX formula="RR" />
+  - two ways, <LaTeX formula="\tau^-_L\tau^+_R" /> or <LaTeX formula="\tau^-_R\tau^+_L" />; <LaTeX formula="C_{kk}=+1" /> by helicity conservation
+  - <i>L</i>: the spin points backwards; <i>R</i>: forwards
+- **A superposition of the two**: the transverse spins correlate too
+  - equal and opposite, <LaTeX formula="C_{nn}=-C_{rr}" />, of strength <LaTeX formula="C_{TT}=\frac{|a|^2-|v|^2}{|a|^2+|v|^2}\simeq0.99" />
+  - <LaTeX formula="a" />, <LaTeX formula="v" />: axial and vector <LaTeX formula="Z" /> couplings · <a href="https://doi.org/10.1016/0370-2693(91)90885-T" style="white-space:nowrap">PLB 257 (1991) 219</a>
 - **How much depends on the angle** to the beam
-  - at 90°: maximally entangled; along the beam: the beam tells which of the two, a classical mixture
+  - 90°: maximally entangled; along the beam: classical
 - **<LaTeX formula="\tau^-_L\tau^+_R" />: 57% · <LaTeX formula="\tau^-_R\tau^+_L" />: 43%**
-  - the difference is the polarisation, <LaTeX formula="B_k=0.14" />: parity violation in the <LaTeX formula="Z" /> couplings
-  - measured at LEP to 0.003: <a href="https://doi.org/10.1016/j.physrep.2005.12.006" style="white-space:nowrap">Phys. Rept. 427 (2006) 257</a>
+  - the difference is the polarisation, <LaTeX formula="B_k=0.14" />
+  - LEP: ±0.003 · <a href="https://doi.org/10.1016/j.physrep.2005.12.006" style="white-space:nowrap">Phys. Rept. 427 (2006) 257</a>
 
 </v-clicks>
 
@@ -39,9 +39,9 @@ clicks: 4
 <!--
 What do we expect? At the Z pole, where the tau pair comes from a real Z boson, the Standard Model makes a sharp prediction. I will give it as a picture.
 
-[click] The Z has spin one. The two taus fly apart back to back, and to carry the spin of the Z their two spins must point the same way along the flight axis. There are two ways to do that: both spins along the axis, or both against it. These are the two helicity combinations, and I label them under the pictures. L, left-handed, means the spin points against the particle's own motion; R, right-handed, along it. In the first picture the tau minus is left-handed and the tau plus right-handed; in the second it is the reverse. Either way, if I measure both spins along the flight direction I always find them equal. That is C k k equal to plus one. It is exactly the pattern of the classical example on the previous slide. Why only these two? The Z couples through vector and axial-vector currents, and for a fast particle such couplings conserve helicity: they always pair a left-handed tau with a right-handed one. Left-left and right-right are not produced.
+[click] The Z has spin one. The two taus fly apart back to back, and to carry the spin of the Z their two spins must point the same way along the flight axis. There are two ways to do that: both spins along the axis, or both against it. These are the two helicity combinations, and I label them under the pictures. L, left-handed, means the spin points against the particle's own motion; R, right-handed, along it. In the first picture the tau minus is left-handed and the tau plus right-handed; in the second it is the reverse. Either way, if I measure both spins along the flight direction I always find them equal. That is C k k equal to plus one. It is exactly the pattern of the classical example on the previous slide. Only these two are produced: this is helicity conservation, and in the LEP papers the longitudinal correlation is simply stated to be equal to unity for that reason.
 
-[click] But the pair is not in one configuration or the other. It is in a superposition of the two. That is the whole difference with a classical mixture, and it has a measurable consequence: the two terms interfere, and the interference correlates the spins in the transverse plane as well. Those are the elements C n n and C r r that we will measure. And they come with opposite signs, C n n equal to minus C r r. That sign is the mark of the spin-one Z with its vector and axial couplings. A spin-zero parent, the Higgs boson for instance, makes left-left and right-right instead, and there the two transverse elements have the same sign.
+[click] But the pair is not in one configuration or the other. It is in a superposition of the two. That is the whole difference with a classical mixture, and it has a measurable consequence: the two terms interfere, and the interference correlates the spins in the transverse plane as well. Those are the elements C n n and C r r that we will measure. This was worked out by Bernabéu, Pich and Rius in 1991. The two transverse elements are equal and opposite: the correlation of the components normal to the production plane, and the correlation of the components in the plane. Their common strength is a single number, called C T T in the LEP literature: the difference of the squared axial and vector couplings of the Z to the tau, over their sum. In the Standard Model the tau couples to the Z almost purely axially, so C T T is 0.99. A purely vector coupling would give minus one, and both signs would flip. So the size and the sign of the transverse correlations measure the couplings. This C T T is the quantity that ALEPH and DELPHI measured in 1997, and we will measure it again.
 
 [click] How much depends on one thing: the angle between the tau and the beam. Watch the three numbers as the angle moves. C k k stays at one. The two transverse elements, C n n and C r r, are equal and opposite, and they follow the angle. At ninety degrees to the beam they reach plus one and minus one: that is the maximally entangled state of the previous slide. Towards the beam direction they fall to zero; at tree level the factor is sine squared over one plus cosine squared of the angle. The reason is simple: along the beam, the spin of the incoming electron tells which of the two configurations was produced. There is nothing left to interfere, and we are back to a mixture. So what one measures depends on which angles one selects. I will give the numbers for our selection when we come to the results.
 
