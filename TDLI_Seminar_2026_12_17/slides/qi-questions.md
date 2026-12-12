@@ -11,23 +11,23 @@ clicks: 3
 <StateHierarchy :step="$clicks" />
 <div>
 
-- **One matrix, three questions**
-  - all three come from the same 15 numbers
-- **Each has a bound**
-  - no state outside the class can pass it
-  - the claim is the distance above the bound
-- **<LaTeX formula="m_1, m_2" />**: the two largest eigenvalues of <LaTeX formula="C^{\mathsf T}C" />
-  - they give the CHSH value for the best axes
-- **What the Standard Model predicts**
-  - the state of the previous slide passes all three
-  - by the largest margin at 90° to the beam
-  - the numbers for our selection: with the results
+- **Three properties, in increasing strength**
+  - these are the three I report today
+  - the matrix also gives concurrence and magic (backup)
+- **The Bell test uses the CHSH combination**
+  - four spin correlations along chosen axes
+  - local hidden variables: at most 2
+  - quantum mechanics: at most <LaTeX formula="2\sqrt2" />
+  - <LaTeX formula="m_1, m_2" />: largest eigenvalues of <LaTeX formula="C^{\mathsf T}C" />, i.e. the best axes
+- **Standard Model expectation**
+  - <LaTeX formula="\tau" /> pairs from <LaTeX formula="Z" /> decay have all three properties
+  - most clearly at 90° to the beam
 
 </div>
 </div>
 
 <!--
-Suppose we had this matrix, measured. What could we say about the state? Quantum information gives a hierarchy of properties for a two-qubit state. I will use three.
+Suppose we had this matrix, measured. What could we say about the state? Quantum information gives a hierarchy of properties for a two-qubit state. I will use three. They are not the only ones: the same matrix also gives the concurrence, the magic and others, and those numbers are in the backup. These three are the ones I report today.
 
 [click] The weakest is entanglement. A state is entangled if it cannot be written as a mixture of product states. For our kind of state there is a simple witness: this combination of the diagonal elements, minus one. For any separable state it is zero or negative. If it is positive, the state is entangled.
 
