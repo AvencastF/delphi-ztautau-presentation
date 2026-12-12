@@ -7,11 +7,11 @@ clicks: 4
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.08fr 1fr; gap: 28px">
+<div class="cols top" style="--cols: minmax(0, 1.12fr) minmax(0, 1fr); gap: 26px">
 <div>
 <SpinAnalyser :step="$clicks" />
 <div class="fm"><div class="eq an"><LaTeX block formula="\frac{1}{\Gamma}\frac{d\Gamma}{d\cos\theta}=\frac12\big(1+\kappa\cos\theta\big)" /></div>
-<p class="note def"><LaTeX formula="\theta" />: angle between the <LaTeX formula="\tau" /> spin and the analyser <LaTeX formula="\mathbf h" /><br><LaTeX formula="\kappa" />: the analysing power, between 0 and 1</p></div>
+<p class="note def"><LaTeX formula="\theta" />: angle between the <LaTeX formula="\tau" /> spin and <LaTeX formula="\mathbf h" /><br><LaTeX formula="\kappa" />: analysing power, 0 to 1</p></div>
 </div>
 <div>
 
@@ -20,12 +20,11 @@ clicks: 4
 <div class="tab">
 <b>Decay</b><b>Share</b><b>Analyser</b><b><LaTeX formula="\kappa" /></b>
 <span v-click="1"><LaTeX formula="\pi\nu" /></span><span v-click="1">11%</span><span v-click="1">the <LaTeX formula="\pi" /> direction</span><span v-click="1" class="k">1</span>
-<span v-click="2"><LaTeX formula="\rho\nu\to\pi\pi^0\nu" /></span><span v-click="2">25%</span><span v-click="2">the <LaTeX formula="\rho" /> direction</span><span v-click="2" class="k lo">0.46</span>
-<span v-click="2"></span><span v-click="2"></span><span v-click="2"><LaTeX formula="2(q\!\cdot\!N)\,\mathbf q-q^2\,\mathbf N" /></span><span v-click="2" class="k">1</span>
+<span v-click="2" class="rho"><LaTeX formula="\rho\nu\to\pi\pi^0\nu" /></span><span v-click="2" class="rho">25%</span><span v-click="2" class="rho">the <LaTeX formula="\rho" /> direction</span><span v-click="2" class="k lo rho">0.46</span>
+<span v-click="2" class="rho nb"></span><span v-click="2" class="rho nb"></span><span v-click="2" class="rho nb"><LaTeX formula="\mathbf h\propto2(q\!\cdot\!N)\,\mathbf q-q^2\,\mathbf N" /></span><span v-click="2" class="k rho nb">1</span>
+<span v-click="2" class="rho"></span><span v-click="2" class="rho"></span><span v-click="2" class="rho fn"><LaTeX formula="q=p_\pi-p_{\pi^0}" />, <LaTeX formula="N=p_\nu" /><br>in the <LaTeX formula="\tau" /> rest frame, normalised to 1<br><a href="https://doi.org/10.1016/0370-2693(93)90101-M">Davier et al., PLB 306 (1993) 411</a></span><span v-click="2" class="rho"></span>
 <span v-click="3"><LaTeX formula="e\nu\nu,\ \mu\nu\nu" /></span><span v-click="3">35%</span><span v-click="3">the lepton direction</span><span v-click="3" class="k lo">0.33</span>
 </div>
-
-<p class="note def" v-click="2"><LaTeX formula="q=p_\pi-p_{\pi^0}" />, <LaTeX formula="N" />: the neutrino; in the <LaTeX formula="\tau" /> rest frame, normalised<br><a href="https://doi.org/10.1016/0370-2693(93)90101-M">Davier et al., PLB 306 (1993) 411</a></p>
 
 <div v-click="4">
 
@@ -62,9 +61,13 @@ This is not all or nothing: it is a distribution, one plus kappa times the cosin
 .cols ul > li { font-size:18.5px; margin-bottom:6px; white-space:nowrap; }
 .cols ul ul { margin-top:3px; }
 .cols ul ul > li { font-size:15.4px; line-height:1.6; margin-bottom:0; white-space:nowrap; }
-.tab { display:grid; grid-template-columns:auto auto 1fr auto; column-gap:14px; margin:2px 0 6px; }
-.tab > * { padding:8px 0; border-bottom:1px solid var(--model-line); font-size:15.5px; white-space:nowrap; color:var(--model-fg); }
-.tab > b { padding:0 0 6px; font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--model-muted); border-bottom:2px solid var(--model-muted); }
+.tab { display:grid; grid-template-columns:auto auto minmax(0, 1fr) auto; column-gap:0; margin:2px 0 10px; }
+.tab > * { padding:7px 7px; border-bottom:1px solid var(--model-line); font-size:15.5px; white-space:nowrap; color:var(--model-fg); }
+.tab > b { padding:0 7px 6px; font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--model-muted); border-bottom:2px solid var(--model-muted); }
 .tab .k { font-weight:700; font-size:17px; color:var(--task-cls); text-align:right; }
 .tab .k.lo { color:var(--model-accent); }
+.tab .rho { background:color-mix(in srgb, var(--task-cls) 7%, transparent); }
+.tab .rho.nb { border-bottom:0; padding-bottom:2px; }
+.tab .fn { padding-top:0; font-size:12.5px; line-height:1.5; color:var(--model-muted); }
+.tab .fn a { color:var(--blue); font-style:italic; text-decoration:none; border-bottom:0; }
 </style>
