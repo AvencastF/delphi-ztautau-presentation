@@ -1,28 +1,15 @@
 ---
 layout: model
-clicks: 3
+clicks: 4
 ---
 
 # From the events to the spin density matrix
 
-::subtitle::
-
-Selection, classification, neutrinos, fit
-
 ::stage::
 
-<Chain :step="$clicks" :steps="[
-  { t: 'Select', tone: 'data', l: ['one charged particle on each side, back to back', 'τ at large angle to the beam, |cos Θ| < 0.59', '38,000 events enter the fit, 30,000 of them in the 16 spin classes'] },
-  { t: 'Classify', tone: 'ml', l: ['16 classes of decay pairs', 'low-confidence events: control sample'] },
-  { t: 'Infer the neutrinos', tone: 'ml', l: ['16 sampled solutions per event', 'spin-analyser directions in the two τ rest frames'] },
-  { t: 'Fit', tone: 'fit', l: ['simulation reweighted as a function of the 15 coefficients', 'compared with data in bins of the decay angles', 'calibration factors and systematic uncertainties fitted together'] },
-]" />
+<MeasureChain :step="$clicks" />
 
-<p class="note why" style="margin-top:18px" v-click="3"><b>Why a fit, and not the model’s output directly</b>: the reconstructed angles are smeared and the classes are mixtures. The simulation, passed through the same model, tells how each true state appears after reconstruction. Whatever the model does to the data, it does to the simulation.</p>
-
-<style>
-.why { font-size:16.5px !important; line-height:1.4 !important; color:var(--model-fg) !important; padding:9px 14px; border-left:3px solid var(--model-accent); background:var(--model-panel); }
-</style>
+<div class="take" v-click="4"><b>The models sort and reconstruct. The fit measures.</b> Data and simulation pass through the same models.</div>
 
 <!--
 Here is the whole measurement in four steps.
@@ -39,3 +26,8 @@ We do not take the model's output as the truth. The angles it gives are smeared.
 
 So if the model smears an angle, it smears it in the same way in simulation, and the fit accounts for it. A worse model would give a larger uncertainty, not a wrong answer, as long as the simulation describes the detector. And whether the simulation describes the detector is what the systematic uncertainties are for.
 -->
+
+<style>
+.take { margin-top:22px; padding:13px 18px; font-size:18px; white-space:nowrap; color:var(--model-fg); background:var(--model-panel); border-left:3px solid var(--model-accent); }
+.take b { color:var(--model-accent); }
+</style>
