@@ -10,22 +10,22 @@ const hist = [10, 16, 25, 33, 38, 36, 29, 21, 14, 9]
     <div class="st a">
       <h4><i>1</i>Select</h4>
       <svg viewBox="0 0 120 64"><path d="M8 6 H112 L74 36 V58 H46 V36 Z" class="fun" /><circle v-for="k in 9" :key="k" :cx="18 + k * 9" :cy="13 + (k * 5 % 7)" r="2" class="d0" /><circle v-for="k in 3" :key="'s' + k" cx="60" :cy="38 + k * 5" r="2.2" class="d1" /></svg>
-      <b>38,000</b><span>events in the fit</span>
-      <p>one charged particle per side</p>
-      <u class="by none">selection cuts</u>
+      <b>37,894</b><span>events in the fit</span>
+      <p>from 52,243 after the preselection</p>
+      <u class="by none"><LaTeX formula="\tau" /> at large angle: <LaTeX formula="|\cos\Theta|<0.59" /></u>
     </div>
     <div class="st b" :class="{ off: step < 1 }">
       <h4><i>2</i>Classify</h4>
       <svg viewBox="0 0 120 64"><g transform="translate(34 4)"><template v-for="i in 4"><rect v-for="j in 4" :key="i + '-' + j" :x="(j - 1) * 14" :y="(i - 1) * 14" width="12" height="12" rx="2" :class="{ hot: i === 3 && j === 4 }" class="cl" /></template></g></svg>
       <b>16</b><span>decay classes</span>
-      <p><LaTeX formula="e,\ \mu,\ \pi" /> or <LaTeX formula="\rho" /> on each side</p>
+      <p>29,774 events; 8,120 as controls</p>
       <u class="by">EveNet, classification</u>
     </div>
     <div class="st c" :class="{ off: step < 2 }">
       <h4><i>3</i>Neutrinos</h4>
       <svg viewBox="0 0 120 64"><path d="M8 56 L112 28" class="trk" /><circle v-for="(d, i) in dots" :key="i" :cx="d[0]" :cy="d[1]" r="2.1" class="dr" /><path d="M8 56 L78 26" class="tau" /></svg>
       <b>16</b><span>draws per event</span>
-      <p>the <LaTeX formula="\tau" /> rest frames and angles</p>
+      <p>weight 1/16 each: one event</p>
       <u class="by">EveNet, diffusion</u>
     </div>
     <div class="st d" :class="{ off: step < 3 }">
