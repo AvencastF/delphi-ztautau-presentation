@@ -121,14 +121,6 @@ src: ./slides/foundation.md
 ---
 
 ---
-src: ./slides/evenet-heads-generative.md
----
-
----
-src: ./slides/evenet-neutrinos.md
----
-
----
 src: ./slides/finetune.md
 ---
 

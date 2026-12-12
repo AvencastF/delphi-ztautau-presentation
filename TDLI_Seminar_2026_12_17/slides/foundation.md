@@ -1,51 +1,41 @@
 ---
 layout: model
-clicks: 3
+clicks: 1
 ---
 
-# <EveNetMark />: a foundation model for collision events
+# <EveNetMark />: a foundation model
+
+<MyPaper j="Nat. Mach. Intell. 8 (2026) 1682" r="project lead" href="https://doi.org/10.1038/s42256-026-01322-9" />
 
 ::stage::
 
-<div class="cols" style="--cols: 1fr 1fr; gap: 34px; align-items:start; padding-top:26px">
-<div>
-
-<v-clicks>
-
-- **Input**: an event as a set of particles
-  - energy, direction, charge, type of each one
-- **Pretraining**: 500 million simulated LHC collisions
-  - ten Standard Model processes
-  - supervised and self-supervised tasks together
-- **Fine-tuning**: a small sample of the new problem
-  - the pretrained weights are the starting point
-
-</v-clicks>
-
-</div>
-<div>
-
-## Why it matters for this measurement
-
-- **Limited simulation** of a detector of the 1990s
-  - a pretrained model needs less of it: shown next, on a benchmark
-- **A generative head**
-  - for one event, many possible neutrino solutions
-  - a *distribution* of answers, not one answer
-
-</div>
+<div class="three">
+<div class="c a"><i>Pretrained at the LHC</i><b>500 million</b><p>simulated pp collisions at 13 TeV</p><p>one model, five kinds of task</p></div>
+<div class="c b"><i>Here: a transfer test</i><b>LHC → LEP</b><p>another collider and energy: e⁺e⁻, 91 GeV</p><p>simulation is unlimited here: a clean test</p></div>
+<div class="c g"><i>Generative heads</i><b>Diffusion</b><p>generates what the detector did not see</p><p>here: the neutrinos of the two τ decays</p></div>
 </div>
 
-<p class="src">EveNet: <a href="https://doi.org/10.1038/s42256-026-01322-9">Nature Machine Intelligence (2026)</a></p>
+<div class="arch"><EveNetArchitecture scene="core" :step="$clicks" /></div>
 
 <!--
-What is a foundation model, in our field? The idea is the same as for language models. Instead of training one network from zero for each analysis, one trains a large model once, on a very large and varied sample, to learn what is common. Then one adapts it to each specific problem with a much smaller sample.
+Now the model. EveNet is a foundation model for collision events. It is my paper, published this year in Nature Machine Intelligence; I led the project.
 
-[click] For us, the input is a collision event, represented as a set of particles. For each particle: its energy, its direction, its charge, what kind of particle it is. There is no natural order among them, so the architecture treats the event as a set, with attention between particles.
+The idea is the same as for language models. Instead of training one network from zero for each analysis, one trains a large model once, on a very large and varied sample, and then adapts it to each problem. EveNet was pretrained on 500 million simulated LHC collisions. The input is an event as a set of particles; the output can be five kinds of answers.
 
-[click] EveNet was pretrained on 500 million simulated LHC collisions from ten Standard Model processes, with several tasks at the same time. Some are supervised: what process is this, which particles come from the same parent. Some are self-supervised: hide part of the event and regenerate it.
+[click] Inside: shared stages put each particle in the context of the whole event, and several heads read that context. Three are discriminative: classification, assignment, segmentation. Two are generative, diffusion decoders.
 
-[click] Fine-tuning then starts from the pretrained weights and uses a small sample of the new problem.
+Two things matter for today. First, this measurement is a real test of transfer. The model was pretrained on proton collisions at 13 TeV and is used here on electron-positron collisions at 91 GeV, in a different detector. And the usual argument for pretraining, that simulation is scarce, does not apply: we run the DELPHI simulation ourselves and can produce as much as we want. So the question is clean: does pretraining at the LHC still help at LEP?
 
-Why does this matter here? Two reasons. First, simulation of a detector from the 1990s is expensive and limited. A model that has already learned kinematics and decay patterns needs less of it. Second, and more important, EveNet has generative heads. Given the visible particles of one event, it does not return one estimate of the neutrinos. It returns samples from the distribution of neutrino momenta compatible with what was seen. For an under-constrained problem this is the right kind of answer.
+Second, the diffusion head. Given the visible particles, it generates the particles that were not seen. For us, the neutrinos.
 -->
+
+<style>
+.three { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; }
+.three .c { padding:9px 14px 10px; border-radius:8px; background:var(--model-panel); border-top:3px solid var(--task-cls); }
+.three .c.b { border-top-color:var(--model-accent); } .three .c.g { border-top-color:var(--task-seg); }
+.three i { display:block; font-style:normal; font-size:11.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-muted); }
+.three b { display:block; margin:2px 0 4px; font-size:27px; line-height:1.1; font-weight:700; letter-spacing:-.03em; color:var(--task-cls); white-space:nowrap; }
+.three .b b { color:var(--model-accent); } .three .g b { color:var(--task-seg); }
+.three p { margin:0; font-size:12.6px; line-height:1.5; color:var(--model-fg); white-space:nowrap; }
+.arch { width:690px; margin:10px auto 0; }
+</style>
