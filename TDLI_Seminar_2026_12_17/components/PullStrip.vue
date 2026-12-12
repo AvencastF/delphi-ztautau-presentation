@@ -10,8 +10,8 @@ const rows = [
 ]
 const W = 900, L = 96, cw = (W - L) / 15, RH = 40
 const x = i => L + cw * (i + 0.5)
-const ym = v => 4 + RH / 2 - (v / 0.3) * (RH / 2)
-const yw = v => 4 + RH + 8 + RH / 2 - ((v - 1) / 0.1) * (RH / 2)
+const ym = v => 4 + RH / 2 - (v / 1) * (RH / 2)
+const yw = v => 4 + RH + 8 + RH / 2 - ((v - 1) / 0.5) * (RH / 2)
 const hot = r => Math.abs(r[1]) > 0.1
 </script>
 
@@ -26,8 +26,8 @@ const hot = r => Math.abs(r[1]) > 0.1
       </g>
       <text x="0" :y="ym(0) - 2" class="rl">pull mean</text><text x="0" :y="ym(0) + 11" class="rs">expected 0</text>
       <text x="0" :y="yw(1) - 2" class="rl">pull width</text><text x="0" :y="yw(1) + 11" class="rs">expected 1</text>
-      <text :x="L - 4" :y="ym(0.3) + 7" class="tk">+0.3</text><text :x="L - 4" :y="ym(-0.3) + 1" class="tk">−0.3</text>
-      <text :x="L - 4" :y="yw(1.1) + 7" class="tk">1.1</text><text :x="L - 4" :y="yw(0.9) + 1" class="tk">0.9</text>
+      <text :x="L - 4" :y="ym(1) + 7" class="tk">+1</text><text :x="L - 4" :y="ym(-1) + 1" class="tk">−1</text>
+      <text :x="L - 4" :y="yw(1.5) + 7" class="tk">1.5</text><text :x="L - 4" :y="yw(0.5) + 1" class="tk">0.5</text>
       <g v-for="(r, i) in rows" :key="i">
         <g :class="{ hot: hot(r) }"><line :x1="x(i)" :x2="x(i)" :y1="ym(r[1] - r[2])" :y2="ym(r[1] + r[2])" class="eb" /><circle :cx="x(i)" :cy="ym(r[1])" r="3.6" class="pt" /></g>
         <line :x1="x(i)" :x2="x(i)" :y1="yw(r[3] - r[4])" :y2="yw(r[3] + r[4])" class="eb" /><circle :cx="x(i)" :cy="yw(r[3])" r="3.6" class="pt" />
