@@ -30,7 +30,7 @@ const rows = [
 .side { position:absolute; left:-30px; top:50%; transform:rotate(-90deg); font-size:12px; color:var(--model-muted); white-space:nowrap; }
 .tb { display:grid; grid-template-columns:40px repeat(4, minmax(0, 1fr)); gap:4px; align-items:stretch; }
 .h { font-style:normal; font-size:17px; text-align:center; align-self:center; color:var(--ink); }
-.cell { height:50px; display:flex; flex-direction:column; align-items:center; justify-content:center; border-radius:6px; background:color-mix(in srgb, var(--model-muted) 9%, transparent); }
+.cell { height:42px; display:flex; flex-direction:column; align-items:center; justify-content:center; border-radius:6px; background:color-mix(in srgb, var(--model-muted) 9%, transparent); }
 .cell.f { background:color-mix(in srgb, var(--task-cls) 16%, transparent); } .cell.d { background:color-mix(in srgb, var(--task-cls) 34%, transparent); }
 .cell b { font-size:17px; line-height:1.1; color:var(--ink); } .cell small { font-size:11px; color:var(--model-muted); } .cell.x small { font-size:13px; }
 .cap { margin:8px 0 0 44px; font-size:12px; color:var(--model-muted); white-space:nowrap; }
