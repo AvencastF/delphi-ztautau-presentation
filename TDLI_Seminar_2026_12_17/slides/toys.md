@@ -3,7 +3,7 @@ layout: model
 clicks: 2
 ---
 
-# Validation: linearity and coverage
+# Validation: signal injection and pulls
 
 ::stage::
 
@@ -11,18 +11,18 @@ clicks: 2
 <figure class="plot"><img src="/figures/validation_3_linearity.png" alt="Fitted against injected values of the coefficients"></figure>
 <div>
 
-- **Injection test**
-  - 57 spin states, by reweighting the simulation
-  - 100 pseudo-experiments each, full fit
+- **Signal-injection test**
+  - 57 injected spin states, by reweighting
+  - 100 pseudo-experiments per state, full fit
 
 <v-clicks>
 
-- **Linearity: fitted against injected**
+- **Linearity: fitted vs injected value**
   - correlations: slopes 0.97 to 1.05
   - polarisations: slopes 0.88 to 1.03
-- **Coverage: 2000 pseudo-experiments**
-  - pull widths 0.96 to 1.04
-  - the quoted uncertainties are correct
+- **Pulls: 2000 pseudo-experiments**
+  - widths 0.96 to 1.04
+  - means compatible with 0; exceptions in backup
 
 </v-clicks>
 
@@ -36,7 +36,7 @@ We take the simulation, reweight it to a different spin state, generate pseudo-e
 
 [click] The points lie on the diagonal. For the nine correlations the slopes are between 0.97 and 1.05. For the polarisations between 0.88 and 1.03; the longitudinal polarisation of one tau is low, and has a small offset, which is documented and small against its uncertainty. C_kk can only be moved a little by reweighting, so its slope is not constrained.
 
-[click] And the uncertainties. In 2000 pseudo-experiments the spread of the fitted values, divided by the uncertainty the fit quotes, is between 0.96 and 1.04 for all quantities. So the uncertainties are neither too small nor too large.
+[click] And the pulls. In 2000 pseudo-experiments the spread of the fitted values, divided by the uncertainty the fit quotes, is between 0.96 and 1.04 for all quantities. So the uncertainties are neither too small nor too large.
 
 This tests the fit and the models, given the simulation. Whether the simulation is right is the job of the calibration factors and the systematic uncertainties.
 -->

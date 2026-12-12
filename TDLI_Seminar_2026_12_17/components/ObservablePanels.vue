@@ -39,7 +39,7 @@ const panels = numbers.panels.map((p, k) => {
       <text class="tick" :x="p.x0" :y="p.y0 + ch + 10">0</text>
       <text class="tick" :x="p.x0 + cw" :y="p.y0 + ch + 10" text-anchor="end">1</text>
     </g>
-    <text class="cap" :x="L" :y="H - 4">upper: events against the product · lower: right − left asymmetry against its absolute value · points: data, line: fit</text>
+    <text class="cap" :x="L" :y="H - 4">upper: events · lower: asymmetry · points: data · line: post-fit prediction</text>
   </svg>
 </template>
 

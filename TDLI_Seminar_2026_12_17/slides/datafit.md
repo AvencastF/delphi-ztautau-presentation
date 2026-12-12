@@ -2,7 +2,7 @@
 layout: model
 ---
 
-# Validation: the fit in data
+# Validation: post-fit distributions in data
 
 ::stage::
 
@@ -11,15 +11,15 @@ layout: model
 <div>
 
 - **Nine panels: <LaTeX formula="\cos\theta^+_i\cos\theta^-_j" />**
-  - the mean of each is proportional to <LaTeX formula="C_{ij}" />
-  - points: data; line: the fit
-- **Lower strips: the asymmetry**
-  - (right − left) / (right + left)
+  - mean proportional to <LaTeX formula="C_{ij}" />
+  - points: data; line: post-fit prediction
+- **Lower strips: asymmetry**
+  - <LaTeX formula="(N_+-N_-)/(N_++N_-)" /> in bins of <LaTeX formula="|\cos\theta^+_i\cos\theta^-_j|" />
   - <LaTeX formula="C_{rr}" /> panel: 3% overall, 14% in the tails
 
-<div class="gof"><b><LaTeX formula="p=0.78" /></b><div><strong>Goodness of fit</strong><span><LaTeX formula="\chi^2=2556" /> for about 2600 bins</span><span>probability from pseudo-experiments</span></div></div>
+<div class="gof"><b><LaTeX formula="p=0.78" /></b><div><strong>Goodness of fit</strong><span><LaTeX formula="\chi^2=2556" /> for about 2600 bins</span><span><LaTeX formula="p" />-value from pseudo-experiments</span></div></div>
 
-<p class="note" style="white-space:nowrap">The 16 classes are summed here; the fit uses them separately.</p>
+<p class="note" style="white-space:nowrap">Sum of the 16 classes; the fit uses them separately.</p>
 
 </div>
 </div>
