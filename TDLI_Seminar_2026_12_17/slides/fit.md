@@ -5,10 +5,6 @@ clicks: 3
 
 # One fit for everything
 
-::subtitle::
-
-The 15 coefficients, the calibration of the simulation and the systematic uncertainties, determined together
-
 ::stage::
 
 <div class="cols top" style="--cols: 1.05fr 1fr; gap: 34px">

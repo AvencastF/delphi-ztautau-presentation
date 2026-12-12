@@ -5,10 +5,6 @@ clicks: 3
 
 # Bell-nonlocal: every expression, side by side <span class="prelim">preliminary</span>
 
-::subtitle::
-
-CHSH combinations evaluated on the measured state · with axes fixed in advance, and maximised over the axes
-
 ::stage::
 
 <div class="cols top" style="--cols: 1.62fr 1fr; gap: 30px">

@@ -4,10 +4,6 @@ layout: model
 
 # The nine correlation observables in data
 
-::subtitle::
-
-Products of the two decay-angle cosines, one panel per element of <LaTeX formula="C" /> · points: data, line: fit
-
 ::stage::
 
 <div class="cols" style="--cols: 1.62fr 1fr; gap: 26px">

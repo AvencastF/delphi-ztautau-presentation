@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-The same events, analysed in four ways · expected statistical uncertainty on <LaTeX formula="C_{TT}" />
+The same events, analysed in four ways
 
 ::stage::
 
@@ -28,7 +28,7 @@ The same events, analysed in four ways · expected statistical uncertainty on <L
   - Gaussian estimate, statistical only
   - full treatment: expected <LaTeX formula="4.5\sigma" />, observed <LaTeX formula="5.2\sigma" />
 
-<p class="note">Right column of the chart: expected significance of the best-axes CHSH. Expected values, statistical uncertainty only; the steps depend on their order.</p>
+<p class="note">Bars: expected statistical uncertainty on <LaTeX formula="C_{TT}" />. Right column of the chart: expected significance of the best-axes CHSH. Expected values, statistical uncertainty only; the steps depend on their order.</p>
 
 </div>
 </div>

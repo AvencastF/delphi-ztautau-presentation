@@ -4,10 +4,6 @@ layout: model
 
 # In context
 
-::subtitle::
-
-Quantum-state measurements at colliders, with what each one determines
-
 ::stage::
 
 <div class="tight">

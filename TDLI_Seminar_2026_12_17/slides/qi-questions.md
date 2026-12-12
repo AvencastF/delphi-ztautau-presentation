@@ -5,10 +5,6 @@ clicks: 3
 
 # From a matrix to quantum statements
 
-::subtitle::
-
-Three nested properties of a two-qubit state, each with a criterion on the measured <LaTeX formula="C" />
-
 ::stage::
 
 <div class="cols" style="--cols: 1.3fr 1fr; gap: 30px">

@@ -6,7 +6,7 @@ layout: model
 
 ::subtitle::
 
-An independent analysis of DELPHI open data · not a result of the DELPHI collaboration
+An independent analysis of DELPHI open data
 
 ::stage::
 

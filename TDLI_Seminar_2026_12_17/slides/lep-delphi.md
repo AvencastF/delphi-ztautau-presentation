@@ -6,7 +6,7 @@ layout: model
 
 ::subtitle::
 
-The electron–positron collider at CERN, 1989–2000, in the 27 km tunnel that now holds the LHC
+CERN, 1989–2000
 
 ::stage::
 

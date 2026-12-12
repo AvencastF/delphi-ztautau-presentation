@@ -7,7 +7,7 @@ clicks: 4
 
 ::subtitle::
 
-The <LaTeX formula="\tau" /> lives <LaTeX formula="3\times10^{-13}" /> s and flies about 2 mm: its decay is the only spin measurement we get
+The decay is the only spin measurement we get
 
 ::stage::
 

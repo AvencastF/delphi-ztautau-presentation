@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-<LaTeX formula="e^+e^-\to Z\to\tau^+\tau^-" /> · the most general spin state of two spin-½ particles
+<LaTeX formula="e^+e^-\to Z\to\tau^+\tau^-" />
 
 ::stage::
 

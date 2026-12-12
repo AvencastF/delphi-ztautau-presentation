@@ -5,10 +5,6 @@ clicks: 3
 
 # The obstacle: the neutrinos
 
-::subtitle::
-
-Every <LaTeX formula="\tau" /> decay hides at least one · two to four neutrinos per event, none detected
-
 ::stage::
 
 <div class="cols top" style="--cols: 1fr 1.05fr; gap: 34px">

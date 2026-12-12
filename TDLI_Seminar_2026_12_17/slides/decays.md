@@ -4,10 +4,6 @@ layout: model
 
 # Where the information sits
 
-::subtitle::
-
-Share of events and of the sensitivity to the spin correlations, by reconstructed class of decay pair · expected, from the fit
-
 ::stage::
 
 <div class="cols top" style="--cols: 1.3fr 1fr; gap: 34px">
@@ -32,7 +28,7 @@ Share of events and of the sensitivity to the spin correlations, by reconstructe
 - **Leptonic decays**: little spin information
   - but they fix the composition and the calibration
 
-<p class="note">Effective analysing power after reconstruction; the ideal value is 1 for hadronic pairs. <LaTeX formula="\ell=e,\mu" />.<br>Classes are mixtures: 59% of the <LaTeX formula="\rho\rho" /> class is true <LaTeX formula="\rho\rho" />, 30% is <LaTeX formula="a_1" />. The fit models the mixture.</p>
+<p class="note">Expected values, from the fit. Effective analysing power after reconstruction; the ideal value is 1 for hadronic pairs. <LaTeX formula="\ell=e,\mu" />.<br>Classes are mixtures: 59% of the <LaTeX formula="\rho\rho" /> class is true <LaTeX formula="\rho\rho" />, 30% is <LaTeX formula="a_1" />. The fit models the mixture.</p>
 
 </div>
 </div>

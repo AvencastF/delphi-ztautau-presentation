@@ -6,7 +6,7 @@ layout: model
 
 ::subtitle::
 
-Pulls of the coefficients and of the derived quantities · 2000 pseudo-experiments
+2000 pseudo-experiments
 
 ::stage::
 

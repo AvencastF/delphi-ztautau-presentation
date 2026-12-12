@@ -5,10 +5,6 @@ clicks: 4
 
 # How to read these results
 
-::subtitle::
-
-What is claimed, what is not, and what stands behind each number
-
 ::stage::
 
 <div class="cols top" style="--cols: 1fr 1fr; gap: 36px; padding-top:22px">

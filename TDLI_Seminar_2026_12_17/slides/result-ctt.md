@@ -5,10 +5,6 @@ clicks: 2
 
 # Transverse correlations, then and now <span class="prelim">preliminary</span>
 
-::subtitle::
-
-The two quantities LEP measured in 1997, from the same kind of data
-
 ::stage::
 
 <div class="cols top" style="--cols: 1.45fr 1fr; gap: 34px">

@@ -6,7 +6,7 @@ layout: model
 
 ::subtitle::
 
-Same 2.66 million simulated events in every row · expected fits, statistical uncertainty only
+Expected, statistical uncertainty only
 
 ::stage::
 
@@ -18,4 +18,4 @@ Same 2.66 million simulated events in every row · expected fits, statistical un
 | EveNet | direction | 16 | 0.080 | 0.156 | 2.8σ |
 | EveNet | full <LaTeX formula="\pi,\pi^0" /> | 16 | <span class="win">0.047</span> | <span class="win">0.092</span> | <span class="win">4.9σ</span> |
 
-<p class="note">“Visible axis” is our own approximation of a classical reconstruction, not DELPHI’s code. Training from scratch instead of from the pretrained model was not propagated to the fit; in the machine-learning metrics the difference is about 10%.</p>
+<p class="note">Same 2.66 million simulated events in every row. “Visible axis” is our own approximation of a classical reconstruction, not DELPHI’s code. Training from scratch instead of from the pretrained model was not propagated to the fit; in the machine-learning metrics the difference is about 10%.</p>

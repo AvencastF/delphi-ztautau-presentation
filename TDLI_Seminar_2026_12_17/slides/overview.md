@@ -3,11 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# What I will show today
-
-::subtitle::
-
-DELPHI open data, 1992–1995 · independent analysis, not a DELPHI collaboration result · first public results <span class="prelim">preliminary</span>
+# What I will show today <span class="prelim">preliminary</span>
 
 ::stage::
 
@@ -26,6 +22,8 @@ DELPHI open data, 1992–1995 · independent analysis, not a DELPHI collaboratio
   - it infers the neutrinos that every <LaTeX formula="\tau" /> decay hides
 
 </v-clicks>
+
+<p class="note" style="margin-top:14px">Independent analysis of DELPHI open data, 1992–1995; not a DELPHI collaboration result. First public results.</p>
 
 </div>
 <StateHierarchy results :step="$clicks >= 2 ? 3 : 0" />

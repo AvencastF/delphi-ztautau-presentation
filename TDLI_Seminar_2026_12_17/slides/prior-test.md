@@ -5,10 +5,6 @@ clicks: 4
 
 # Does the model put the answer in?
 
-::subtitle::
-
-The neutrino model is trained on simulation with Standard Model spin correlations
-
 ::stage::
 
 <div class="cols top" style="--cols: 1.08fr 1fr; gap: 34px">

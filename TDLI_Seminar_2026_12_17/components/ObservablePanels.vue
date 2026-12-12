@@ -2,8 +2,8 @@
 // The nine products of decay-angle cosines in data, with the fit: the distribution and, below it,
 // the right-minus-left asymmetry in bins of the absolute value.  Numbers: data/observables.json.
 import numbers from '../data/observables.json'
-const W = 660, H = 432, L = 34, T = 6, gx = 12, gy = 30
-const cw = (W - L - 2 * gx) / 3, ch = (H - T - 2 * gy - 22) / 3, top = ch * 0.6, low = ch * 0.34
+const W = 660, H = 446, L = 34, T = 6, gx = 12, gy = 30
+const cw = (W - L - 2 * gx) / 3, ch = (H - T - 2 * gy - 36) / 3, top = ch * 0.6, low = ch * 0.34
 const lo = -8, hi = 24                                           // asymmetry range, per cent
 const panels = numbers.panels.map((p, k) => {
   const x0 = L + (k % 3) * (cw + gx), y0 = T + Math.floor(k / 3) * (ch + gy), nb = p.data.length
@@ -39,7 +39,7 @@ const panels = numbers.panels.map((p, k) => {
       <text class="tick" :x="p.x0" :y="p.y0 + ch + 10">0</text>
       <text class="tick" :x="p.x0 + cw" :y="p.y0 + ch + 10" text-anchor="end">1</text>
     </g>
-    <text class="cap" :x="L" :y="H - 5">upper: events against the product · lower: right − left asymmetry against its absolute value</text>
+    <text class="cap" :x="L" :y="H - 4">upper: events against the product · lower: right − left asymmetry against its absolute value · points: data, line: fit</text>
   </svg>
 </template>
 

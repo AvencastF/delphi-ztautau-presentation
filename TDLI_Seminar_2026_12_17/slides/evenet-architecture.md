@@ -6,10 +6,6 @@ transition: fade
 
 # <EveNetMark /> architecture
 
-::subtitle::
-
-One shared representation, five task heads
-
 ::stage::
 
 <EveNetArchitecture scene="core" :step="$clicks" />

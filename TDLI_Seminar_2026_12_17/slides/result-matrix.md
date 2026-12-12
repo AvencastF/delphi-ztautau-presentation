@@ -5,10 +5,6 @@ clicks: 3
 
 # The measured spin density matrix <span class="prelim">preliminary</span>
 
-::subtitle::
-
-All 15 coefficients from one fit to data · value ± total uncertainty
-
 ::stage::
 
 <div class="cols top" style="--cols: 1fr 1fr; gap: 30px">
@@ -16,7 +12,7 @@ All 15 coefficients from one fit to data · value ± total uncertainty
 <SpinMatrix title="Correlation matrix C · measured"
   :c="[[0.73, -0.06, 0.01], [0.07, -0.69, 0.06], [0.07, -0.03, 1.06]]"
   :e="[[0.05, 0.06, 0.06], [0.06, 0.06, 0.06], [0.06, 0.06, 0.06]]" />
-<p class="note" style="margin-top:12px">Polarisations: <LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" /> (reference 0.14); the four transverse components are each measured to <LaTeX formula="\pm0.02" /> and compatible with zero.</p>
+<p class="note" style="margin-top:12px">Value ± total uncertainty, all from one fit to data. Polarisations: <LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" /> (reference 0.14); the four transverse components are each measured to <LaTeX formula="\pm0.02" /> and compatible with zero.</p>
 </div>
 <div>
 

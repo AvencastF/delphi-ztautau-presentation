@@ -5,10 +5,6 @@ clicks: 2
 
 # The pair is entangled, and steerable <span class="prelim">preliminary</span>
 
-::subtitle::
-
-Two properties of the measured state, each against a bound that no state outside the class can pass
-
 ::stage::
 
 <div class="cols top" style="--cols: 1.5fr 1fr; gap: 34px">

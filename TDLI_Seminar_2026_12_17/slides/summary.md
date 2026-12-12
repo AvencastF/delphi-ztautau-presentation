@@ -3,11 +3,7 @@ layout: model
 clicks: 2
 ---
 
-# Summary and what comes next
-
-::subtitle::
-
-A thirty-year-old dataset, a model of today <span class="prelim">preliminary</span>
+# Summary and what comes next <span class="prelim">preliminary</span>
 
 ::stage::
 

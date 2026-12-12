@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-The model proposes; the fit decides, and carries the uncertainties
+The model proposes; the fit decides
 
 ::stage::
 

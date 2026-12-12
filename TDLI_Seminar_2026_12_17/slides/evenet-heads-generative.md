@@ -6,10 +6,6 @@ transition: fade
 
 # Two heads that generate
 
-::subtitle::
-
-Diffusion decoders: a distribution of answers, not a single one
-
 ::stage::
 
 <EveNetHeads mode="generative" :step="$clicks" />

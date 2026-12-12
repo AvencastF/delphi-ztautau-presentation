@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-Open data are not analysis-ready data: what we rebuilt before any physics
+Open data are not analysis-ready data
 
 ::stage::
 

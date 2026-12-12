@@ -6,7 +6,7 @@ layout: model
 
 ::subtitle::
 
-Systematic uncertainty in units of the statistical one · observed fit, 28 sources and simulation statistics
+In units of the statistical uncertainty
 
 ::stage::
 

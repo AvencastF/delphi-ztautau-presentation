@@ -4,10 +4,6 @@ layout: model
 
 # Significance from pseudo-experiments <span class="prelim">preliminary</span>
 
-::subtitle::
-
-Up to 5 × 10⁷ simulated experiments at the bound, each refitted, systematic uncertainties included
-
 ::stage::
 
 <div class="cols" style="--cols: 1.7fr 1fr; gap: 26px">
@@ -22,7 +18,7 @@ Up to 5 × 10⁷ simulated experiments at the bound, each refitted, systematic u
   - good for the fixed-axis expressions
   - too optimistic for the best-axes CHSH: <LaTeX formula="5.8\sigma" /> would be quoted instead of <LaTeX formula="5.2\sigma" />
 
-<p class="note"><LaTeX formula="\sqrt q" />: distance of the data from the bound, in the fit’s own units. Ranges at 95%: 4.89–5.31 (mean, 4 toys), 5.04–5.40 (best axes, 5 toys).</p>
+<p class="note">Up to 5 × 10⁷ pseudo-experiments at the bound, each refitted with the systematic uncertainties. Ranges at 95%: 4.89–5.31 (mean, 4 toys), 5.04–5.40 (best axes, 5 toys).</p>
 
 </div>
 </div>

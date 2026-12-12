@@ -4,10 +4,6 @@ layout: model
 
 # Definitions
 
-::subtitle::
-
-Everything is a function of the matrix <LaTeX formula="C" />, measured for <LaTeX formula="\lvert\cos\Theta\rvert<0.59" />
-
 ::stage::
 
 | Quantity | Definition | Bound | Reference |
@@ -18,4 +14,4 @@ Everything is a function of the matrix <LaTeX formula="C" />, measured for <LaTe
 | Bell, best axes | <LaTeX formula="2\sqrt{m_1+m_2}" />, <LaTeX formula="m_i" /> eigenvalues of <LaTeX formula="C^{\mathsf T}C" /> | <LaTeX formula="\le 2" /> local | Horodecki, PLA 200 (1995) 340 |
 | Transverse correlations | <LaTeX formula="C_{TT}=\dfrac{C_{nn}-C_{rr}}{2D},\ C_{TN}=\dfrac{C_{nr}+C_{rn}}{2D}" /> | none | Bernabéu, Rius, Pich, PLB 257 (1991) 219 |
 
-<p class="note"><LaTeX formula="D=\langle\sin^2\Theta/(1+\cos^2\Theta)\rangle=0.79" /> in our angular range. The conversion of <LaTeX formula="C_{TT}" />, <LaTeX formula="C_{TN}" /> to our axes is ours.</p>
+<p class="note">Everything is a function of the matrix <LaTeX formula="C" />, measured for <LaTeX formula="\lvert\cos\Theta\rvert<0.59" />. <LaTeX formula="D=\langle\sin^2\Theta/(1+\cos^2\Theta)\rangle=0.79" /> in our angular range. The conversion of <LaTeX formula="C_{TT}" />, <LaTeX formula="C_{TN}" /> to our axes is ours.</p>

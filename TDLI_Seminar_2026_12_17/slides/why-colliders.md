@@ -5,10 +5,6 @@ clicks: 2
 
 # Entanglement at high energy
 
-::subtitle::
-
-Quantum correlations are well tested with photons and atoms at eV energies; colliders reach <LaTeX formula="10^{11}" /> eV
-
 ::stage::
 
 <div class="cols top" style="--cols: 300px minmax(0, 1fr); gap: 20px">

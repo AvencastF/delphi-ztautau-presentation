@@ -5,10 +5,6 @@ clicks: 3
 
 # <EveNetMark />: a foundation model for collision events
 
-::subtitle::
-
-Learn once what is common to all collisions, then adapt to each analysis · <a href="https://doi.org/10.1038/s42256-026-01322-9" style="font-style:italic;color:var(--blue);text-decoration:none">Nature Machine Intelligence (2026)</a>
-
 ::stage::
 
 <div class="cols" style="--cols: 1fr 1fr; gap: 34px; align-items:start; padding-top:26px">
@@ -39,6 +35,8 @@ Learn once what is common to all collisions, then adapt to each analysis · <a h
 
 </div>
 </div>
+
+<p class="src">EveNet: <a href="https://doi.org/10.1038/s42256-026-01322-9">Nature Machine Intelligence (2026)</a></p>
 
 <!--
 What is a foundation model, in our field? The idea is the same as for language models. Instead of training one network from zero for each analysis, one trains a large model once, on a very large and varied sample, to learn what is common. Then one adapts it to each specific problem with a much smaller sample.

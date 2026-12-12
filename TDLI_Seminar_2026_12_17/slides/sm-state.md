@@ -5,10 +5,6 @@ clicks: 3
 
 # What the Standard Model predicts
 
-::subtitle::
-
-At the <LaTeX formula="Z" /> pole the two spins are almost maximally correlated
-
 ::stage::
 
 <div class="cols top" style="--cols: 1fr 1.02fr; gap: 36px">

@@ -5,10 +5,6 @@ clicks: 2
 
 # Fine-tuned to DELPHI: two tasks
 
-::subtitle::
-
-From LHC proton collisions at 13 TeV to LEP electron–positron collisions at 91 GeV
-
 ::stage::
 
 <div class="cols top" style="--cols: 1fr 1fr; gap: 36px; height:auto">
