@@ -7,6 +7,8 @@ clicks: 3
 
 ::stage::
 
+<p class="q"><b>Question</b>Does a neutrino model trained on Standard Model simulation bias the result towards the Standard Model?</p>
+
 <div class="proc">
 <div class="p"><i>Classifier</i><b>nominal</b><p>trained on KKMC, unchanged</p></div>
 <span>→</span>
@@ -37,6 +39,8 @@ The test on central values is the injection test on the next slide.
 -->
 
 <style>
+.q { margin:0 0 12px; padding:8px 16px; font-size:16.5px; white-space:nowrap; color:var(--ink); background:color-mix(in srgb, var(--model-accent) 9%, transparent); border-left:3px solid var(--model-accent); }
+.q b { margin-right:12px; font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--model-accent); }
 .proc { display:grid; grid-template-columns:minmax(0, .9fr) 20px minmax(0, 1.1fr) 20px minmax(0, 1fr); align-items:center; column-gap:6px; margin-bottom:14px; }
 .proc > span { font-size:20px; color:var(--model-muted); text-align:center; }
 .proc .p { min-width:0; overflow:hidden; padding:7px 14px 8px; border-radius:8px; background:var(--model-panel); border-top:3px solid var(--model-muted); }
