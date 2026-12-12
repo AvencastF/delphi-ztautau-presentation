@@ -11,16 +11,17 @@ clicks: 3
 <StateHierarchy :step="$clicks" />
 <div>
 
-- **All three are computed from the same 15 numbers**
-- **Each has a bound** that no state outside the class can pass
-  - the claim is the distance from the bound
+- **One matrix, three questions**
+  - all three come from the same 15 numbers
+- **Each has a bound**
+  - no state outside the class can pass it
+  - the claim is the distance above the bound
 - **<LaTeX formula="m_1, m_2" />**: the two largest eigenvalues of <LaTeX formula="C^{\mathsf T}C" />
-  - the CHSH value for the best choice of axes
-- **The Standard Model state**, at scattering angle <LaTeX formula="\Theta" />
-  - <LaTeX formula="2D,\ \sqrt{1+2D^2},\ 2\sqrt{1+D^2}" />
-  - above each bound at every angle; largest at 90°
-
-<p class="note">With <LaTeX formula="C\simeq\mathrm{diag}(D,-D,1)" /> of the previous slide. The measured values depend on the angular range selected.</p>
+  - they give the CHSH value for the best axes
+- **What the Standard Model predicts**
+  - the state of the previous slide passes all three
+  - by the largest margin at 90° to the beam
+  - the numbers for our selection: with the results
 
 </div>
 </div>
@@ -36,9 +37,15 @@ Suppose we had this matrix, measured. What could we say about the state? Quantum
 
 The three classes are nested. Every Bell-nonlocal state is steerable, every steerable state is entangled, and not the other way round.
 
-Put in the Standard Model matrix of the previous slide. The three quantities become simple functions of D, the angular factor: two D, the square root of one plus two D squared, and two times the square root of one plus D squared. Each is above its bound at every angle except exactly along the beam, and largest at ninety degrees. So the predicted state is inside all three classes, and by how much depends on the angular range one selects. The numbers for our selection come with the results.
+What does the Standard Model predict here? Take the state of the previous slide and evaluate the three quantities on it. It passes all three bounds: the predicted tau pair is entangled, steerable and Bell-nonlocal. The margin is largest at ninety degrees to the beam and shrinks towards the beam direction, so the predicted numbers depend on the angular range one selects. I will give them for our selection together with the results.
 
 Note the logic. We do not run a Bell experiment with detectors set at chosen angles. We measure the state, and we evaluate these quantities on the measured state. I will come back to what this implies at the end.
 
 So much for what we want. Now, how does one measure a spin correlation at all?
 -->
+
+<style>
+.cols ul > li { font-size:18.5px; margin-bottom:12px; white-space:nowrap; }
+.cols ul ul { margin-top:3px; }
+.cols ul ul > li { font-size:15.4px; line-height:1.58; margin-bottom:0; white-space:nowrap; }
+</style>
