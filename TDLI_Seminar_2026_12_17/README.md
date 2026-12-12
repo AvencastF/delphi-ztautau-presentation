@@ -112,3 +112,7 @@ from report.md.
 ## Part 1 reordered, 2026-12-12
 
 Owner asked to follow the talks of the 2024 Pittsburgh workshop "Exploring Quantum Mechanics in High Energy Physics" (indico.global/event/806; read: Afik, Howarth, Barr, Fabbri). Their order: the particle, its decay as a spin analyser, the angular distribution, then the quantum-information criteria. Part 1 now runs: tau-lepton (new), analysers, spin-correlation (new), two-qubits, sm-state, qi-questions, why-colliders, landscape, neutrino-problem. Titles are plain topic names. The distribution on the spin-correlation slide is the textbook form with the deck's sign convention (1 + kappa cos theta); tau properties are PDG values quoted from memory, to be checked.
+
+## Part 2 rewritten, 2026-12-12
+
+Owner asked to follow the Electron-Positron Alliance talks (ee-alliance.org/home/talk; read: J. Zhang Hard Probes 2026 and QCD@LHC 2025, Y. Chen SQM 2026, C. Mo ICHEP 2026). Their order: LEP, the DELPHI detector, the DELPHI open data (release, restored simulation, thanks), then the reanalysis. Part 2 now: lep-delphi (with DelphiLayers), open-data (new), rebuild. Release date (August 2024), the DELSIM statement, the technical note arXiv:2510.18762 and the names thanked are taken from those talks. Detector layer order, the 1.2 T field and "about 4 million Z decays each" are from memory, to be checked.

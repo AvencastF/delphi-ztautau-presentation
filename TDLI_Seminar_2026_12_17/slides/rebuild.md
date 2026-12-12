@@ -3,22 +3,18 @@ layout: model
 clicks: 3
 ---
 
-# Analysing archived DELPHI data
-
-::subtitle::
-
-Open data are not analysis-ready data
+# The reanalysis
 
 ::stage::
 
-<Chain :step="$clicks" :steps="[
-  { t: 'The archive', tone: 'data', l: ['2.2 million events in the leptonic stream, 1992–1995, 132 pb⁻¹', 'the original reconstruction software, kept running in containers'] },
-  { t: 'Our own simulation', tone: 'sim', l: ['16 million generated τ pairs with full spin correlations (KKMC, TAUOLA)', 'backgrounds: electron pairs, muon pairs, two-photon events', 'DELPHI’s detector simulation, year by year'] },
-  { t: 'A modern data format', tone: 'data', l: ['data and simulation converted to EDM4hep', 'generator-level spin information kept for every simulated event'] },
-  { t: 'Calibration, again', tone: 'fit', l: ['momentum scale and resolution, photon energies, particle identification', 'measured again on control samples in data', 'each correction with an uncertainty that enters the fit'] },
-]" />
+<div class="steps">
+<div class="row data"><span class="n">1</span><h3>The archive</h3><div class="pts"><p>2.2 million events in the leptonic stream, 1992–1995</p><p>the original reconstruction software, running in containers</p></div></div>
+<div class="row sim" v-click="1"><span class="n">2</span><h3>Simulation</h3><div class="pts"><p>16 million <LaTeX formula="\tau" /> pairs with spin correlations (KKMC, TAUOLA)</p><p>backgrounds: electron pairs, muon pairs, two-photon events</p><p>the DELPHI detector simulation, year by year</p></div></div>
+<div class="row data" v-click="2"><span class="n">3</span><h3>Data format</h3><div class="pts"><p>data and simulation converted to EDM4hep</p><p>generator spin information kept for every simulated event</p></div></div>
+<div class="row fit" v-click="3"><span class="n">4</span><h3>Calibration</h3><div class="pts"><p>momentum, photon energy, particle identification</p><p>measured again on control samples in data</p><p>each correction has an uncertainty that enters the fit</p></div></div>
+</div>
 
-<p class="note" style="margin-top:16px">Simulation, reconstruction and fits run at NERSC.</p>
+<p class="note" style="margin-top:12px; white-space:nowrap">Open data are not analysis-ready data. Simulation, reconstruction and fits run at NERSC.</p>
 
 <!--
 I want to spend one slide on something that takes most of the time in such a project and never appears in the result. Open data are not analysis-ready data.
@@ -33,3 +29,12 @@ I want to spend one slide on something that takes most of the time in such a pro
 
 The calibration constants are the work of my colleague Chen-Hua Hsu. The data are the DELPHI archive, preserved as CERN open data; the analysis is ours alone, not the collaboration's. Only after all this does the physics start.
 -->
+
+<style>
+.steps { display:flex; flex-direction:column; gap:11px; }
+.row { display:grid; grid-template-columns:34px 190px minmax(0, 1fr); align-items:center; padding:13px 18px; border-radius:8px; background:var(--model-panel); border-left:4px solid var(--ink); }
+.row.sim { border-left-color:var(--task-seg, #2e8b6f); } .row.fit { border-left-color:var(--model-accent); }
+.row .n { font-size:15px; font-weight:700; color:var(--model-muted); }
+.row h3 { margin:0; font-size:21px; font-weight:700; letter-spacing:-.015em; white-space:nowrap; color:var(--ink); }
+.row p { margin:0; font-size:17px; line-height:1.55; white-space:nowrap; color:var(--model-fg); }
+</style>

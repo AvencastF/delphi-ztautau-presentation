@@ -89,6 +89,10 @@ src: ./slides/lep-delphi.md
 ---
 
 ---
+src: ./slides/open-data.md
+---
+
+---
 src: ./slides/rebuild.md
 ---
 
