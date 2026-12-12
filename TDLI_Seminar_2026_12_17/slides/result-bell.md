@@ -3,11 +3,11 @@ layout: model
 clicks: 3
 ---
 
-# Bell nonlocality: the CHSH results <span class="prelim">preliminary</span>
+# Result: Bell nonlocality, CHSH <span class="prelim">preliminary</span>
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.62fr 1fr; gap: 30px">
+<div class="cols top" style="--cols: minmax(0, 1.5fr) minmax(0, 1fr); gap: 26px">
 <div>
 
 ## Fixed axes · local bound <LaTeX formula="\sqrt2" />
@@ -30,33 +30,15 @@ clicks: 3
   :rows="[{ f: '2\\sqrt{m_1+m_2}', sub: 'optimal CHSH', v: 2.643, e: 0.113, txt: '2.64 ± 0.11', sig: '5.2σ', cap: '5×10⁷ toys' }]" />
 
 </div>
+
+<p class="rline">Shaded: local states · grey tick: SM Ref. · toys: pseudo-experiments</p>
+
 </div>
 <div>
-
-- **Fixed axes**: set by the form of the Standard Model state
-  - linear in <LaTeX formula="C" />: no bias from maximising
-  - <LaTeX formula="|C_{kk}-C_{rr}|" />: the test defined in advance, <LaTeX formula="4.1\sigma" />
-
-<v-click at="1">
-
-- **Mean of the first two**: all three diagonal elements
-  - <LaTeX formula="5.1\sigma" />, expected <LaTeX formula="5.0\sigma" />
-
-</v-click>
-<v-click at="2">
-
-- **Best axes**: the largest value the state allows
-  - <LaTeX formula="5.2\sigma" />, expected <LaTeX formula="4.5\sigma" />
-
-</v-click>
-<v-click at="3">
-
-- **All tested expressions exceed the bound**
-  - significance from <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" />
-  - first in a pair of leptons
-
-</v-click>
-
+<div class="rp"><b>Fixed axes</b><p>linear in <LaTeX formula="C" />: no bias from the maximisation</p><p><LaTeX formula="|C_{kk}-C_{rr}|" />, pre-defined test: Obs. <LaTeX formula="4.1\sigma" /></p></div>
+<div class="rp" v-click="1"><b>Mean of the first two</b><p>uses the three diagonal elements</p><p>Obs. <LaTeX formula="5.1\sigma" />, Exp. <LaTeX formula="5.0\sigma" /></p></div>
+<div class="rp" v-click="2"><b>Best axes: optimal CHSH</b><p>largest value the measured state allows</p><p>Obs. <LaTeX formula="5.2\sigma" />, Exp. <LaTeX formula="4.5\sigma" /></p></div>
+<div class="rp card" v-click="3"><b>CHSH violation in a lepton pair</b><p><LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /> in all tested expressions</p><p>the first in a pair of leptons</p></div>
 </div>
 </div>
 

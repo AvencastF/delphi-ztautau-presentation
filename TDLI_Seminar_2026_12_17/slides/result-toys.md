@@ -2,26 +2,23 @@
 layout: model
 ---
 
-# Significance from pseudo-experiments <span class="prelim">preliminary</span>
+# Result: significance from pseudo-experiments <span class="prelim">preliminary</span>
 
 ::stage::
 
-<div class="cols" style="--cols: 1.7fr 1fr; gap: 26px">
+<p class="rq"><b>Question</b>How often does a state at the bound fluctuate as far from it as the data?</p>
+
+<div class="cols" style="--cols: minmax(0, 1.42fr) minmax(0, 1fr); gap: 26px; height:auto; margin-top:16px">
 <NullCurves />
 <div>
-
-- **Curve**: how often a state *at the bound* fluctuates this far
-- **Point**: the data
-- **Faint lines**: two other states on the bound; they agree
-- **Dashed**: extrapolation where the toys run out
-- **Thin grey line**: the Gaussian approximation
-  - good for the fixed-axis expressions
-  - too optimistic for the best-axes CHSH: <LaTeX formula="5.8\sigma" /> would be quoted instead of <LaTeX formula="5.2\sigma" />
-
-<p class="note">Up to 5 × 10⁷ pseudo-experiments at the bound, each refitted with the systematic uncertainties. Ranges at 95%: 4.89–5.31 (mean, 4 toys), 5.04–5.40 (best axes, 5 toys).</p>
-
+<div class="rp"><b>Curve: a state at the bound</b><p>fraction of pseudo-experiments beyond a distance</p><p>up to <LaTeX formula="5\times10^7" />, each with the full fit</p></div>
+<div class="rp"><b>Point: the data</b><p>significance from the tail fraction</p><p>dashed: extrapolation beyond the sample</p></div>
+<div class="rp"><b>Faint lines: two other such states</b><p>consistent with the nominal one</p></div>
+<div class="rp"><b>Thin grey line: Gaussian approximation</b><p>valid for the fixed-axis expressions</p><p>optimal CHSH: <LaTeX formula="5.8\sigma" /> instead of <LaTeX formula="5.2\sigma" /></p></div>
 </div>
 </div>
+
+<p class="rline" style="margin-top:16px">95% ranges of the significance from pseudo-experiments: 4.89–5.31 (mean of the first two), 5.04–5.40 (optimal CHSH)</p>
 
 <!--
 Since the claim rests on these significances, here is how they are obtained.

@@ -2,45 +2,18 @@
 layout: model
 ---
 
-# Uncertainties
-
-::subtitle::
-
-In units of the statistical uncertainty
+# Result: systematic uncertainties
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.25fr 1fr; gap: 34px">
+<div class="cols top" style="--cols: minmax(0, 1.45fr) minmax(0, 1fr); gap: 30px; padding-top:14px">
+<SystBars />
 <div>
-
-| Source | <LaTeX formula="C_{TT}" /> | Witness | Best-axes CHSH |
-|---|---|---|---|
-| Size of the simulated sample | <span class="num">0.15</span> | <span class="num">0.15</span> | <span class="num">0.15</span> |
-| <LaTeX formula="\tau" /> decay modelling | <span class="num">0.14</span> | <span class="num">0.19</span> | <span class="num">0.18</span> |
-| Migration between decay classes | <span class="num">0.06</span> | <span class="num">0.07</span> | <span class="num">0.06</span> |
-| Detector calibration | <span class="num">0.05</span> | <span class="num">0.07</span> | <span class="num">0.06</span> |
-| Particle identification | <span class="num">0.02</span> | <span class="num">0.04</span> | <span class="num">0.05</span> |
-| External inputs from the literature | <span class="num">0.05</span> | <span class="num">0.04</span> | <span class="num">0.02</span> |
-| Backgrounds, branching fractions | <span class="num">0.01</span> | <span class="num">0.02</span> | <span class="num">0.02</span> |
-| **All systematic** | <span class="win">0.22</span> | <span class="win">0.27</span> | <span class="win">0.25</span> |
-
-</div>
-<div>
-
-- **Statistics dominate**: systematic about a quarter of statistical
-  - total uncertainty larger by 2–4% only
-- **Largest physics source**: how the <LaTeX formula="\tau" /> decays to three pions are modelled
-  - they leak into the <LaTeX formula="\rho" /> class
-- **More data would help directly**
-  - a future <LaTeX formula="Z" /> factory: about <LaTeX formula="10^{5}" /> times more <LaTeX formula="Z" /> bosons
-
+<div class="rp card"><b>Statistically limited</b><p>total systematic: 0.22 to 0.27 of the statistical</p><p>total uncertainty larger by 2–4%</p></div>
+<div class="rp card"><b>Leading sources</b><p>MC sample size</p><p><LaTeX formula="\tau" /> decay modelling: <LaTeX formula="3\pi" /> decays in the <LaTeX formula="\rho" /> class</p></div>
+<div class="rp card"><b>Treatment</b><p>28 sources, nuisance parameters in the fit</p><p>grouped here by origin</p></div>
 </div>
 </div>
-
-<style>
-td:first-child { font-weight:500 !important; color:var(--model-fg) !important; font-size:16px !important; }
-tr:nth-child(1) td:first-child, tr:nth-child(2) td:first-child, tr:last-child td:first-child { font-weight:700 !important; color:var(--model-accent) !important; }
-</style>
 
 <!--
 What limits the measurement? This table gives the systematic uncertainties in units of the statistical uncertainty, for three of the results.

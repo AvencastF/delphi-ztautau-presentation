@@ -2,3 +2,4 @@
 import '../shared/brand/fonts.css'
 import './styles/faculty.css'
 import './styles/deck.css'
+import './styles/results.css'

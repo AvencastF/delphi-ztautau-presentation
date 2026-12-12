@@ -1,39 +1,22 @@
 ---
 layout: model
-clicks: 2
+clicks: 1
 ---
 
-# Summary and what comes next <span class="prelim">preliminary</span>
+# Summary and outlook <span class="prelim">preliminary</span>
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.12fr 1fr; gap: 36px">
+<div class="cols top" style="--cols: 1.12fr 1fr; gap: 30px; padding-top:12px">
 <div>
-
-- **The spin density matrix of <LaTeX formula="\tau" /> pairs**, complete
-  - 15 coefficients, DELPHI data 1992–1995
-  - transverse correlations 4 times more precise than DELPHI’s 1997 result
-- **Entangled, steerable, Bell-nonlocal**
-  - <LaTeX formula="\gg 5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="4.1" />–<LaTeX formula="5.2\sigma" />
-  - the first such results for leptons
-- **A foundation model used in a precision measurement**
-  - pretrained for the LHC, fine-tuned to LEP
-  - the model reconstructs the events; the result comes from the fit
-
+<div class="rp card"><b>Spin density matrix of <LaTeX formula="\tau" /> pairs: all 15 coefficients</b><p>DELPHI open data 1992–1995; 37,894 events in the fit</p><p><LaTeX formula="C_{TT}" />: 4 times more precise than DELPHI 1997</p></div>
+<div class="rp card"><b>Entanglement, steering, Bell nonlocality</b><p><LaTeX formula="\gg5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /></p><p>the first such results in a lepton pair</p></div>
+<div class="rp card"><b>Foundation model in a precision measurement</b><p>EveNet: pretrained on LHC simulation, fine-tuned to LEP</p><p>reconstruction by the model; measurement by the fit</p></div>
 </div>
-<div>
-
-<v-clicks>
-
-- **Next**: the paper
-  - and the same matrix as a probe of new physics: anomalous couplings of the <LaTeX formula="\tau" />, CP violation
-- **Further**: more data, and the same method
-  - the other LEP experiments; Belle II and BESIII at lower energy
-  - a future <LaTeX formula="Z" /> factory, CEPC or FCC-ee: <LaTeX formula="10^{12}\ Z" /> bosons
-  - archived data as a resource for new methods
-
-</v-clicks>
-
+<div v-click="1">
+<div class="rp"><b>Next: the paper</b><p>then the same matrix as a probe of new physics</p><p>anomalous couplings of the <LaTeX formula="\tau" />, CP violation</p></div>
+<div class="rp"><b>Outlook: the same method on more data</b><p>the other LEP experiments</p><p>Belle II and BESIII, at lower energy</p><p>CEPC, FCC-ee: <LaTeX formula="10^{12}" /> <LaTeX formula="Z" /> bosons</p></div>
+<div class="rp"><b>Archived data</b><p>a resource for new reconstruction methods</p></div>
 </div>
 </div>
 
@@ -54,3 +37,7 @@ One last thought. These collisions were recorded before some of the people who a
 
 Thank you.
 -->
+
+<style>
+.rp { margin-bottom:26px; } .rp > b { font-size:19px; } .rp > p { font-size:15.4px; line-height:1.7; } .rp.card { padding:14px 16px 15px; }
+</style>

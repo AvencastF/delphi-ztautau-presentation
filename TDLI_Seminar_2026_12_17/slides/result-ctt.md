@@ -1,9 +1,9 @@
 ---
 layout: model
-clicks: 2
+clicks: 1
 ---
 
-# Transverse correlations: 1997 and this work <span class="prelim">preliminary</span>
+# Result: transverse spin correlations <span class="prelim">preliminary</span>
 
 ::stage::
 
@@ -16,26 +16,22 @@ clicks: 2
   :refs="[0.968, 0.968, 0.968]"
   :rows="[{ name: 'This work', v: 0.895, e: 0.050, txt: '0.895 ± 0.050' }, { name: 'ALEPH 1997', v: 1.06, e: 0.14, txt: '1.06 ± 0.14', tone: 'old' }, { name: 'DELPHI 1997', v: 0.87, e: 0.225, txt: '0.87 ± 0.23', tone: 'old' }]" />
 
-## <LaTeX formula="C_{TN}=(C_{nr}+C_{rn})/2D" />
+<h2 style="margin-top:26px"><LaTeX formula="C_{TN}=(C_{nr}+C_{rn})/2D" /></h2>
 
 <Tracks :lo="-0.4" :hi="0.4" :ticks="[-0.2, 0, 0.2]" label-width="118px" value-width="112px"
   :refs="[0.013, 0.013]"
   :rows="[{ name: 'This work', v: 0.005, e: 0.051, txt: '0.005 ± 0.051' }, { name: 'ALEPH 1997', v: 0.08, e: 0.14, txt: '0.08 ± 0.14', tone: 'old' }]" />
 
+<p class="rline">Grey tick: SM Ref. · <LaTeX formula="D=0.79" />: angular factor averaged over the selection, <LaTeX formula="|\cos\Theta|<0.59" /></p>
+
 </div>
 <div>
-
-<div class="tiles" style="--n: 1; gap: 16px" v-click="1">
-<div><b>&gt; 4×</b><strong>more precise than DELPHI’s own result</strong><span>on <LaTeX formula="C_{TT}" />, DELPHI data 1992–1995</span></div>
-<div><b>2.4×</b><strong>more precise than the world average</strong><span><LaTeX formula="1.01\pm0.12" /></span></div>
-</div>
-
-<p class="note" v-click="2"><b>Same detector, one more year.</b> DELPHI’s 1997 result used 1992–1994; we add 1995 and keep every decay mode. Most of the gain is in the reconstruction: the full <LaTeX formula="\rho" /> analyser and the inferred neutrinos.<br><LaTeX formula="D=0.79" />: average over the scattering angle in our selection. Grey tick: Standard Model.</p>
-
+<div class="rp card"><b>Precision on <LaTeX formula="C_{TT}" /></b><p>more than 4 times better than DELPHI 1997</p><p>2.4 times better than the world average, <LaTeX formula="1.01\pm0.12" /></p></div>
+<div class="rp card" v-click="1"><b>Since the 1997 analysis</b><p>data: 1992–1994 → 1992–1995</p><p>all decay classes; full <LaTeX formula="\rho" /> polarimeter</p><p>neutrinos reconstructed with EveNet</p></div>
 </div>
 </div>
 
-<div class="src">ALEPH, Phys. Lett. B 405 (1997) 191 · DELPHI, Phys. Lett. B 404 (1997) 194</div>
+<div class="rsrc">ALEPH, Phys. Lett. B 405 (1997) 191 · DELPHI, Phys. Lett. B 404 (1997) 194</div>
 
 <!--
 First, a comparison with history. From our matrix we can compute the two quantities that LEP measured in 1997. C T T is the difference of the two transverse diagonal elements, divided by a factor D that accounts for the average over the scattering angle. C T N is the corresponding off-diagonal combination.

@@ -1,34 +1,26 @@
 ---
 layout: model
-clicks: 3
+clicks: 1
 ---
 
-# The measured spin density matrix <span class="prelim">preliminary</span>
+# Result: the spin density matrix <span class="prelim">preliminary</span>
 
 ::stage::
 
-<div class="cols top" style="--cols: 1fr 1fr; gap: 30px">
-<div>
-<SpinMatrix title="Correlation matrix C · measured"
+<div class="cols top" style="--cols: 1fr 1.02fr; gap: 30px; height:auto">
+<SpinMatrix title="Correlation matrix C · observed ± total uncertainty"
   :c="[[0.73, -0.06, 0.01], [0.07, -0.69, 0.06], [0.07, -0.03, 1.06]]"
   :e="[[0.05, 0.06, 0.06], [0.06, 0.06, 0.06], [0.06, 0.06, 0.06]]" />
-<p class="note" style="margin-top:12px">Value ± total uncertainty, all from one fit to data. Reference: Standard Model simulation (KKMC) in the same selection, <LaTeX formula="|\cos\Theta|<0.59" />, where the angular factor averages to <LaTeX formula="D=0.79" />. Polarisations: <LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" /> (reference 0.14); the four transverse components are each measured to <LaTeX formula="\pm0.02" /> and compatible with zero.</p>
-</div>
 <div>
-
-<v-clicks>
-
-- **The diagonal correlations are large**
-  - <LaTeX formula="C_{nn}=0.73" />, <LaTeX formula="C_{rr}=-0.69" />, <LaTeX formula="C_{kk}=1.06" />
-  - reference: 0.77, −0.77, 1.00
-- **The six off-diagonal elements**: compatible with zero
-- **Agreement with the Standard Model**
-  - every coefficient within <LaTeX formula="2\sigma" /> of its reference value
-  - uncertainties dominated by the size of the data sample
-
-</v-clicks>
-
+<div class="rp"><b>Diagonal correlations</b><p><LaTeX formula="C_{nn}=0.73\pm0.05" />, <LaTeX formula="C_{rr}=-0.69\pm0.06" />, <LaTeX formula="C_{kk}=1.06\pm0.06" /></p><p>SM Ref.: 0.77, −0.77, 1.00</p></div>
+<div class="rp"><b>Off-diagonal correlations</b><p>six elements, each measured to ±0.06</p><p>compatible with zero</p></div>
+<div class="rp"><b>Polarisations</b><p><LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" />; SM Ref. 0.14</p><p>transverse components: ±0.02, compatible with zero</p></div>
 </div>
+</div>
+
+<div v-click="1" style="margin-top:4px">
+<p class="rhd"><b>Comparison with the SM reference</b><span>(observed − SM Ref.) / total uncertainty</span><em>all 15 coefficients within <LaTeX formula="2\sigma" /></em></p>
+<CoeffStrip />
 </div>
 
 <!--

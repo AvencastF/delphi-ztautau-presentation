@@ -3,34 +3,24 @@ layout: model
 clicks: 3
 ---
 
-# The gain in precision
-
-::subtitle::
-
-The same events, analysed in four ways
+# Result: sensitivity breakdown
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.75fr 1fr; gap: 30px">
+<div style="padding-top:8px">
 <Ladder :max="0.16" :step="$clicks" :rows="[
   { name: 'Classical reconstruction', sub: 'τ axis from the visible particles, ρ direction only', v: 0.137, txt: '0.137', z: '–', tone: 'old' },
   { name: '+ full ρ analyser', sub: 'the π and the π⁰ used separately', v: 0.071, txt: '0.071', z: '3.1σ', tone: 'old' },
   { name: '+ neutrinos from EveNet', sub: 'one sampled solution per event', v: 0.056, txt: '0.056', z: '4.2σ', tone: 'new' },
   { name: '+ 16 sampled solutions', sub: 'the nominal analysis', v: 0.047, txt: '0.047', z: '4.9σ', tone: 'new' },
 ]" />
-<div>
-
-- **Information**, <LaTeX formula="1/\sigma^2" />: a factor 8.4 in total
-  - as if the data sample were 8 times larger
-- **From the neutrino reconstruction**: a factor 2.2
-  - from 0.071 to 0.047
-- **Expected CHSH significance**: from about <LaTeX formula="3\sigma" /> to about <LaTeX formula="5\sigma" />
-  - Gaussian estimate, statistical only
-  - full treatment: expected <LaTeX formula="4.5\sigma" />, observed <LaTeX formula="5.2\sigma" />
-
-<p class="note">Bars: expected statistical uncertainty on <LaTeX formula="C_{TT}" />. Right column of the chart: expected significance of the best-axes CHSH. Expected values, statistical uncertainty only; the steps depend on their order.</p>
-
+<p class="rline">Bars: Exp. stat. uncertainty on <LaTeX formula="C_{TT}" /> · right: Exp. significance, optimal CHSH · steps depend on their order</p>
 </div>
+
+<div class="g3">
+<div class="rp card"><b>Information <LaTeX formula="1/\sigma^2" />: ×8.4</b><p>same events, four reconstructions</p><p>equivalent to 8 times the data sample</p></div>
+<div class="rp card"><b>Neutrino reconstruction: ×2.2</b><p><LaTeX formula="\sigma(C_{TT})" />: 0.071 → 0.047</p><p>of which 16 solutions per event: 0.056 → 0.047</p></div>
+<div class="rp card"><b>Exp. CHSH significance: <LaTeX formula="3\sigma\to5\sigma" /></b><p>Gaussian estimate, statistical only</p><p>full treatment: Exp. <LaTeX formula="4.5\sigma" />, Obs. <LaTeX formula="5.2\sigma" /></p></div>
 </div>
 
 <!--
@@ -50,3 +40,7 @@ And look at the right column: the expected significance of the CHSH test. Withou
 
 One caveat on reading the chart: the steps are not independent factors. Better tau kinematics make the rho analyser more useful, and the other way round. So the split depends on the order.
 -->
+
+<style>
+.g3 { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:22px; } .g3 .rp { margin:0; }
+</style>

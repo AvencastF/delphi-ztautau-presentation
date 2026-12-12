@@ -1,42 +1,17 @@
 ---
 layout: model
-clicks: 4
+clicks: 3
 ---
 
-# Interpretation and caveats
+# Interpretation and limitations
 
 ::stage::
 
-<div class="cols top" style="--cols: 1fr 1fr; gap: 36px; padding-top:22px">
-<div>
-
-<v-clicks>
-
-- **This measures the state of the pair**
-  - the spins are read from the decays, with the known decay dynamics
-  - we cannot choose the measurement axes
-  - *not* a loophole-free test of local realism
-- **A measurement, with its uncertainties**
-  - the fit does not assume the Standard Model, nor constrain the answer
-  - all 15 coefficients agree with the reference within <LaTeX formula="2\sigma" />
-
-</v-clicks>
-
-</div>
-<div>
-
-<v-clicks at="3">
-
-- **How each significance is obtained**
-  - pseudo-experiments: <LaTeX formula="|C_{kk}-C_{rr}|" />, the mean, best-axes CHSH
-  - from the fit: witness (pseudo-experiments as a check), steering, <LaTeX formula="|C_{kk}+C_{nn}|" />
-- **Preliminary**
-  - it relies on the simulation of the detector and of the decays; the uncertainties are in the fit
-  - the paper is in preparation
-
-</v-clicks>
-
-</div>
+<div class="g4">
+<div class="rp card"><b>What is measured</b><p>the spin state of the <LaTeX formula="\tau" /> pair, from the decay distributions</p><p>measurement axes not chosen by the experiment</p><p>not a loophole-free test of local realism</p></div>
+<div class="rp card" v-click="1"><b>Assumptions</b><p>15 coefficients free in the fit; no SM constraint</p><p><LaTeX formula="\tau" /> decay dynamics (spin analysers) from simulation</p><p>all 15 coefficients within <LaTeX formula="2\sigma" /> of the SM Ref.</p></div>
+<div class="rp card" v-click="2"><b>Significances</b><p>pseudo-experiments: <LaTeX formula="|C_{kk}-C_{rr}|" />, mean, optimal CHSH</p><p>from the fit: witness, steering, <LaTeX formula="|C_{kk}+C_{nn}|" /></p><p>witness cross-checked with pseudo-experiments</p></div>
+<div class="rp card" v-click="3"><b>Status: preliminary</b><p>detector and decay simulation: uncertainties in the fit</p><p>independent analysis of DELPHI open data</p><p>paper in preparation</p></div>
 </div>
 
 <!--
@@ -50,3 +25,8 @@ Before the comparison with other experiments, one slide on how to read all this.
 
 [click] And fourth, the results are preliminary. Like every collider measurement, it relies on the simulation of the detector and of the tau decays. The corresponding uncertainties are in the fit and in the numbers I showed. The paper is in preparation.
 -->
+
+<style>
+.g4 { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:30px 26px; margin-top:40px; }
+.g4 .rp { margin:0; padding:16px 18px 18px; } .g4 .rp > b { font-size:19px; margin-bottom:4px; } .g4 .rp > p { font-size:15px; line-height:1.8; }
+</style>

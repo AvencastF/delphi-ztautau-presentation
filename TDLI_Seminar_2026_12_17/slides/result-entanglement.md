@@ -1,50 +1,32 @@
 ---
 layout: model
-clicks: 2
+clicks: 1
 ---
 
-# Entanglement and steering <span class="prelim">preliminary</span>
+# Result: entanglement and steering <span class="prelim">preliminary</span>
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.5fr 1fr; gap: 34px">
+<div class="r2">
 <div>
-
-## Entanglement witness · bound 0
-
-<Tracks :lo="-0.4" :hi="2" :bound="0" :ticks="[0.5, 1, 1.5]" bound-label="0" label-width="150px" value-width="110px" sig-width="132px"
+<h2>Entanglement witness · separable states: <LaTeX formula="W\le0" /></h2>
+<Tracks :lo="-0.4" :hi="2" :bound="0" :ticks="[0.5, 1, 1.5]" bound-label="0" label-width="170px" value-width="110px" sig-width="70px"
   :refs="[1.534]"
-  :rows="[{ f: 'C_{kk}+C_{nn}-C_{rr}-1', v: 1.483, e: 0.098, txt: '1.48 ± 0.10', sig: '≫ 5σ', cap: 'fit: 15σ · toys: 0 of 20,000' }]" />
-
+  :rows="[{ f: 'C_{kk}+C_{nn}-C_{rr}-1', v: 1.483, e: 0.098, txt: '1.48 ± 0.10', sig: '≫ 5σ' }]" />
+</div>
+<div class="rp card"><b>Entanglement: <LaTeX formula="\gg5\sigma" /></b><p><LaTeX formula="W=1.48\pm0.10" />; SM Ref. 1.53</p><p><LaTeX formula="15\sigma" /> from the fit</p><p>pseudo-experiments: 0 of 20,000 beyond</p></div>
 <div v-click="1">
-
-## Steering · bound 1
-
-<Tracks :lo="0.6" :hi="1.8" :bound="1" :ticks="[0.8, 1.2, 1.4, 1.6]" bound-label="1" label-width="150px" value-width="110px" sig-width="132px"
+<h2>Steering · unsteerable states: <LaTeX formula="\lVert C\rVert\le1" /></h2>
+<Tracks :lo="0.6" :hi="1.8" :bound="1" :ticks="[0.8, 1.2, 1.6]" bound-label="1" label-width="170px" value-width="110px" sig-width="70px"
   :refs="[1.475]"
-  :rows="[{ f: '\\lVert C\\rVert', sub: 'three measurement settings', v: 1.468, e: 0.057, txt: '1.47 ± 0.06', sig: '8.3σ', cap: 'from the fit' }]" />
-
+  :rows="[{ f: '\\lVert C\\rVert', sub: 'three measurement settings', v: 1.468, e: 0.057, txt: '1.47 ± 0.06', sig: '8.3σ' }]" />
 </div>
-</div>
-<div>
-
-- **Entangled**: 15 standard deviations from the bound
-  - a linear function of three coefficients
-
-<v-click at="1">
-
-- **Steerable**: 8 standard deviations
-  - to our knowledge, the first above <LaTeX formula="5\sigma" /> at a collider
-  - earlier: evidence at <LaTeX formula="3.6\sigma" /> in top-quark pairs, from published CMS results
-
-</v-click>
-
-<p class="note" v-click="2">Shaded: where every separable (unsteerable) state must lie. Grey tick: Standard Model. Uncertainties are statistical and systematic together.</p>
-
-</div>
+<div class="rp card" v-click="1"><b>Steering: <LaTeX formula="8.3\sigma" /></b><p><LaTeX formula="\lVert C\rVert=1.47\pm0.06" />; SM Ref. 1.48</p><p>first above <LaTeX formula="5\sigma" /> at a collider, to our knowledge</p><p><LaTeX formula="t\bar t" />: evidence, <LaTeX formula="3.6\sigma" />, from published CMS results</p></div>
 </div>
 
-<div class="src">Steering criterion: Costa, Angelo, Phys. Rev. A 93 (2016) 020103 · top quarks: Afik et al., Phys. Rev. D 113 (2026) 096015</div>
+<p class="rline" style="margin-top:34px">Shaded: region of separable (unsteerable) states · grey tick: SM Ref. · uncertainties: statistical and systematic</p>
+
+<div class="rsrc">Steering criterion: Costa, Angelo, Phys. Rev. A 93 (2016) 020103 · top quarks: Afik et al., Phys. Rev. D 113 (2026) 096015</div>
 
 <!--
 Now the quantum-information reading. First, entanglement. The witness is the sum of the three diagonal elements with the appropriate signs, minus one. For any separable state it is zero or negative: that is the shaded region. We measure 1.48 plus or minus 0.10. The Standard Model value is 1.53.
@@ -57,3 +39,8 @@ To our knowledge this is the first observation of steering above five sigma at a
 
 [click] In both cases the measured value sits on the Standard Model prediction and far from the bound.
 -->
+
+<style>
+.r2 { display:grid; grid-template-columns:minmax(0, 1.5fr) minmax(0, 1fr); gap:58px 30px; align-items:center; margin-top:30px; }
+.r2 h2 { margin-top:0; } .r2 .rp { margin:0; }
+</style>

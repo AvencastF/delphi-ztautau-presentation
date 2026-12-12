@@ -8,20 +8,24 @@ layout: model
 
 <div class="tight">
 
-| System | Experiment | Energy | What is measured | Result |
+| System | Experiment | Energy | Measured | Result |
 |---|---|---|---|---|
-| <LaTeX formula="t\bar t" /> quarks | ATLAS, CMS <small>2024</small> | 13 TeV | one entanglement marker, near threshold | entangled, <LaTeX formula="> 5\sigma" /> |
-| <LaTeX formula="t\bar t" /> quarks | CMS<small>2024</small> | 13 TeV | the 15 coefficients, in bins | entangled, <LaTeX formula="6.7\sigma" /> at high mass |
-| <LaTeX formula="H\to ZZ^*" /> bosons | ATLAS<small>2026</small> | 13 TeV | two coefficients of a two-qutrit state | evidence, <LaTeX formula="4.7\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII<small>2025</small> | <span style="white-space:nowrap">3.1 GeV</span> | an inequality test with space-like separated decays | violated, <LaTeX formula="5.2\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII<small>2026</small> | <span style="white-space:nowrap">3.7 GeV</span> | a matrix fixed by two production parameters | CHSH, <LaTeX formula="3.7\sigma" /> |
-| <LaTeX formula="\tau^+\tau^-" /> leptons | <span class="win" style="white-space:nowrap">this work</span> | 91 GeV | the 15 coefficients, unconstrained | <span class="win" style="font-size:15px">entangled ≫ 5σ, steerable 8σ, Bell-nonlocal 4–5σ</span> |
+| <LaTeX formula="t\bar t" /> quarks | ATLAS, CMS <small>2024</small> | 13 TeV | one entanglement marker, at threshold | entangled, <LaTeX formula="> 5\sigma" /> |
+| <LaTeX formula="t\bar t" /> quarks | CMS <small>2024</small> | 13 TeV | the 15 coefficients, in bins | entangled, <LaTeX formula="6.7\sigma" /> at high mass |
+| <LaTeX formula="H\to ZZ^*" /> bosons | ATLAS <small>2026</small> | 13 TeV | two coefficients, two-qutrit state | evidence, <LaTeX formula="4.7\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>2025</small> | 3.1 GeV | inequality test, space-like separation | violated, <LaTeX formula="5.2\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>2026</small> | 3.7 GeV | matrix from two production parameters | CHSH, <LaTeX formula="3.7\sigma" /> |
+| <LaTeX formula="\tau^+\tau^-" /> leptons | <span class="win">this work</span> | 91 GeV | the 15 coefficients, unconstrained | <span class="win"><LaTeX formula="\gg5\sigma" />, steering <LaTeX formula="8.3\sigma" />, CHSH <LaTeX formula="5.2\sigma" /></span> |
 
 </div>
 
-<p class="note" style="margin-top:8px; font-size:14.5px"><b>New here</b>: the first lepton pair; all 15 coefficients left free, in a state with parity-violating polarisation; entanglement, steering and Bell nonlocality from one measured matrix.</p>
+<div class="g3">
+<div class="rp card"><b>First lepton pair</b><p>entanglement, steering, Bell nonlocality</p></div>
+<div class="rp card"><b>All 15 coefficients free</b><p>state with parity-violating polarisation</p></div>
+<div class="rp card"><b>One measured matrix</b><p>all three results from the same fit</p></div>
+</div>
 
-<div class="src">ATLAS, Nature 633 (2024) 542 · CMS, RPP 87 (2024) 117801; PRD 110 (2024) 112016 · ATLAS, PRL 137 (2026) 111804 · BESIII, Nat. Commun. 16 (2025) 4948; Sci. Bull. 71 (2026) 4404</div>
+<div class="rsrc">ATLAS, Nature 633 (2024) 542 · CMS, RPP 87 (2024) 117801; PRD 110 (2024) 112016 · ATLAS, PRL 137 (2026) 111804 · BESIII, Nat. Commun. 16 (2025) 4948; Sci. Bull. 71 (2026) 4404</div>
 
 <!--
 Where does this stand among other collider results? This table is not complete, but it has the measurements closest to ours.
@@ -34,3 +38,9 @@ BESIII has two results with Lambda hyperon pairs. One is a genuine inequality te
 
 What is new in our measurement? It is the first for a pair of leptons. All fifteen coefficients are left free, in a state that has a parity-violating polarisation together with the entanglement. And from that one measured matrix we establish all three levels of the hierarchy: entanglement, steering and Bell nonlocality.
 -->
+
+<style>
+.tight td, .tight th { white-space:nowrap; } .tight td { font-size:15.5px !important; padding-top:12px !important; padding-bottom:12px !important; }
+.g3 { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:22px; } .g3 .rp { margin:0; }
+.rsrc { font-size:9.6px; }
+</style>
