@@ -10,7 +10,7 @@ clicks: 4
 <MeasureChain :step="$clicks" />
 
 <div class="two" v-click="4">
-<div class="k"><b>16 draws are not 16 events</b><p>each draw has weight 1/16, and the fit counts per event</p><p>test: the measurement repeated on 2000 simulated data sets</p><p>the results scatter by the quoted uncertainty, within 4%</p></div>
+<div class="k"><b>16 draws are not 16 events</b><p>each draw has weight 1/16, and the fit counts per event</p><p>test: the measurement repeated on 2000 simulated data sets</p><p>the results scatter by the quoted uncertainty, within 3%</p></div>
 <div class="k a"><b>The models reconstruct. The fit measures.</b><p>data and simulation pass the same models</p><p>the spin state is fitted, not predicted</p><p>control region: checks the modelling</p></div>
 </div>
 
@@ -23,7 +23,7 @@ Select. A tau pair at LEP is a very characteristic event: two narrow, back-to-ba
 
 [click] Infer the neutrinos, with the second model. Sixteen solutions per event, and for each the directions of the spin analysers in the two tau rest frames.
 
-The question I always get here: sixteen draws per event, does that not inflate the statistics? No. Each draw enters with weight one sixteenth, so an event still counts once in total. And the sixteen draws of one event are correlated, they fill neighbouring bins; the covariance matrix of the fit is built event by event and contains that correlation. The test is direct. We simulate the whole experiment 2000 times, each time a data set of the same size with its own statistical fluctuations, and run the complete analysis on each. If the uncertainties were too small, the 2000 results would scatter more than the uncertainty the fit quotes. They do not: the scatter agrees with the quoted uncertainty within four percent, for every quantity.
+The question I always get here: sixteen draws per event, does that not inflate the statistics? No. Each draw enters with weight one sixteenth, so an event still counts once in total. And the sixteen draws of one event are correlated, they fill neighbouring bins; the covariance matrix of the fit is built event by event and contains that correlation. The test is direct. We simulate the whole experiment 2000 times, each time a data set of the same size with its own statistical fluctuations, and run the complete analysis on each. If the uncertainties were too small, the 2000 results would scatter more than the uncertainty the fit quotes. They do not: the scatter agrees with the quoted uncertainty within three percent, for every quantity.
 
 [click] And fit. This step is where machine learning ends and measurement begins, and it answers the question you may have at this point: how can one trust a neural network to deliver a quantum state?
 
