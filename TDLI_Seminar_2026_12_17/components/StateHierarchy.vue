@@ -2,9 +2,9 @@
 // Nested classes of two-qubit states and the criterion used for each. The measured values appear with `results`.
 defineProps({ step: { type: Number, default: 99 }, results: { type: Boolean, default: false } })
 const levels = [
-  { name: 'Entangled', what: 'not a mixture of product states', f: 'C_{kk}+C_{nn}-C_{rr}-1>0', r: '1.48 ± 0.10', s: '≫ 5σ' },
-  { name: 'Steerable', what: 'one side’s measurement steers the other’s state', f: '\\lVert C\\rVert=\\sqrt{\\textstyle\\sum_{ij}C_{ij}^2}>1', r: '1.47 ± 0.06', s: '8.3σ' },
-  { name: 'Bell-nonlocal', what: 'no local hidden-variable description of the state', f: '2\\sqrt{m_1+m_2}>2', r: 'best axes', s: '5.2σ', s2: '5.1σ', r2: 'fixed axes' },
+  { name: 'Entangled', what: 'not a mixture of product states', f: 'C_{kk}+C_{nn}-C_{rr}-1>0', ref: 'Peres, PRL 77 (1996) 1413 · Horodecki et al., PLA 223 (1996) 1', r: '1.48 ± 0.10', s: '≫ 5σ' },
+  { name: 'Steerable', what: 'one side’s measurement steers the other’s state', f: '\\lVert C\\rVert=\\sqrt{\\textstyle\\sum_{ij}C_{ij}^2}>1', ref: 'Costa, Angelo, PRA 93 (2016) 020103', r: '1.47 ± 0.06', s: '8.3σ' },
+  { name: 'Bell-nonlocal', what: 'no local hidden-variable model', f: '2\\sqrt{m_1+m_2}>2', ref: 'CHSH, PRL 23 (1969) 880 · Horodecki et al., PLA 200 (1995) 340', r: 'best axes', s: '5.2σ', s2: '5.1σ', r2: 'fixed axes' },
 ]
 </script>
 
@@ -12,7 +12,7 @@ const levels = [
   <div class="hier">
     <div v-for="(l, i) in levels" :key="l.name" class="lvl" :class="['l' + i, { off: i + 1 > step }]">
       <div class="txt"><b>{{ l.name }}</b><span>{{ l.what }}</span></div>
-      <div class="crit"><LaTeX :formula="l.f" /></div>
+      <div class="crit"><LaTeX :formula="l.f" /><small v-if="!results">{{ l.ref }}</small></div>
       <div v-if="results && l.s2" class="res"><b>{{ l.s2 }}</b><span>{{ l.r2 }}</span></div>
       <div v-if="results" class="res"><b>{{ l.s }}</b><span>{{ l.r }}</span></div>
     </div>
@@ -27,7 +27,8 @@ const levels = [
 .l0 { --k:0; } .l1 { --k:1; margin-left:30px; } .l2 { --k:2; margin-left:60px; }
 .txt b { display:block; white-space:nowrap; font-size:19px; font-weight:700; color:var(--model-accent); }
 .txt span { display:block; margin-top:2px; font-size:13.5px; line-height:1.25; color:var(--model-muted); }
-.crit { font-size:14.5px; color:var(--model-fg); white-space:nowrap; }
+.crit { font-size:14.5px; color:var(--model-fg); white-space:nowrap; text-align:right; }
+.crit small { display:block; margin-top:5px; font-size:10px; font-style:italic; color:var(--model-muted); }
 .res { text-align:right; min-width:92px; }
 .res + .res { min-width:0; }
 .l2 .res { min-width:0; }

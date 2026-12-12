@@ -102,3 +102,9 @@ from report.md.
   total minus the observed statistical one in quadrature, and agree with `report.md`.
 - Team (owner's list, 2026-12-12): dimmed line of names on the cover (`team:` in the headmatter of `slides.md`), full list with institutes on the thank-you slide. "Thanks to" still has XXX placeholders.
 - Subtitles (owner, 2026-12-12): short and only where needed. 27 of 38 content slides have none; the rest carry one short line. Legends, references and provenance sit in the body as notes or source lines.
+- Slides 4–8 reworked (owner, 2026-12-12): table-top versus collider comparison; two-qubit examples; the
+  Standard Model matrix as a function of the scattering angle (`AngleFactor.vue`), with the simulated
+  reference numbers and KKMC only on the result slide; criteria with their references; analysing power
+  as an animated figure (`AnalyserDemo.vue`, still in export). The tree-level form diag(D, −D, 1) and
+  the three functions of D on slide 7 are my derivation from the definitions in the deck; they reproduce
+  the reference values (1.53, 1.48, 2.52) for D·C_TT = 0.768.

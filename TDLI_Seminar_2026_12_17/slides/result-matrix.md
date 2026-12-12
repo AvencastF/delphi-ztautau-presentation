@@ -12,7 +12,7 @@ clicks: 3
 <SpinMatrix title="Correlation matrix C · measured"
   :c="[[0.73, -0.06, 0.01], [0.07, -0.69, 0.06], [0.07, -0.03, 1.06]]"
   :e="[[0.05, 0.06, 0.06], [0.06, 0.06, 0.06], [0.06, 0.06, 0.06]]" />
-<p class="note" style="margin-top:12px">Value ± total uncertainty, all from one fit to data. Polarisations: <LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" /> (reference 0.14); the four transverse components are each measured to <LaTeX formula="\pm0.02" /> and compatible with zero.</p>
+<p class="note" style="margin-top:12px">Value ± total uncertainty, all from one fit to data. Reference: Standard Model simulation (KKMC) in the same selection, <LaTeX formula="|\cos\Theta|<0.59" />, where the angular factor averages to <LaTeX formula="D=0.79" />. Polarisations: <LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" /> (reference 0.14); the four transverse components are each measured to <LaTeX formula="\pm0.02" /> and compatible with zero.</p>
 </div>
 <div>
 
@@ -34,7 +34,7 @@ clicks: 3
 <!--
 This is the measured correlation matrix. Nine numbers, each with its total uncertainty, statistical and systematic together. Blue is positive, red is negative.
 
-[click] The pattern of the Standard Model is there. The diagonal: plus 0.73, minus 0.69, plus 1.06, where the reference is plus 0.77, minus 0.77, plus 1.00. Each is measured to about 0.05 or 0.06.
+[click] The pattern of the Standard Model is there. The diagonal: plus 0.73, minus 0.69, plus 1.06, where the reference is plus 0.77, minus 0.77, plus 1.00. The reference is the Standard Model matrix I showed at the start, now with numbers: it comes from our simulation, which uses KKMC, the standard generator for this process, in the same selection as the data. We keep taus at large angle to the beam, where the angular factor D averages to 0.79. Each is measured to about 0.05 or 0.06.
 
 [click] The six off-diagonal elements are compatible with zero, as expected.
 
