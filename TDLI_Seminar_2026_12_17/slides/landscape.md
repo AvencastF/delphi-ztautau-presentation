@@ -24,21 +24,21 @@ clicks: 2
 <div class="two">
 <div v-click="1">
 <h3>Never in a pair of leptons</h3>
-<p>quarks, bosons, hadrons: all seen; leptons: a clean state, a precise prediction</p>
+<p>a clean state and a precise prediction, not yet measured</p>
 </div>
 <div v-click="2">
-<h3><LaTeX formula="\tau" /> pairs are feasible, if the neutrinos are inferred</h3>
+<h3><LaTeX formula="\tau" /> pairs: feasible with inferred neutrinos</h3>
 <p>my LHC study, <a href="https://doi.org/10.1007/JHEP04(2026)190">JHEP 04 (2026) 190</a> · today: the measurement</p>
 </div>
 </div>
 
 <style>
-.landscape td { padding-top:12px !important; padding-bottom:12px !important; font-size:15px !important; line-height:1.2; white-space:nowrap; }
+.landscape td { padding-top:9.5px !important; padding-bottom:9.5px !important; font-size:15px !important; line-height:1.2; white-space:nowrap; }
 .landscape td:first-child { font-size:16px !important; }
 .landscape td:last-child, .landscape td:last-child a { font-size:13px !important; font-style:italic; color:var(--blue); text-decoration:none; border-bottom:0; }
 .two { display:grid; grid-template-columns:1fr 1.25fr; gap:18px; margin-top:20px; }
 .two > div { padding:10px 16px 11px; background:var(--model-panel); border-left:3px solid var(--model-accent); }
-.two h3 { margin:0 0 4px; font-size:22px; line-height:1.2; font-weight:700; letter-spacing:-.015em; color:var(--model-accent); }
+.two h3 { margin:0 0 4px; font-size:21px; white-space:nowrap; line-height:1.2; font-weight:700; letter-spacing:-.015em; color:var(--model-accent); }
 .two p { margin:0; font-size:14.5px; line-height:1.35; color:var(--model-fg); }
 .two a { color:var(--blue); font-style:italic; text-decoration:none; border-bottom:0; }
 </style>
