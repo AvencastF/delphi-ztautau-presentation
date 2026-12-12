@@ -25,7 +25,7 @@ const D = computed(() => Math.sin(rad.value) ** 2 / (1 + Math.cos(rad.value) ** 
 const f = v => (v < 0 ? '−' : '+') + Math.abs(v).toFixed(2)
 const chips = computed(() => [['nn', f(D.value), D.value], ['rr', f(-D.value), D.value], ['kk', '+1.00', 1]])
 const ax = computed(() => ({ x: 92 * Math.cos(rad.value), y: -92 * Math.sin(rad.value) }))
-const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.value < 25 ? 'close to a classical mixture' : 'entangled')
+const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.value < 25 ? 'nearly classical' : 'entangled')
 </script>
 
 <template>
@@ -77,7 +77,7 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
 .sm { display:flex; flex-direction:column; gap:9px; }
 .off { opacity:.07; }
 .configs, .both, .sweep, .plus { transition:opacity .45s; }
-.configs { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:34px; }
+.configs { position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:34px; }
 .cfg { padding:4px 0 5px; border-radius:8px; background:var(--model-panel); }
 .cfg svg { width:100%; height:auto; display:block; }
 .name { margin:2px 0 3px; display:flex; justify-content:center; align-items:baseline; gap:10px; font-size:17px; color:var(--model-fg); }
@@ -93,17 +93,18 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
 .cap { font-size:11px; fill:var(--model-fg); font-weight:600; }
 .both { margin:0; text-align:center; font-size:16px; color:var(--model-fg); }
 .both b { color:var(--model-accent); }
-.sweep { display:grid; grid-template-columns:1.25fr 1fr; gap:18px; align-items:center; margin-top:2px; padding:16px 16px 18px; border-radius:8px; background:var(--model-panel); }
+.sweep { display:grid; grid-template-columns:minmax(0, 1.25fr) minmax(0, 1fr); gap:18px; align-items:center; margin-top:2px; padding:16px 16px 18px; border-radius:8px; background:var(--model-panel); }
 .scene { width:100%; max-width:345px; height:auto; margin:0 auto; display:block; }
 .beam { stroke:var(--model-muted); stroke-width:1.2; stroke-dasharray:5 4; }
 .axis { stroke:var(--model-fg); stroke-width:2.4; }
 .arc { fill:none; stroke:var(--model-accent); stroke-width:1.4; } .ang { font-size:12px; font-style:italic; fill:var(--model-accent); }
 .read h4 { margin:0 0 6px; white-space:nowrap; font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-muted); font-variant-numeric:tabular-nums; }
 .chips { display:flex; gap:6px; }
-.chips i { flex:1; display:flex; align-items:baseline; justify-content:center; gap:5px; padding:4px 0; border-radius:5px; font-style:normal; font-size:16.5px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--task-cls); background:color-mix(in srgb, var(--task-cls) calc(var(--w) * 20%), color-mix(in srgb, var(--model-muted) 12%, transparent)); }
+.chips i { flex:1 1 0; min-width:0; white-space:nowrap; display:flex; align-items:baseline; justify-content:center; gap:5px; padding:4px 0; border-radius:5px; font-style:normal; font-size:16.5px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--task-cls); background:color-mix(in srgb, var(--task-cls) calc(var(--w) * 20%), color-mix(in srgb, var(--model-muted) 12%, transparent)); }
 .chips small { font-size:10.5px; font-weight:500; font-style:italic; color:var(--model-muted); } .chips sub { font-size:8px; }
 .meter { height:5px; margin:8px 0 6px; border-radius:3px; background:color-mix(in srgb, var(--model-muted) 22%, transparent); }
 .meter i { display:block; height:100%; border-radius:3px; background:var(--task-cls); }
-.read p { margin:0; } .read p b { display:block; font-size:15.5px; color:var(--task-cls); }
+.read { min-width:0; overflow:hidden; }
+.read p { margin:0; } .read p b { display:block; height:22px; white-space:nowrap; font-size:15.5px; color:var(--task-cls); }
 .read p span { display:block; margin-top:2px; font-size:12px; line-height:1.3; color:var(--model-muted); white-space:nowrap; }
 </style>
