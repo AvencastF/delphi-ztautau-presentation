@@ -27,6 +27,7 @@ clicks: 4
 <div>
 
 <TauAxes />
+<p class="basis">the helicity basis</p>
 
 </div>
 </div>
@@ -36,7 +37,7 @@ clicks: 4
 <div class="examples">
 <div><h4>No correlation</h4><div class="st">one spin tells nothing about the other</div><div class="chips"><i><small>C<sub>nn</sub></small>0</i><i><small>C<sub>rr</sub></small>0</i><i><small>C<sub>kk</sub></small>0</i></div><span>along any axis: nothing</span></div>
 <div><h4>Classical correlation</h4><div class="st">half the pairs ↑↑, half ↓↓, along <i>k</i></div><div class="chips"><i><small>C<sub>nn</sub></small>0</i><i><small>C<sub>rr</sub></small>0</i><i><small>C<sub>kk</sub></small>+1</i></div><span>equal along <i>k</i>; along <i>n</i> or <i>r</i>: nothing</span></div>
-<div class="q"><h4>Entangled</h4><div class="st"><LaTeX formula="\tfrac{1}{\sqrt2}\big(|{\uparrow\uparrow}\rangle+|{\downarrow\downarrow}\rangle\big)" /></div><div class="chips"><i><small>C<sub>nn</sub></small>+1</i><i><small>C<sub>rr</sub></small>−1</i><i><small>C<sub>kk</sub></small>+1</i></div><span>correlated along <b>every</b> axis</span></div>
+<div class="q"><h4>Maximally entangled</h4><div class="st"><LaTeX formula="\tfrac{1}{\sqrt2}\big(|{\uparrow\uparrow}\rangle+|{\downarrow\downarrow}\rangle\big)" /></div><div class="chips"><i><small>C<sub>nn</sub></small>+1</i><i><small>C<sub>rr</sub></small>−1</i><i><small>C<sub>kk</sub></small>+1</i></div><span>correlated along <b>every</b> axis · entangled as soon as <LaTeX formula="|C_{nn}|+|C_{rr}|+|C_{kk}|>1" /></span></div>
 </div>
 </div>
 
@@ -53,7 +54,8 @@ clicks: 4
 .q .chips i { background:color-mix(in srgb, var(--task-cls) 16%, transparent); color:var(--task-cls); }
 .chips small { font-size:11px; font-weight:500; font-style:italic; color:var(--model-muted); }
 .chips sub { font-size:8.5px; }
-.axes { max-width:215px; margin:-8px auto -14px; }
+.axes { max-width:215px; margin:-8px auto -6px; }
+.basis { margin:0 0 4px; text-align:center; font-size:12.5px; font-weight:650; letter-spacing:.07em; text-transform:uppercase; color:var(--model-muted); }
 .key { margin:0 0 6px; font-size:14px; color:var(--model-fg); }
 .eq { font-size:15px !important; margin:0 0 6px !important; padding:4px 14px !important; }
 .cols ul > li { font-size:16.5px; margin-bottom:7px; }
@@ -71,7 +73,7 @@ The most general state of two qubits is a four by four density matrix: sixteen r
 
 [click] If one knows these fifteen, one knows the state. Whether it is entangled, whether it violates a Bell inequality, its entropy: all of these are functions of the fifteen numbers.
 
-One needs axes to write the components. We use the standard choice of the field, defined event by event. k is the flight direction of the tau plus. r lies in the plane made by the beam and the tau, perpendicular to k. n is normal to that plane.
+One needs axes to write the components. We use the standard choice of the field, the helicity basis, defined event by event. k is the flight direction of the tau plus. r lies in the plane made by the beam and the tau, perpendicular to k. n is normal to that plane.
 
 [click] What does a correlation matrix look like? Three examples, showing only its diagonal: the three numbers C n n, C r r, C k k. The meaning of each number is simple. Plus one: if I measure both spins along that axis, I always find them equal. Minus one: always opposite. Zero: unrelated.
 
@@ -79,7 +81,7 @@ First, no correlation: one spin tells nothing about the other, and all three are
 
 Second, a classical correlation. Suppose half of the pairs are produced with both spins up along k, and the other half with both down. Measured along k they are always equal: C k k is one. But measured along n or r, there is nothing: zero and zero. A correlation along one axis only can always be explained this way.
 
-Third, an entangled state: the superposition, not the mixture, of up-up and down-down. Along k, the spins are again always equal. But now they are also perfectly correlated along the two other axes: equal along n, opposite along r. The spins are correlated whatever axis one chooses, and no assignment of definite spin directions to the two particles can do that. Keep this pattern in mind: a full diagonal is the signature of entanglement.
+Third, a maximally entangled state: the superposition, not the mixture, of up-up and down-down. Along k, the spins are again always equal. But now they are also perfectly correlated along the two other axes: equal along n, opposite along r. The spins are correlated whatever axis one chooses, and no assignment of definite spin directions to the two particles can do that. This is the extreme case, with all three at their maximum. A state does not need to go that far to be entangled: for unpolarised spins it is entangled as soon as the three absolute values add up to more than one. The classical mixture sits exactly at one. That sum, minus one, is the entanglement witness we will use.
 
 So the task is clear: measure B plus, B minus and C.
 -->
