@@ -31,7 +31,8 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
 <template>
   <div class="sm">
     <div class="configs" :class="{ off: step < 1 }">
-      <svg v-for="(dir, i) in [1, -1]" :key="i" viewBox="0 0 250 74" :class="['cfg', 'c' + i]">
+      <div v-for="(dir, i) in [1, -1]" :key="i" :class="['cfg', 'c' + i]">
+      <svg viewBox="0 0 250 74">
         <line x1="20" x2="230" y1="40" y2="40" class="fly" />
         <path d="M24 40 l9 -4.5 v9z M226 40 l-9 -4.5 v9z" class="flyh" />
         <circle cx="125" cy="40" r="11" class="z" /><text x="125" y="44" text-anchor="middle" class="zt">Z</text>
@@ -42,9 +43,11 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
         </g>
         <text x="125" y="12" text-anchor="middle" class="cap">{{ dir > 0 ? 'both spins along the flight axis' : 'both spins against it' }}</text>
       </svg>
+      <p class="name"><LaTeX :formula="dir > 0 ? '\\tau^-_L\\,\\tau^+_R' : '\\tau^-_R\\,\\tau^+_L'" /><b :class="{ off: step < 4 }">{{ dir > 0 ? '57%' : '43%' }}</b></p>
+      </div>
       <span class="plus" :class="{ off: step < 2 }">+</span>
     </div>
-    <p class="both" :class="{ off: step < 2 }">not one <i>or</i> the other: <b>both at once</b>, with amplitudes <i>a</i> and <i>b</i></p>
+    <p class="both" :class="{ off: step < 2 }">a <b>superposition</b> of <LaTeX formula="\tau^-_L\tau^+_R" /> and <LaTeX formula="\tau^-_R\tau^+_L" />, not a mixture</p>
 
     <div class="sweep" :class="{ off: step < 3 }">
       <svg viewBox="-128 -108 256 216" class="scene">
@@ -75,8 +78,12 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
 .off { opacity:.07; }
 .configs, .both, .sweep, .plus { transition:opacity .45s; }
 .configs { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:34px; }
-.cfg { width:100%; height:auto; padding:4px 0 2px; border-radius:8px; background:var(--model-panel); }
-.plus { position:absolute; left:50%; top:50%; transform:translate(-50%, -54%); font-size:30px; font-weight:300; color:var(--model-accent); }
+.cfg { padding:4px 0 5px; border-radius:8px; background:var(--model-panel); }
+.cfg svg { width:100%; height:auto; display:block; }
+.name { margin:0; display:flex; justify-content:center; align-items:baseline; gap:10px; font-size:16px; color:var(--model-fg); }
+.name b { font-size:17px; font-weight:700; color:var(--model-accent); transition:opacity .45s; }
+.c1 .name b { color:var(--task-cls); }
+.plus { position:absolute; left:50%; top:50%; transform:translate(-50%, -62%); font-size:30px; font-weight:300; color:var(--model-accent); }
 .fly { stroke:var(--model-muted); stroke-width:1; stroke-dasharray:3 4; } .flyh { fill:var(--model-muted); }
 .z { fill:var(--model-bg, #fff); stroke:var(--model-fg); stroke-width:1.5; } .zt { font-size:11px; font-weight:700; fill:var(--model-fg); }
 .tau { fill:var(--model-fg); }
