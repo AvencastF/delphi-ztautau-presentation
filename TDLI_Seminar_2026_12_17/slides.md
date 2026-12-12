@@ -157,10 +157,6 @@ src: ./slides/toys.md
 ---
 
 ---
-src: ./slides/pulls.md
----
-
----
 src: ./slides/datafit.md
 ---
 
