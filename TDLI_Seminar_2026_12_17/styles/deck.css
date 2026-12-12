@@ -30,7 +30,7 @@
 div.page-number[aria-label="Page number"] { display:none; }
 /* Cover of this deck: the drawing takes the right part, as in the SJTU cover. */
 .faculty-cover:has(.tau-art) .art { inset:0; background:var(--cover-bg); }
-.faculty-cover:has(.tau-art) h1 { font-family: Baskerville, "Times New Roman", serif; font-weight:400; font-size:62px; letter-spacing:-.035em; line-height:1.04; color:var(--engraving-title); margin:54px 0 14px; max-width:520px; }
+.faculty-cover:has(.tau-art) h1 { font-family: Baskerville, "Times New Roman", serif; font-weight:400; font-size:62px; letter-spacing:-.035em; line-height:1.04; color:var(--engraving-title); margin:6px 0 14px; max-width:560px; }
 .faculty-cover:has(.tau-art) .eyebrow { color:var(--engraving-name); font-size:11.5px; letter-spacing:.115em; }
 .faculty-cover:has(.tau-art) .seminar-title { color:var(--engraving-title); font-size:25px; font-weight:500; line-height:1.32; letter-spacing:-.025em; max-width:520px; }
 .faculty-cover:has(.tau-art) .byline { margin-top:32px; gap:1px; }
@@ -85,3 +85,9 @@ div.page-number[aria-label="Page number"] { display:none; }
 .team-list { display:grid; grid-template-columns:1fr 1fr; gap:5px 30px; margin:6px 0 0; }
 .team-list div { font-size:15.5px; color:var(--model-fg); }
 .team-list div span { display:block; font-size:11.5px; color:var(--model-muted); opacity:.8; }
+
+/* cover: the model is the lead-in, the measurement is the title */
+.faculty-cover .lead-in { margin:50px 0 0; font-size:25px; font-weight:500; line-height:1.3; letter-spacing:-.025em; color:var(--engraving-title); }
+.faculty-cover:has(.tau-art) h1 .katex { font-size:.92em; }
+.faculty-cover:has(.tau-art.live) .cover-copy > .lead-in { animation-delay:.55s; }
+.faculty-cover .lead-in .title-accent { color:var(--engraving-name); }

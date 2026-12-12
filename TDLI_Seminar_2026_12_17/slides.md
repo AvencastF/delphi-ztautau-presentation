@@ -24,9 +24,11 @@ date: 17 December 2026
 team: Boxun Yu, Yi Chen, Chen-Hua Hsu, Shih-Chieh Hsu, Ting-Hsiang Hsu, Colby Lamore, Yen-Jie Lee, Liang Li, Cen Mo, Jingyu Zhang
 ---
 
-# From a foundation model
+<p class="lead-in">From a <span class="title-accent">foundation model</span> to</p>
 
-<p class="subtitle seminar-title">to the <span class="title-accent">quantum state</span> of <LaTeX formula="\tau" /> pairs<br>in <span class="title-accent">DELPHI</span> data, thirty years later</p>
+# the quantum state<br>of <LaTeX formula="\tau" /> pairs
+
+<p class="subtitle seminar-title">in <span class="title-accent">DELPHI</span> data, thirty years later</p>
 
 ::art::
 
