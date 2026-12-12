@@ -93,7 +93,19 @@ src: ./slides/open-data.md
 ---
 
 ---
+src: ./slides/data-sample.md
+---
+
+---
 src: ./slides/rebuild.md
+---
+
+---
+src: ./slides/selection.md
+---
+
+---
+src: ./slides/presel-plots.md
 ---
 
 ---

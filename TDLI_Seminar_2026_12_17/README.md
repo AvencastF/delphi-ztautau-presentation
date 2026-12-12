@@ -116,3 +116,11 @@ Owner asked to follow the talks of the 2024 Pittsburgh workshop "Exploring Quant
 ## Part 2 rewritten, 2026-12-12
 
 Owner asked to follow the Electron-Positron Alliance talks (ee-alliance.org/home/talk; read: J. Zhang Hard Probes 2026 and QCD@LHC 2025, Y. Chen SQM 2026, C. Mo ICHEP 2026). Their order: LEP, the DELPHI detector, the DELPHI open data (release, restored simulation, thanks), then the reanalysis. Part 2 now: lep-delphi (with DelphiLayers), open-data (new), rebuild. Release date (August 2024), the DELSIM statement, the technical note arXiv:2510.18762 and the names thanked are taken from those talks. Detector layer order, the 1.2 T field and "about 4 million Z decays each" are from memory, to be checked.
+
+## Data sample, selection and control plots added, 2026-12-12
+
+Three slides added around "The reanalysis" (owner request): `data-sample.md` (luminosity per year and
+energy point, good-run list; numbers from PROJECT_GUIDE 2026-11-16 and the 8 December update),
+`selection.md` (object and event selection, cutflow chart; numbers from the 8 December update) and
+`presel-plots.md` (two data/simulation plots copied from `artifacts/selection-r7-calib-20261201`:
+r7 selection, calibration constants of 1 December, not the final r8 constants).
