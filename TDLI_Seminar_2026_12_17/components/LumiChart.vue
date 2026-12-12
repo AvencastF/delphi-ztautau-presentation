@@ -16,7 +16,7 @@ const cls = ['lo', 'pk', 'hi'], names = ['89.4 GeV', '91.2 GeV, the Z peak', '93
 <template>
   <svg viewBox="0 0 450 300" class="lc">
     <g v-for="t in [0, 10, 20, 30, 40]" :key="t"><path :d="`M58 ${base - t * k} H436`" class="gr" /><text x="52" :y="base - t * k + 3.5" text-anchor="end" class="tk">{{ t }}</text></g>
-    <text x="14" y="140" class="ax" transform="rotate(-90 14 140)" text-anchor="middle">luminosity used, pb⁻¹</text>
+    <foreignObject x="-66" y="130" width="160" height="20" transform="rotate(-90 14 140)"><div class="fo">luminosity used, <LaTeX formula="{\rm pb}^{-1}" /></div></foreignObject>
     <g v-for="b in bars" :key="b.y">
       <g v-for="s in b.seg" :key="s.j"><rect :x="b.x" :y="s.y" width="60" :height="s.h - 1" rx="2" :class="cls[s.j]" /><text :x="b.x + 30" :y="s.y + s.h / 2 + 4" text-anchor="middle" class="in">{{ s.v.toFixed(1) }}</text></g>
       <text :x="b.x + 30" :y="b.top - 7" text-anchor="middle" class="tot">{{ b.tot.toFixed(1) }}</text>
@@ -29,6 +29,7 @@ const cls = ['lo', 'pk', 'hi'], names = ['89.4 GeV', '91.2 GeV, the Z peak', '93
 <style scoped>
 .lc { width:100%; height:auto; display:block; }
 .gr { stroke:color-mix(in srgb, var(--model-muted) 22%, transparent); stroke-width:1; }
+.fo { font:400 11.5px/18px var(--font); color:var(--model-muted); text-align:center; white-space:nowrap; }
 .tk { font:400 10.5px var(--font); fill:var(--model-muted); } .ax { font:400 11.5px var(--font); fill:var(--model-muted); }
 .lo { fill:var(--task-seg, #2e8b6f); } .pk { fill:var(--task-cls); } .hi { fill:var(--model-accent); }
 .in { font:600 11px var(--font); fill:#fff; } .tot { font:700 14px var(--font); fill:var(--ink); }

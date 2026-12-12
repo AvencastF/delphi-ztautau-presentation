@@ -3,16 +3,16 @@
 defineProps({ step: { type: Number, default: 99 } })
 const groups = [
   { name: 'Signal', cls: 'sg', at: 0, rows: [
-    ['τ pairs', 'KKMC + TAUOLA', '16.1 M', 94],
-    ['τ pairs, ππ only', 'KKMC + TAUOLA', '2.0 M', 956] ] },
+    [['\\tau', ' pairs'], 'KKMC + TAUOLA', '16.1 M', 94],
+    [['\\tau', ' pairs, ', '\\pi\\pi', ' only'], 'KKMC + TAUOLA', '2.0 M', 956] ] },
   { name: 'Backgrounds', cls: 'bg', at: 1, rows: [
-    ['μ pairs', 'KKMC', '5.2 M', 30],
-    ['Bhabha', 'BHWIDE', '12.4 M', 4.7],
-    ['Z → hadrons', 'Pythia 8', '7.1 M', 2],
-    ['two-photon', 'Pythia 8', '3.4 M', 4] ] },
+    [['\\mu', ' pairs'], 'KKMC', '5.2 M', 30],
+    [['', 'Bhabha'], 'BHWIDE', '12.4 M', 4.7],
+    [['Z\\to', ' hadrons'], 'Pythia 8', '7.1 M', 2],
+    [['', 'two-photon'], 'Pythia 8', '3.4 M', 4] ] },
   { name: 'Alternative signal', cls: 'al', at: 2, rows: [
-    ['τ pairs, SM spin', 'Pythia 8', '', 0],
-    ['τ pairs, spin off', 'Pythia 8', '', 0] ] },
+    [['\\tau', ' pairs, SM spin'], 'Pythia 8', '', 0],
+    [['\\tau', ' pairs, spin off'], 'Pythia 8', '', 0] ] },
 ]
 const w = r => 6 + 92 * Math.log10(r) / 3
 </script>
@@ -22,8 +22,8 @@ const w = r => 6 + 92 * Math.log10(r) / 3
     <div class="hd"><span></span><span>generator</span><span class="n">generated</span><span>simulation / data</span></div>
     <div v-for="g in groups" :key="g.name" class="grp" :class="[g.cls, { off: step < g.at }]">
       <h5>{{ g.name }}</h5>
-      <div v-for="r in g.rows" :key="r[0]" class="row">
-        <span class="p">{{ r[0] }}</span><span class="gen"><i>{{ r[1] }}</i></span><span class="n">{{ r[2] }}</span>
+      <div v-for="r in g.rows" :key="r[0].join()" class="row">
+        <span class="p"><template v-for="(t, k) in r[0]" :key="k"><LaTeX v-if="k % 2 === 0 && t" :formula="t" /><template v-else>{{ t }}</template></template></span><span class="gen"><i>{{ r[1] }}</i></span><span class="n">{{ r[2] }}</span>
         <span class="bar"><template v-if="r[3]"><u :style="{ width: w(r[3]) + 'px' }"></u><b>×{{ r[3] }}</b></template><em v-else>for the bias test</em></span>
       </div>
     </div>

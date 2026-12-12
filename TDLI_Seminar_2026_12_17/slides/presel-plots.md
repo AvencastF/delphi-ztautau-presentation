@@ -8,7 +8,7 @@ layout: model
 
 <div class="pl">
 <figure><img src="/figures/presel_leadtrack_hemi0_p_over_pbeam.png" alt="Leading track momentum over beam momentum"><figcaption>momentum of the leading track / beam momentum</figcaption></figure>
-<figure><img src="/figures/presel_visible_tautau_mass.png" alt="Visible mass of the pair"><figcaption>visible mass of the τ pair</figcaption></figure>
+<figure><img src="/figures/presel_visible_tautau_mass.png" alt="Visible mass of the pair"><figcaption>visible mass of the <LaTeX formula="\tau" /> pair</figcaption></figure>
 </div>
 
 <div class="take"><b>Points: data. Histograms: simulation, split by true decay.</b> Calibrated, before any fit.</div>

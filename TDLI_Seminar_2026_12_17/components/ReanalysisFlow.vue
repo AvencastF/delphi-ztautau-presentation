@@ -16,7 +16,7 @@ const dots = m => [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8].map(x => [x * 70, 44 - 38 
         </g>
       </svg>
       <b>2.2 M</b><span>recorded events</span>
-      <p>leptonic stream, long DST</p><p>as in the DELPHI τ analyses</p><p class="r"><a href="https://opendata.cern.ch/">CERN Open Data portal</a></p>
+      <p>leptonic stream, long DST</p><p>as in the DELPHI <LaTeX formula="\tau" /> analyses</p><p class="r"><a href="https://opendata.cern.ch/">CERN Open Data portal</a></p>
     </div>
     <div class="card c2" :class="{ off: step < 1 }">
       <h4><i>2</i>Simulation</h4>
@@ -28,8 +28,8 @@ const dots = m => [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8].map(x => [x * 70, 44 - 38 
         <path d="M132 28 h8" class="ar" /><rect x="142" y="13" width="46" height="30" rx="4" class="bx" /><text x="165" y="32" text-anchor="middle" class="t">reco.</text>
         <text x="37" y="68" text-anchor="middle" class="t s">generators</text><text x="107" y="68" text-anchor="middle" class="t s">detector</text><text x="165" y="68" text-anchor="middle" class="t s">original</text>
       </svg>
-      <b>16 M</b><span>simulated τ pairs</span>
-      <p>τ, μ, e pairs, q<span class="ob">q</span>, two-photon</p><p>one detector setup per year</p><p class="r"><a href="https://github.com/delphi-fullDST-edm4hep/delphi-sim-pipeline">github: delphi-sim-pipeline</a></p>
+      <b>16 M</b><span>simulated <LaTeX formula="\tau" /> pairs</span>
+      <p><LaTeX formula="\tau,\ \mu,\ e" /> pairs, <LaTeX formula="q\bar q" />, two-photon</p><p>one detector setup per year</p><p class="r"><a href="https://github.com/delphi-fullDST-edm4hep/delphi-sim-pipeline">github: delphi-sim-pipeline</a></p>
     </div>
     <div class="card c3" :class="{ off: step < 2 }">
       <h4><i>3</i>Data format</h4>
@@ -40,7 +40,7 @@ const dots = m => [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8].map(x => [x * 70, 44 - 38 
         <text x="38" y="68" text-anchor="middle" class="t s">Fortran, 1990s</text><text x="146" y="68" text-anchor="middle" class="t s">today's tools</text>
       </svg>
       <b>EDM4hep</b><span>data and simulation alike</span>
-      <p>generator weights kept</p><p>true τ spin kept</p><p class="r"><a href="https://arxiv.org/abs/2611.35115">arXiv:2611.35115</a>, <a href="https://arxiv.org/abs/2611.35105">2611.35105</a></p>
+      <p>generator weights kept</p><p>true <LaTeX formula="\tau" /> spin kept</p><p class="r"><a href="https://arxiv.org/abs/2611.35115">arXiv:2611.35115</a>, <a href="https://arxiv.org/abs/2611.35105">2611.35105</a></p>
     </div>
     <div class="card c4" :class="{ off: step < 3 }">
       <h4><i>4</i>Calibration</h4>
@@ -66,7 +66,7 @@ h4 i { font-style:normal; font-size:12px; color:var(--model-muted); }
 svg { width:100%; height:auto; display:block; margin-bottom:14px; }
 b { display:block; font-size:34px; line-height:1; font-weight:700; letter-spacing:-.03em; color:var(--task-cls); white-space:nowrap; }
 .c2 b { color:var(--task-seg, #2e8b6f); } .c4 b { color:var(--model-accent); } .c1 b { color:var(--ink); }
-span { display:block; margin:5px 0 12px; font-size:14.5px; font-weight:600; color:var(--model-fg); white-space:nowrap; }
+.card > span { display:block; margin:5px 0 12px; font-size:14.5px; font-weight:600; color:var(--model-fg); white-space:nowrap; }
 p { margin:0; font-size:13.2px; line-height:1.7; color:var(--model-muted); white-space:nowrap; }
 p.r a { color:var(--blue); font-style:italic; text-decoration:none; border-bottom:0; }
 .d1 { fill:color-mix(in srgb, var(--ink) 9%, transparent); stroke:var(--ink); stroke-width:1.1; } .d1.l { fill:none; }

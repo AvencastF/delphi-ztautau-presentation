@@ -10,13 +10,13 @@ clicks: 2
 <div class="cols" style="--cols: minmax(0, 1.08fr) minmax(0, 1fr); gap: 26px">
 <div>
 <LumiChart />
-<p class="note" style="margin-top:2px; text-align:center; white-space:nowrap">1992 to 1995: 132 pb⁻¹ at three energies around the Z mass</p>
+<p class="note" style="margin-top:2px; text-align:center; white-space:nowrap">1992 to 1995: 132 <LaTeX formula="{\rm pb}^{-1}" /> at three energies around the Z mass</p>
 </div>
 <div>
 
 - **The leptonic stream, in long DST format**
   - 2.2 million events with few charged particles
-  - the stream and format of the DELPHI τ analyses
+  - the stream and format of the DELPHI <LaTeX formula="\tau" /> analyses
   - public on the <a href="https://opendata.cern.ch/">CERN Open Data portal</a>
 
 <v-clicks>
@@ -25,7 +25,7 @@ clicks: 2
   - it has a valid luminosity record
   - the vertex detector and the TPC were fully working
   - the HPC, the HCAL and the muon chambers were working
-- **138.5 pb⁻¹ recorded, 132.1 pb⁻¹ kept**
+- **138.5 <LaTeX formula="{\rm pb}^{-1}" /> recorded, 132.1 <LaTeX formula="{\rm pb}^{-1}" /> kept**
   - the same list defines the luminosity of the simulation
 
 </v-clicks>

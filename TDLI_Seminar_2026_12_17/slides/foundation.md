@@ -11,8 +11,8 @@ clicks: 2
 
 <div class="three">
 <div class="c a"><i>Pretrained at the LHC</i><b>500 million</b><p>simulated pp collisions at 13 TeV</p><p>one model, five kinds of task</p></div>
-<div class="c b"><i>Here: a transfer test</i><b>LHC → LEP</b><p>another collider and energy: e⁺e⁻, 91 GeV</p><p>simulation is unlimited here: a clean test</p></div>
-<div class="c g"><i>Generative heads</i><b>Diffusion</b><p>generates what the detector did not see</p><p>here: the neutrinos of the two τ decays</p></div>
+<div class="c b"><i>Here: a transfer test</i><b>LHC → LEP</b><p>another collider and energy: <LaTeX formula="e^+e^-" />, 91 GeV</p><p>simulation is unlimited here: a clean test</p></div>
+<div class="c g"><i>Generative heads</i><b>Diffusion</b><p>generates what the detector did not see</p><p>here: the neutrinos of the two <LaTeX formula="\tau" /> decays</p></div>
 </div>
 
 <div class="arch"><EveNetArchitecture scene="core" :step="Math.min($clicks, 1)" /><span class="use u1" v-click="2">used here: decays</span><span class="use u2" v-click="2">used here: neutrinos</span></div>

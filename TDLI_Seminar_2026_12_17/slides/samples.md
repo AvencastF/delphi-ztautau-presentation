@@ -10,13 +10,13 @@ clicks: 2
 <div class="cols" style="--cols: minmax(0, 1.3fr) minmax(0, 1fr); gap: 22px">
 <div>
 <SampleTable :step="$clicks" />
-<div class="take">Half of the τ sample trains the models, half builds the fit templates.</div>
+<div class="take">Half of the <LaTeX formula="\tau" /> sample trains the models, half builds the fit templates.</div>
 </div>
 <div>
 
 - **The generators LEP used**
   - KKMC: the successor of KORALZ
-  - TAUOLA: τ decays with the full spin
+  - TAUOLA: <LaTeX formula="\tau" /> decays with the full spin
   - BHWIDE: wide-angle Bhabha scattering
 
 <v-clicks>

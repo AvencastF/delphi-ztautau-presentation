@@ -19,13 +19,13 @@ clicks: 1
   - one charged particle in each, opposite charge
   - leading tracks in the barrel
 - **Vetoes against the backgrounds**
-  - e⁺e⁻, μ⁺μ⁻: momentum and energy too high
-  - two-photon: low energy, low p<sub>T</sub>
+  - <LaTeX formula="e^+e^-,\ \mu^+\mu^-" />: momentum and energy too high
+  - two-photon: low energy, low <LaTeX formula="p_{\rm T}" />
 
 </div>
 <div>
 <CutflowBars :step="$clicks" />
-<div class="take" v-click="1"><b>52,243 events, 96% τ pairs.</b> Data / simulation = 1.00.</div>
+<div class="take" v-click="1"><b>52,243 events, 96% <LaTeX formula="\tau" /> pairs.</b> Data / simulation = 1.00.</div>
 </div>
 </div>
 
