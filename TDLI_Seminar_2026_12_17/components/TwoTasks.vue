@@ -18,9 +18,10 @@ const draws = Array.from({ length: 16 }, (_, i) => { const a = i * 2.4, r = 6 + 
       <div class="md"><b>1 · Decay classification</b><span>EveNet, classification head</span></div>
       <div class="ar">→</div>
       <div class="out">
-        <svg viewBox="0 0 92 78" class="grid"><foreignObject x="0" y="-2" width="60" height="13"><div class="fo b"><LaTeX formula="\tau^-" /> decay</div></foreignObject><foreignObject x="74" y="66" width="18" height="13"><div class="fo b"><LaTeX formula="\tau^+" /></div></foreignObject>
-          <g v-for="(a, i) in kinds" :key="a"><foreignObject x="0" :y="13 + i * 14" width="14" height="13"><div class="fo c"><LaTeX :formula="a" /></div></foreignObject><foreignObject :x="16 + i * 14" y="66" width="14" height="13"><div class="fo c"><LaTeX :formula="a" /></div></foreignObject>
-            <rect v-for="(b, j) in kinds" :key="b" :x="17 + j * 14" :y="13 + i * 14" width="12" height="12" rx="2" :class="{ hot: i === 2 && j === 3 }" /></g></svg>
+        <div class="cmx">
+          <template v-for="(a, i) in kinds" :key="a"><i><LaTeX :formula="a + '^-'" /></i><em v-for="(b, j) in kinds" :key="b" :class="{ hot: i === 2 && j === 3 }"></em></template>
+          <i></i><i v-for="b in kinds" :key="b"><LaTeX :formula="b + '^+'" /></i>
+        </div>
         <div><b>16 charge-ordered classes</b><span>(<LaTeX formula="\tau^-" /> decay, <LaTeX formula="\tau^+" /> decay): <LaTeX formula="\pi^-\rho^+\neq\rho^-\pi^+" /></span><span>score below 0.5: control sample</span></div>
       </div>
     </div>
@@ -58,9 +59,10 @@ const draws = Array.from({ length: 16 }, (_, i) => { const a = i * 2.4, r = 6 + 
 .ar { font-size:22px; color:var(--model-muted); text-align:center; }
 .md { padding:12px 10px; border-radius:8px; background:var(--c); color:#fff; text-align:center; }
 .md b { display:block; font-size:14.5px; line-height:1.25; white-space:nowrap; } .md span { display:block; margin-top:3px; font-size:11.5px; opacity:.9; white-space:nowrap; }
-.out { display:flex; align-items:center; gap:10px; } .out svg { flex:none; } .grid { width:92px; } .cone { width:100px; }
+.out { display:flex; align-items:center; gap:10px; } .out svg { flex:none; } .cmx { flex:none; display:grid; grid-template-columns:20px repeat(4, 15px); grid-auto-rows:15px; gap:2px; align-items:center; justify-items:center; }
+.cmx i { font-style:normal; font-size:10.5px; line-height:1; color:var(--model-fg); } .cmx em { width:15px; height:15px; border-radius:2px; background:color-mix(in srgb, var(--task-cls) 22%, transparent); } .cmx em.hot { background:var(--task-cls); } .cone { width:100px; }
 .out b { display:block; font-size:15px; color:var(--c); white-space:nowrap; } .out div > span { display:block; font-size:11.8px; line-height:1.45; white-space:nowrap; }
-.grid rect { fill:color-mix(in srgb, var(--task-cls) 22%, transparent); } .grid rect.hot { fill:var(--task-cls); }
+
 .fo { font:600 8px/12px var(--font); color:var(--model-fg); white-space:nowrap; } .fo.b { color:var(--task-cls); font-weight:700; } .fo.c { text-align:center; }
 .ax { font:400 7.5px var(--font); fill:var(--model-muted); } .ax.b { font-weight:700; fill:var(--task-cls); } .ax.t { fill:var(--task-seg); font-weight:600; } .k { font:600 8.5px var(--font); fill:var(--model-fg); }
 .trk { stroke:var(--ink); stroke-width:1.6; fill:none; } .tau { stroke:var(--task-seg); stroke-width:1.2; stroke-dasharray:3 2; fill:none; } .dr { fill:var(--task-seg); opacity:.75; }
