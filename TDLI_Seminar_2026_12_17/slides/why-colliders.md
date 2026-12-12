@@ -59,7 +59,7 @@ Quantum correlations are well tested with photons and atoms at eV energies; coll
 <!--
 Before the state itself, one minute on why anyone would ask this question at a collider.
 
-Why would one study entanglement at a collider at all? In quantum optics these things are tested with exquisite control. Photons, atoms, superconducting circuits, at energies of electron-volts, with detectors that one can rotate at will.
+In quantum optics these things are tested with exquisite control. Photons, atoms, superconducting circuits, at energies of electron-volts, with detectors that one can rotate at will.
 
 At a collider everything is different. The energy is ten or eleven orders of magnitude higher. The particles are relativistic and unstable. They are produced by the weak or the strong interaction. So the first motivation is simply that it is a regime where quantum mechanics had not been tested in this way.
 

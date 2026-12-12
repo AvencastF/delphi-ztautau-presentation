@@ -23,8 +23,8 @@ The neutrino model is trained on simulation with Standard Model spin correlation
   - apply it to the nominal sample and repeat the fit
 - **The outcome**: the same expected precision on all 15 coefficients
   - the sensitivity comes from the event, not from the training sample
-- **And no bias**: injected non-standard values are recovered
-  - slopes 0.93–1.05, shown in the backup
+- **And the fit returns what is injected**
+  - slopes compatible with 1 for the correlations (backup)
 
 </v-clicks>
 
@@ -42,6 +42,10 @@ The neutrino model is trained on simulation with Standard Model spin correlation
 </div>
 </div>
 
+<style>
+tr:nth-child(1) td:first-child, tr:nth-child(2) td:first-child { font-weight:500 !important; color:var(--model-fg) !important; }
+</style>
+
 <!--
 Here is the question that a careful listener should ask. The neutrino model was trained on simulated events that contain the Standard Model spin correlations. Could it have learned them? Could it be producing neutrinos that make every event look like the Standard Model, so that we measure our own assumption?
 
@@ -53,5 +57,5 @@ Here is the question that a careful listener should ask. The neutrino model was 
 
 So the sensitivity is taken from each event, from its kinematics, and not from a prior learned in training. This is the consequence of choosing inputs that are insensitive to the spin state.
 
-[click] Equal precision is not yet absence of bias. For that there is a separate test: we inject non-standard values of the coefficients into simulated experiments and check that the fit returns them. It does, with slopes between 0.93 and 1.05. That test is done by reweighting the simulation, so in the end it relies on the simulation describing the detector and the decays, which is what the systematic uncertainties cover.
+[click] Equal precision is not yet absence of bias. For that there is a separate test: we inject non-standard values of the coefficients into simulated experiments and check that the fit returns them. It does: for the correlations the slopes are compatible with one. The longitudinal polarisation shows a small bias, which is documented in the backup and does not enter the quantum-information quantities. That test is done by reweighting the simulation, so in the end it relies on the simulation describing the detector and the decays, which is what the systematic uncertainties cover.
 -->

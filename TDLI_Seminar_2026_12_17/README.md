@@ -82,6 +82,8 @@ linearity, full precision ladder) are in the backup. Still open for the owner:
 the Afik et al. PRD 113 (2026) 096015 citation (3.6σ) is not in the project
 literature notes and must be checked against the paper; acknowledgements slide
 and the speaker's own role; whether a "not a DELPHI collaboration result"
-statement is needed; the 0.96–1.04 / 0.93–1.05 ranges come from the 12-08 toy
-construction; Obs. systematic errors in the two summary figures differ by 0.001
+statement is needed; injection slopes now quoted from validation_3_linearity.json (0.97–1.05 for the
+correlations, 0.88–1.03 for the polarisations); the 0.96–1.04 spread is from the
+12-08 toy construction; slide numbers in the open points above predate the
+reorder; notes are about 7,500 words, long for 45 minutes; Obs. systematic errors in the two summary figures differ by 0.001
 from report.md.

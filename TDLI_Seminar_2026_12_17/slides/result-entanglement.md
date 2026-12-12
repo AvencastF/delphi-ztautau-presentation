@@ -55,7 +55,7 @@ Now the quantum-information reading. First, entanglement. The witness is the sum
 
 That is fifteen standard deviations from the bound, from the fit. As a check we also generated twenty thousand pseudo-experiments under the hypothesis of a separable state, and none comes close to the data. I simply quote: far beyond five sigma. The two taus are entangled.
 
-[click] Second, steering. The criterion is that the norm of the correlation matrix exceeds one. We measure 1.47 plus or minus 0.06, more than eight standard deviations above the bound. This significance is from the fit, with the usual Gaussian propagation of the uncertainty. The norm is a non-linear function, so there is a small upward bias, about a sixth of a sigma, which does not change the conclusion.
+[click] Second, steering. The criterion is that the norm of the correlation matrix exceeds one. We measure 1.47 plus or minus 0.06, more than eight standard deviations above the bound. This significance is from the fit, with the usual Gaussian propagation of the uncertainty. The norm is a non-linear function, so there is a small upward bias, about a fifth of a sigma, which does not change the conclusion.
 
 To our knowledge this is the first observation of steering above five sigma at a collider. There is one earlier result, an analysis of published LHC top-quark measurements, at 3.6 sigma.
 

@@ -10,7 +10,7 @@ Same 2.66 million simulated events in every row · expected fits, statistical un
 
 ::stage::
 
-| τ frame | ρ analyser | Samples | <LaTeX formula="\sigma(C_{TT})" /> | <LaTeX formula="\sigma(W)" /> | CHSH, Gaussian |
+| Tau frame | Rho analyser | Samples | <LaTeX formula="\sigma(C_{TT})" /> | <LaTeX formula="\sigma(W)" /> | CHSH, Gaussian |
 |---|---|---|---|---|---|
 | visible axis | direction | 1 | 0.137 | 0.388 | – |
 | visible axis | full <LaTeX formula="\pi,\pi^0" /> | 1 | 0.071 | 0.141 | 3.1σ |

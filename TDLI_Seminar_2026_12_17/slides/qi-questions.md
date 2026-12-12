@@ -20,8 +20,8 @@ Three nested properties of a two-qubit state, each with a criterion on the measu
   - the claim is the distance from the bound
 - **<LaTeX formula="m_1, m_2" />**: the two largest eigenvalues of <LaTeX formula="C^{\mathsf T}C" />
   - the CHSH value for the best choice of axes
-- **The Standard Model state**: 1.53, 1.48, 2.52
-  - inside all three classes
+- **The Standard Model state**: inside all three classes
+  - witness 1.53, <LaTeX formula="\lVert C\rVert" /> 1.48, CHSH 2.52
 
 <p class="note">Criteria: Peres–Horodecki (entanglement), Costa–Angelo (steering), Horodecki (CHSH).</p>
 

@@ -40,7 +40,7 @@ From LHC proton collisions at 13 TeV to LEP electron–positron collisions at 91
 <p class="note" style="margin-top:22px; font-size:15px"><b>Both are trained on simulation only</b>: one half of the simulated events trains the models, the other half builds the fit templates. The data are never used to train.</p>
 
 <style>
-h2 .tag { font-size:10.5px !important; padding:0 5px !important; min-width:0 !important; vertical-align:middle; letter-spacing:.05em; }
+h2 .tag, h2 span.tag { display:inline-block !important; height:auto !important; line-height:1.5 !important; padding-top:0 !important; padding-bottom:0 !important; font-size:10.5px !important; padding:0 5px !important; min-width:0 !important; vertical-align:middle; letter-spacing:.05em; }
 </style>
 
 <!--

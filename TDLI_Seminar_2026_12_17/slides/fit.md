@@ -41,7 +41,7 @@ The 15 coefficients, the calibration of the simulation and the systematic uncert
 
 - **Validated on pseudo-experiments**
   - spread of the results over quoted uncertainty: 0.96–1.04
-  - injected values recovered: slopes 0.93–1.05
+  - injected correlations recovered: slopes 0.97–1.05
 
 </div>
 </div>

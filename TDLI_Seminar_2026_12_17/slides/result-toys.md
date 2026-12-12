@@ -21,7 +21,7 @@ Up to 5 × 10⁷ simulated experiments at the bound, each refitted, systematic u
   - good for the fixed-axis expressions
   - too optimistic for the best-axes CHSH: <LaTeX formula="5.8\sigma" /> would be quoted instead of <LaTeX formula="5.2\sigma" />
 
-<p class="note"><LaTeX formula="\sqrt q" />: distance of the data from the bound, in the fit’s own units. Ranges at 95%: <LaTeX formula="5.07^{+0.24}_{-0.18}" /> (mean, 4 toys), <LaTeX formula="5.20^{+0.20}_{-0.16}" /> (CHSH, 5 toys).</p>
+<p class="note"><LaTeX formula="\sqrt q" />: distance of the data from the bound, in the fit’s own units. Ranges at 95%: 4.89–5.31 (mean, 4 toys), 5.04–5.40 (best axes, 5 toys).</p>
 
 </div>
 </div>
