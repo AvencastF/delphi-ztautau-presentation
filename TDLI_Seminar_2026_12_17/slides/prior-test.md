@@ -1,57 +1,37 @@
 ---
 layout: model
-clicks: 4
+clicks: 3
 ---
 
-# Check 1: does the neutrino model bias the result?
+# Validation: the spin state of the training sample
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.08fr 1fr; gap: 34px">
-<div>
+<SpinPriorTest :step="$clicks" />
 
-<v-clicks>
-
-- **The concern**: a learned prior
-  - the model could pull every event towards the state it was trained on
-- **The test**: train it on a world without spin correlations
-  - same recipe, a simulated sample with the correlations *switched off*
-  - apply it to the nominal sample and repeat the fit
-- **The outcome**: the same expected precision on all 15 coefficients
-  - the sensitivity comes from the event, not from the training sample
-- **Injected correlations are recovered**
-  - slopes compatible with 1 for the correlations (backup)
-
-</v-clicks>
-
+<div class="three" v-click="3">
+<div class="k"><b>Same expected precision</b><p>all 15 coefficients within 0.001</p><p>entanglement witness: <LaTeX formula="15.6\sigma" /> and <LaTeX formula="15.7\sigma" /></p></div>
+<div class="k"><b>The sensitivity is in the event</b><p>kinematics and decay lengths</p><p>not the spin state of the training sample</p></div>
+<div class="k"><b>Inputs chosen for this</b><p>no spin-sensitive input to the model</p><p>templates built with the same model</p></div>
 </div>
-<div>
-
-| Neutrino model trained on | <LaTeX formula="\sigma(C_{nn})" /> | <LaTeX formula="\sigma(C_{rr})" /> | <LaTeX formula="\sigma(C_{kk})" /> |
-|---|---|---|---|
-| Standard Model, nominal generator | 0.053 | 0.057 | 0.054 |
-| Standard Model, second generator | 0.053 | 0.057 | 0.054 |
-| **Spin correlations off** | 0.053 | 0.057 | 0.055 |
-
-<p class="note">Expected uncertainties, fit to simulation. Generators: KKMC (nominal), Pythia 8.<br><b>And by construction</b>: the fit compares data with simulation passed through the same model, so a prior acts on both.</p>
-
-</div>
-</div>
-
-<style>
-tr:nth-child(1) td:first-child, tr:nth-child(2) td:first-child { font-weight:500 !important; color:var(--model-fg) !important; }
-</style>
 
 <!--
-Here is the question that a careful listener should ask. The neutrino model was trained on simulated events that contain the Standard Model spin correlations. Could it have learned them? Could it be producing neutrinos that make every event look like the Standard Model, so that we measure our own assumption?
+The first validation. The neutrino model is trained on simulation with Standard Model spin correlations. Could it have learned those correlations, and return them for every event, whatever the data contain?
 
-[click] There are two answers. The first is structural, and I gave it on the previous slide: the fit compares data and simulation after the same model, so a bias of the model acts on both sides. But that argument is only as good as the simulation, so we also tested it directly.
+The test is to train it on something else. Three trainings with the same recipe. The nominal one, on KKMC. A second one on Pythia 8 with Standard Model spin correlations: this isolates the effect of the generator.
 
-[click] We retrained the neutrino model, with the same recipe, on a simulated sample in which the spin correlations are switched off. A world where the two taus do not know about each other. Then we used that model in the analysis of the nominal sample.
+[click] And a third one on Pythia 8 with the spin correlations switched off. In that sample the correlation C_nn is zero instead of 0.77. A model trained on it has never seen a spin correlation.
 
-[click] The result is in the table. The expected uncertainties on the correlation coefficients are the same within 0.001, whether the neutrino model was trained with Standard Model correlations, with a second generator, or with no correlations at all.
+[click] Each model is then applied to the nominal simulation, and the complete fit is repeated. The expected uncertainties are the same: 0.053 on C_nn, 0.057 on C_rr, 0.054 or 0.055 on C_kk.
 
-So the sensitivity is taken from each event, from its kinematics, and not from a prior learned in training. This is the consequence of choosing inputs that are insensitive to the spin state.
+[click] This holds for all fifteen coefficients, within 0.001, and for the entanglement witness: 15.6 standard deviations with the spin-off training, 15.7 with the nominal one. So the sensitivity comes from the event itself, the kinematics and the decay lengths, and not from the spin state of the training sample. This is by design: the inputs of the neutrino model were chosen to be insensitive to the spin, and the templates of the fit are built with the same model as the data.
 
-[click] Equal precision is not yet absence of bias. For that there is a separate test: we inject non-standard values of the coefficients into simulated experiments and check that the fit returns them. It does: for the correlations the slopes are compatible with one. The longitudinal polarisation shows a small bias, which is documented in the backup and does not enter the quantum-information quantities. That test is done by reweighting the simulation, so in the end it relies on the simulation describing the detector and the decays, which is what the systematic uncertainties cover.
+This is a statement about expected precision, on simulation. The central values are identical by construction in such a fit; the corresponding test on central values is the injection test on the next slide.
 -->
+
+<style>
+.three { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:30px; }
+.three .k { min-width:0; overflow:hidden; padding:13px 14px 14px; background:var(--model-panel); border-left:3px solid var(--model-accent); }
+.three b { display:block; font-size:18px; color:var(--model-accent); white-space:nowrap; }
+.three p { margin:3px 0 0; font-size:14px; line-height:1.45; color:var(--model-fg); white-space:nowrap; }
+</style>

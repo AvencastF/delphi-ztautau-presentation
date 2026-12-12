@@ -3,7 +3,7 @@ layout: model
 clicks: 2
 ---
 
-# Check 2: is the fit unbiased?
+# Validation: linearity and coverage
 
 ::stage::
 
@@ -11,18 +11,18 @@ clicks: 2
 <figure class="plot"><img src="/figures/validation_3_linearity.png" alt="Fitted against injected values of the coefficients"></figure>
 <div>
 
-- **Inject a different spin state**
-  - 57 states, by reweighting the simulation
-  - each fitted on 100 pseudo-experiments
+- **Injection test**
+  - 57 spin states, by reweighting the simulation
+  - 100 pseudo-experiments each, full fit
 
 <v-clicks>
 
-- **The fit returns what was injected**
+- **Linearity: fitted against injected**
   - correlations: slopes 0.97 to 1.05
   - polarisations: slopes 0.88 to 1.03
-- **The quoted uncertainties are right**
-  - 2000 pseudo-experiments
-  - spread over quoted uncertainty: 0.96 to 1.04
+- **Coverage: 2000 pseudo-experiments**
+  - pull widths 0.96 to 1.04
+  - the quoted uncertainties are correct
 
 </v-clicks>
 

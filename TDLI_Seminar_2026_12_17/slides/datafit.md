@@ -2,7 +2,7 @@
 layout: model
 ---
 
-# Check 3: does the fit describe the data?
+# Validation: the fit in data
 
 ::stage::
 
@@ -10,18 +10,17 @@ layout: model
 <ObservablePanels />
 <div>
 
-- **Each panel**: <LaTeX formula="\cos\theta^+_i\cos\theta^-_j" />
-  - its mean is proportional to <LaTeX formula="C_{ij}" />
-- **A correlation tilts the panel** towards positive or negative values
-  - too small to see in the distribution itself
-- **Lower strips**: right minus left, over the sum
-  - the tilt of <LaTeX formula="\cos\theta_r^+\cos\theta_r^-" />: 3% overall, 14% in the tails
-  - the fit follows the data in all nine
-
+- **Nine panels: <LaTeX formula="\cos\theta^+_i\cos\theta^-_j" />**
+  - the mean of each is proportional to <LaTeX formula="C_{ij}" />
+  - points: data; line: the fit
+- **Lower strips: the asymmetry**
+  - (right − left) / (right + left)
+  - <LaTeX formula="C_{rr}" /> panel: 3% overall, 14% in the tails
 - **<LaTeX formula="\chi^2=2556" /> for about 2600 bins**
   - goodness-of-fit probability 0.78
+  - from pseudo-experiments
 
-<p class="note">All decay classes and years together; the fit uses them separately.</p>
+<p class="note" style="white-space:nowrap">All classes and years summed here; fitted separately.</p>
 
 </div>
 </div>
@@ -35,3 +34,9 @@ The points are the data. The histogram is the fit. The lower panels show the rat
 
 For display, all decay classes and all years are added. The fit uses them separately.
 -->
+
+<style>
+.cols ul > li { font-size:17px; margin-bottom:9px; white-space:nowrap; }
+.cols ul ul { margin-top:3px; }
+.cols ul ul > li { font-size:14.6px; line-height:1.55; margin-bottom:0; white-space:nowrap; }
+</style>
