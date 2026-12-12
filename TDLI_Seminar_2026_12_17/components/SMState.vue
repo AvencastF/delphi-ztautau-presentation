@@ -64,7 +64,7 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
       <div class="read">
         <h4>Θ = {{ Math.round(theta) }}° to the beam</h4>
         <div class="chips">
-          <i v-for="c in chips" :key="c[0]" :style="{ '--w': c[2] }"><small>C<sub>{{ c[0] }}</sub></small>{{ c[1] }}</i>
+          <i v-for="c in chips" :key="c[0]" :style="{ '--w': c[2] }"><small>C<sub>{{ c[0] }}</sub></small><b><u v-for="(ch, k) in c[1]" :key="k" :class="{ dot: ch === '.' }">{{ ch }}</u></b></i>
         </div>
         <div class="meter"><i :style="{ width: D * 100 + '%' }"></i></div>
         <p><b>{{ where }}</b><span>1 at 90°, 0 along the beam</span></p>
@@ -93,15 +93,16 @@ const where = computed(() => theta.value > 80 ? 'maximally entangled' : theta.va
 .cap { font-size:11px; fill:var(--model-fg); font-weight:600; }
 .both { margin:0; text-align:center; font-size:16px; color:var(--model-fg); }
 .both b { color:var(--model-accent); }
-.sweep { display:grid; grid-template-columns:minmax(0, 1.25fr) minmax(0, 1fr); gap:18px; align-items:center; margin-top:2px; padding:16px 16px 18px; border-radius:8px; background:var(--model-panel); }
+.sweep { display:grid; grid-template-columns:minmax(0, 1.1fr) minmax(0, 1fr); gap:16px; overflow:hidden; align-items:center; margin-top:2px; padding:16px 16px 18px; border-radius:8px; background:var(--model-panel); }
 .scene { width:100%; max-width:345px; height:auto; margin:0 auto; display:block; }
 .beam { stroke:var(--model-muted); stroke-width:1.2; stroke-dasharray:5 4; }
 .axis { stroke:var(--model-fg); stroke-width:2.4; }
 .arc { fill:none; stroke:var(--model-accent); stroke-width:1.4; } .ang { font-size:12px; font-style:italic; fill:var(--model-accent); }
-.read h4 { margin:0 0 6px; white-space:nowrap; font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-muted); font-variant-numeric:tabular-nums; }
+.read h4 { margin:0 0 6px; white-space:nowrap; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-muted); font-variant-numeric:tabular-nums; }
 .chips { display:flex; gap:6px; }
-.chips i { flex:1 1 0; min-width:0; white-space:nowrap; display:flex; align-items:baseline; justify-content:center; gap:5px; padding:4px 0; border-radius:5px; font-style:normal; font-size:16.5px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--task-cls); background:color-mix(in srgb, var(--task-cls) calc(var(--w) * 20%), color-mix(in srgb, var(--model-muted) 12%, transparent)); }
-.chips small { font-size:10.5px; font-weight:500; font-style:italic; color:var(--model-muted); } .chips sub { font-size:8px; }
+.chips i { flex:1 1 0; min-width:0; white-space:nowrap; display:flex; flex-direction:column; align-items:center; gap:1px; padding:4px 0 5px; overflow:hidden; border-radius:5px; font-style:normal; font-size:16.5px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--task-cls); background:color-mix(in srgb, var(--task-cls) calc(var(--w) * 20%), color-mix(in srgb, var(--model-muted) 12%, transparent)); }
+.chips b { display:flex; font-weight:700; line-height:1.15; } .chips u { display:block; width:.6em; text-align:center; text-decoration:none; } .chips u.dot { width:.3em; }
+.chips small { line-height:1.1; font-size:10.5px; font-weight:500; font-style:italic; color:var(--model-muted); } .chips sub { font-size:8px; }
 .meter { height:5px; margin:8px 0 6px; border-radius:3px; background:color-mix(in srgb, var(--model-muted) 22%, transparent); }
 .meter i { display:block; height:100%; border-radius:3px; background:var(--task-cls); }
 .read { min-width:0; overflow:hidden; }
