@@ -100,3 +100,4 @@ from report.md.
   `ObservablePanels.vue`, `FitSummary.vue`, with `data/*.json` made by `data/make_data.py`
   (argument: the `plots-observed-calibsyst` folder). Systematic uncertainties there are the observed
   total minus the observed statistical one in quadrature, and agree with `report.md`.
+- Team (owner's list, 2026-12-12): dimmed line of names on the cover (`team:` in the headmatter of `slides.md`), full list with institutes on the thank-you slide. "Thanks to" still has XXX placeholders.

@@ -21,6 +21,7 @@ series: Tsung-Dao Lee Institute · Seminar
 speaker: Yulei Zhang
 affiliation: University of Washington
 date: 17 December 2026
+team: Boxun Yu, Yi Chen, Chen-Hua Hsu, Shih-Chieh Hsu, Ting-Hsiang Hsu, Colby Lamore, Yen-Jie Lee, Liang Li, Cen Mo, Jingyu Zhang
 ---
 
 # From a foundation model
