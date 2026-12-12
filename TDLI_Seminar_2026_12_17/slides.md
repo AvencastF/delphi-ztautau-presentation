@@ -157,6 +157,10 @@ src: ./slides/toys.md
 ---
 
 ---
+src: ./slides/pulls.md
+---
+
+---
 src: ./slides/datafit.md
 ---
 
@@ -226,14 +230,6 @@ src: ./slides/b-coefficients.md
 
 ---
 src: ./slides/b-definitions.md
----
-
----
-src: ./slides/b-pulls.md
----
-
----
-src: ./slides/b-linearity.md
 ---
 
 ---

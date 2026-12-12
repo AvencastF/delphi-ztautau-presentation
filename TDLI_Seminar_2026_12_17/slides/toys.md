@@ -3,26 +3,29 @@ layout: model
 clicks: 2
 ---
 
-# Validation: signal injection and pulls
+# Validation: signal injection
 
 ::stage::
 
-<div class="cols" style="--cols: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px">
+<p class="q"><b>Question</b>If the true spin state differed from the Standard Model, would the fit measure it?</p>
+
+<div class="cols" style="--cols: minmax(0, 1.42fr) minmax(0, 1fr); gap: 22px; height:auto">
 <figure class="plot"><img src="/figures/validation_3_linearity.png" alt="Fitted against injected values of the coefficients"></figure>
 <div>
 
-- **Signal-injection test**
-  - 57 injected spin states, by reweighting
-  - 100 pseudo-experiments per state, full fit
+- **Method**
+  - inject a different spin state into the simulation
+  - 57 states, 100 pseudo-experiments each
+  - run the full fit on each
 
 <v-clicks>
 
-- **Linearity: fitted vs injected value**
+- **Each panel: one coefficient**
+  - injected shift against fitted shift, in units of <LaTeX formula="\sigma" />
+  - an unbiased fit: slope 1, offset 0
+- **Result**
   - correlations: slopes 0.97 to 1.05
   - polarisations: slopes 0.88 to 1.03
-- **Pulls: 2000 pseudo-experiments**
-  - widths 0.96 to 1.04
-  - means compatible with 0; exceptions in backup
 
 </v-clicks>
 
@@ -30,19 +33,22 @@ clicks: 2
 </div>
 
 <!--
-The second check is on the fit itself. If the true state were different from the Standard Model, would we measure it?
+The second validation is for the fit itself, and I should explain what it asks, because the method is not common outside experiment.
 
-We take the simulation, reweight it to a different spin state, generate pseudo-experiments from it, and run the complete fit. Fifty-seven injected states, one hundred fits each. Each panel is one coefficient: fitted value against injected value, in units of the uncertainty.
+The question: if the true spin state were not the Standard Model one, would we measure it? A fit could in principle return the Standard Model whatever the data contain. To test that, we inject a signal. We take the simulation and reweight it to a different spin state, generate pseudo-experiments from it, that is, simulated data sets with the statistics of the real data, and run the complete fit on each. Fifty-seven injected states, one hundred pseudo-experiments each.
 
-[click] The points lie on the diagonal. For the nine correlations the slopes are between 0.97 and 1.05. For the polarisations between 0.88 and 1.03; the longitudinal polarisation of one tau is low, and has a small offset, which is documented and small against its uncertainty. C_kk can only be moved a little by reweighting, so its slope is not constrained.
+[click] Each panel is one of the fifteen coefficients. Horizontally the shift we injected, vertically the shift the fit returned, both in units of the uncertainty. If the fit is unbiased the points lie on the diagonal: slope one, offset zero.
 
-[click] And the pulls. In 2000 pseudo-experiments the spread of the fitted values, divided by the uncertainty the fit quotes, is between 0.96 and 1.04 for all quantities. So the uncertainties are neither too small nor too large.
+[click] They do. For the nine correlations the slopes are between 0.97 and 1.05. For the polarisations between 0.88 and 1.03. The longitudinal polarisation of one tau is low by three standard deviations of the test, with a small offset; it is documented and small against the uncertainty of the measurement. C_kk can only be shifted by 0.2 sigma by reweighting, so its slope is not constrained.
 
-This tests the fit and the models, given the simulation. Whether the simulation is right is the job of the calibration factors and the systematic uncertainties.
+The test is done by reweighting the simulation, so it tests the fit and the models, given the simulation. The simulation itself is covered by the scale factors and the systematic uncertainties.
 -->
 
 <style>
-.cols ul > li { font-size:17.5px; margin-bottom:10px; white-space:nowrap; }
-.cols ul ul { margin-top:3px; }
-.cols ul ul > li { font-size:14.8px; line-height:1.58; margin-bottom:0; white-space:nowrap; }
+.q { margin:0 0 14px; padding:8px 16px; font-size:16.5px; white-space:nowrap; color:var(--ink); background:color-mix(in srgb, var(--model-accent) 9%, transparent); border-left:3px solid var(--model-accent); }
+.q b { margin-right:12px; font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--model-accent); }
+.cols ul > li { font-size:16.5px; margin-bottom:8px; white-space:nowrap; }
+.cols ul ul { margin-top:2px; }
+.cols ul ul > li { font-size:14.2px; line-height:1.52; margin-bottom:0; white-space:nowrap; }
+.cols figure.plot img { max-height:372px; width:auto; max-width:100%; display:block; margin:0 auto; }
 </style>
