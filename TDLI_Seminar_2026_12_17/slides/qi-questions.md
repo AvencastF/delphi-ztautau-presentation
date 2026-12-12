@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# Entanglement, steering, Bell nonlocality
+# The hierarchy of quantum correlations
 
 ::stage::
 
@@ -11,7 +11,7 @@ clicks: 3
 <StateHierarchy :step="$clicks" />
 <div>
 
-- **Three properties, in increasing strength**
+- **Three levels, in increasing strength**
   - these are the three I report today
   - the matrix also gives concurrence and magic (backup)
 - **The Bell test uses the CHSH combination**
