@@ -7,23 +7,28 @@ clicks: 4
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.2fr 1fr; gap: 28px">
+<div class="cols top" style="--cols: 1.28fr 1fr; gap: 30px">
 <SMState :step="$clicks" />
 <div>
 
 <v-clicks>
 
-- **The <LaTeX formula="Z" /> has spin 1**: the two <LaTeX formula="\tau" /> spins point the same way along the flight axis
-  - two ways, <LaTeX formula="\tau^-_L\tau^+_R" /> or <LaTeX formula="\tau^-_R\tau^+_L" />; <LaTeX formula="C_{kk}=+1" /> by helicity conservation
-  - <i>L</i>: the spin points backwards; <i>R</i>: forwards
-- **A superposition of the two**: the transverse spins correlate too
-  - equal and opposite, <LaTeX formula="C_{nn}=-C_{rr}" />, of strength <LaTeX formula="C_{TT}=\frac{|a|^2-|v|^2}{|a|^2+|v|^2}\simeq0.99" />
-  - <LaTeX formula="a" />, <LaTeX formula="v" />: axial and vector <LaTeX formula="Z" /> couplings · <a href="https://doi.org/10.1016/0370-2693(91)90885-T" style="white-space:nowrap">PLB 257 (1991) 219</a>
-- **How much depends on the angle** to the beam
-  - 90°: maximally entangled; along the beam: classical
+- **The <LaTeX formula="Z" /> has spin 1**
+  - the two <LaTeX formula="\tau" /> spins point the same way
+  - two ways: <LaTeX formula="\tau^-_L\tau^+_R" /> or <LaTeX formula="\tau^-_R\tau^+_L" />
+  - <i>L</i>: spin backwards · <i>R</i>: spin forwards
+  - <LaTeX formula="C_{kk}=+1" />, by helicity conservation
+- **A superposition of the two**
+  - the transverse spins correlate too
+  - equal and opposite: <LaTeX formula="C_{nn}=-C_{rr}" />
+  - strength <LaTeX formula="C_{TT}=\frac{|a|^2-|v|^2}{|a|^2+|v|^2}\simeq0.99" />
+  - <LaTeX formula="a" />, <LaTeX formula="v" />: axial, vector <LaTeX formula="Z" /> couplings · <a href="https://doi.org/10.1016/0370-2693(91)90885-T">PLB 257 (1991) 219</a>
+- **It depends on the angle to the beam**
+  - at 90°: maximally entangled
+  - along the beam: classical
 - **<LaTeX formula="\tau^-_L\tau^+_R" />: 57% · <LaTeX formula="\tau^-_R\tau^+_L" />: 43%**
-  - the difference is the polarisation, <LaTeX formula="B_k=0.14" />
-  - LEP: ±0.003 · <a href="https://doi.org/10.1016/j.physrep.2005.12.006" style="white-space:nowrap">Phys. Rept. 427 (2006) 257</a>
+  - the difference: polarisation <LaTeX formula="B_k=0.14" />
+  - LEP: ±0.003 · <a href="https://doi.org/10.1016/j.physrep.2005.12.006">Phys. Rept. 427 (2006) 257</a>
 
 </v-clicks>
 
@@ -31,8 +36,9 @@ clicks: 4
 </div>
 
 <style>
-.cols ul > li { font-size:16.5px; margin-bottom:8px; }
-.cols ul ul > li { font-size:13.6px; }
+.cols ul > li { font-size:18.5px; margin-bottom:11px; white-space:nowrap; }
+.cols ul ul { margin-top:3px; }
+.cols ul ul > li { font-size:15.4px; line-height:1.58; margin-bottom:0; white-space:nowrap; }
 .cols a { color:var(--blue); font-style:italic; text-decoration:none; border-bottom:0; }
 </style>
 
