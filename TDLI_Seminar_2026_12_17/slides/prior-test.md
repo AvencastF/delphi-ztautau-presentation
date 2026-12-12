@@ -3,35 +3,49 @@ layout: model
 clicks: 3
 ---
 
-# Validation: the spin state of the training sample
+# Validation: neutrino model trained without spin
 
 ::stage::
 
+<div class="proc">
+<div class="p"><i>Classifier</i><b>nominal</b><p>trained on KKMC, unchanged</p></div>
+<span>→</span>
+<div class="p hot"><i>Neutrino model</i><b>retrained on each sample</b><p>same recipe; the only change</p></div>
+<span>→</span>
+<div class="p"><i>Applied to</i><b>the nominal KKMC sample</b><p>templates and fit unchanged</p></div>
+</div>
+
 <SpinPriorTest :step="$clicks" />
 
-<div class="three" v-click="3">
-<div class="k"><b>Same expected precision</b><p>all 15 coefficients within 0.001</p><p>entanglement witness: <LaTeX formula="15.6\sigma" /> and <LaTeX formula="15.7\sigma" /></p></div>
-<div class="k"><b>The sensitivity is in the event</b><p>kinematics and decay lengths</p><p>not the spin state of the training sample</p></div>
-<div class="k"><b>Inputs chosen for this</b><p>no spin-sensitive input to the model</p><p>templates built with the same model</p></div>
+<div class="exp" v-click="3">
+<div class="k"><i>If the model carried the spin state of its training sample</i><b>the spin-off model would lose sensitivity</b><p>larger expected uncertainties in the third row</p></div>
+<div class="k ok"><i>Result</i><b>the same expected precision</b><p>all 15 coefficients within 0.001; witness <LaTeX formula="15.6\sigma" /> and <LaTeX formula="15.7\sigma" /></p></div>
 </div>
 
 <!--
-The first validation. The neutrino model is trained on simulation with Standard Model spin correlations. Could it have learned those correlations, and return them for every event, whatever the data contain?
+The first validation. The neutrino model is trained on simulation with Standard Model spin correlations. Could it have learned those correlations, and return them whatever the data contain?
 
-The test is to train it on something else. Three trainings with the same recipe. The nominal one, on KKMC. A second one on Pythia 8 with Standard Model spin correlations: this isolates the effect of the generator.
+First, what is done. Only one thing is changed: the training sample of the neutrino model. The classifier is the nominal one. The retrained neutrino model is applied to the nominal KKMC sample, and the templates and the fit are the nominal ones. So any difference comes from what the neutrino model learned in training.
 
-[click] And a third one on Pythia 8 with the spin correlations switched off. In that sample the correlation C_nn is zero instead of 0.77. A model trained on it has never seen a spin correlation.
+[click] There are three trainings, with the same recipe. KKMC is the nominal. Pythia 8 with Standard Model spin correlations is a control: it has the same spin state from a different generator, so it tells us how much a change of generator alone does. And Pythia 8 with the spin correlations switched off is the test: in that sample all fifteen coefficients, the polarisations and the correlations, are zero. A model trained on it has never seen a spin effect.
 
-[click] Each model is then applied to the nominal simulation, and the complete fit is repeated. The expected uncertainties are the same: 0.053 on C_nn, 0.057 on C_rr, 0.054 or 0.055 on C_kk.
+[click] The expected uncertainties of the fit, for the three diagonal correlations. They are the same in the three rows.
 
-[click] This holds for all fifteen coefficients, within 0.001, and for the entanglement witness: 15.6 standard deviations with the spin-off training, 15.7 with the nominal one. So the sensitivity comes from the event itself, the kinematics and the decay lengths, and not from the spin state of the training sample. This is by design: the inputs of the neutrino model were chosen to be insensitive to the spin, and the templates of the fit are built with the same model as the data.
+[click] What would a bias look like? In a fit to simulation the central values come back at the reference by construction, so the test is in the uncertainties. If the model had taken its spin information from the training sample, the model trained without spin would carry less information, and its uncertainties would be larger. They are not: all fifteen coefficients agree within 0.001, and the significance of the entanglement witness is 15.6 standard deviations against 15.7. The sensitivity comes from the event itself, its kinematics and decay lengths.
 
-This is a statement about expected precision, on simulation. The central values are identical by construction in such a fit; the corresponding test on central values is the injection test on the next slide.
+The test on central values is the injection test on the next slide.
 -->
 
 <style>
-.three { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:30px; }
-.three .k { min-width:0; overflow:hidden; padding:13px 14px 14px; background:var(--model-panel); border-left:3px solid var(--model-accent); }
-.three b { display:block; font-size:18px; color:var(--model-accent); white-space:nowrap; }
-.three p { margin:3px 0 0; font-size:14px; line-height:1.45; color:var(--model-fg); white-space:nowrap; }
+.proc { display:grid; grid-template-columns:minmax(0, .9fr) 20px minmax(0, 1.1fr) 20px minmax(0, 1fr); align-items:center; column-gap:6px; margin-bottom:14px; }
+.proc > span { font-size:20px; color:var(--model-muted); text-align:center; }
+.proc .p { min-width:0; overflow:hidden; padding:7px 14px 8px; border-radius:8px; background:var(--model-panel); border-top:3px solid var(--model-muted); }
+.proc .p.hot { border-top-color:var(--model-accent); }
+.proc i, .exp i { display:block; font-style:normal; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--model-muted); white-space:nowrap; }
+.proc b { display:block; font-size:15.5px; color:var(--ink); white-space:nowrap; } .proc .hot b { color:var(--model-accent); }
+.proc p, .exp p { margin:1px 0 0; font-size:12.6px; color:var(--model-fg); white-space:nowrap; }
+.exp { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px; margin-top:16px; }
+.exp .k { min-width:0; overflow:hidden; padding:9px 14px 10px; background:var(--model-panel); border-left:3px solid var(--model-muted); }
+.exp .k.ok { border-left-color:var(--model-accent); }
+.exp b { display:block; margin-top:1px; font-size:16.5px; color:var(--ink); white-space:nowrap; } .exp .ok b { color:var(--model-accent); }
 </style>
