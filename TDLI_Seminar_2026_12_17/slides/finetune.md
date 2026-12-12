@@ -14,7 +14,7 @@ clicks: 2
 <!--
 EveNet is fine-tuned twice, for two different tasks, with different inputs and different outputs.
 
-[click] The first task is classification: which decay did each tau take? Electron, muon, pion or rho on each side, so sixteen classes. This model gets everything the detector knows about each particle: its momentum and charge, the electron and muon identification tags, the calorimeter showers, the impact parameter. And a set of event-level variables, including the photons far from the tracks. The output is one score per class. Events where the best score is below one half are not thrown away: they go to a control sample, which constrains the simulation in the fit.
+[click] The first task is classification: which decay did each tau take? Electron, muon, pion or rho on each side, so sixteen classes. The classes are charge-ordered: the decay of the tau minus first, then the decay of the tau plus. Pi-rho and rho-pi are different classes. This matters because the measurement separates the two taus: the spin of the tau minus and the spin of the tau plus are different entries of the matrix. This model gets everything the detector knows about each particle: its momentum and charge, the electron and muon identification tags, the calorimeter showers, the impact parameter. And a set of event-level variables, including the photons far from the tracks. The output is one score per class. Events where the best score is below one half are not thrown away: they go to a control sample, which constrains the simulation in the fit.
 
 Some of the identification inputs are not perfectly described by the simulation. The effect is on the rates of the classes, and the fit has free normalisation factors for exactly that.
 

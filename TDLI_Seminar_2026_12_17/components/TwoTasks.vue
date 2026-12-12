@@ -18,14 +18,14 @@ const draws = Array.from({ length: 16 }, (_, i) => { const a = i * 2.4, r = 6 + 
       <div class="md"><b>1 · Decay classification</b><span>EveNet, classification head</span></div>
       <div class="ar">→</div>
       <div class="out">
-        <svg viewBox="0 0 92 78" class="grid"><text x="6" y="8" class="ax">τ⁻</text><text x="80" y="76" class="ax">τ⁺</text>
+        <svg viewBox="0 0 92 78" class="grid"><text x="2" y="8" class="ax b">τ⁻ decay</text><text x="76" y="76" class="ax b">τ⁺</text>
           <g v-for="(a, i) in kinds" :key="a"><text x="6" :y="24 + i * 14" class="k">{{ a }}</text><text :x="23 + i * 14" y="76" text-anchor="middle" class="k">{{ a }}</text>
             <rect v-for="(b, j) in kinds" :key="b" :x="17 + j * 14" :y="13 + i * 14" width="12" height="12" rx="2" :class="{ hot: i === 2 && j === 3 }" /></g></svg>
-        <div><b>16 decay classes</b><span>one score per class</span><span>score below 0.5: control sample</span></div>
+        <div><b>16 charge-ordered classes</b><span>(τ⁻ decay, τ⁺ decay): π⁻ρ⁺ ≠ ρ⁻π⁺</span><span>score below 0.5: control sample</span></div>
       </div>
     </div>
 
-    <div class="link" :class="{ off: step < 2 }"><span>the decay class is an input to the second model</span></div>
+    <div class="link" :class="{ off: step < 2 }"><span>the charge-ordered class is an input to the second model</span></div>
 
     <div class="lane nu" :class="{ off: step < 2 }">
       <div class="in">
@@ -46,7 +46,7 @@ const draws = Array.from({ length: 16 }, (_, i) => { const a = i * 2.4, r = 6 + 
 
 <style scoped>
 .tt { font-size:13px; color:var(--model-fg); }
-.hd, .lane { display:grid; grid-template-columns:minmax(0, 1.28fr) 20px 212px 20px minmax(0, 1.12fr); align-items:center; column-gap:6px; }
+.hd, .lane { display:grid; grid-template-columns:minmax(0, 1.2fr) 20px 204px 20px minmax(0, 1.2fr); align-items:center; column-gap:6px; }
 .hd { padding:0 14px 4px; font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--model-muted); }
 .lane { padding:12px 14px; border-radius:9px; background:var(--model-panel); border-left:4px solid var(--task-cls); transition:opacity .45s; --c:var(--task-cls); }
 .lane.nu { border-left-color:var(--task-seg); --c:var(--task-seg); } .off { opacity:.08; }
@@ -61,7 +61,7 @@ const draws = Array.from({ length: 16 }, (_, i) => { const a = i * 2.4, r = 6 + 
 .out { display:flex; align-items:center; gap:10px; } .out svg { flex:none; } .grid { width:92px; } .cone { width:100px; }
 .out b { display:block; font-size:15px; color:var(--c); white-space:nowrap; } .out span { display:block; font-size:11.8px; line-height:1.45; white-space:nowrap; }
 .grid rect { fill:color-mix(in srgb, var(--task-cls) 22%, transparent); } .grid rect.hot { fill:var(--task-cls); }
-.ax { font:400 7.5px var(--font); fill:var(--model-muted); } .ax.t { fill:var(--task-seg); font-weight:600; } .k { font:600 8.5px var(--font); fill:var(--model-fg); }
+.ax { font:400 7.5px var(--font); fill:var(--model-muted); } .ax.b { font-weight:700; fill:var(--task-cls); } .ax.t { fill:var(--task-seg); font-weight:600; } .k { font:600 8.5px var(--font); fill:var(--model-fg); }
 .trk { stroke:var(--ink); stroke-width:1.6; fill:none; } .tau { stroke:var(--task-seg); stroke-width:1.2; stroke-dasharray:3 2; fill:none; } .dr { fill:var(--task-seg); opacity:.75; }
 .link { height:26px; display:flex; align-items:center; justify-content:flex-end; padding-right:190px; font-size:12px; font-style:italic; color:var(--task-cls); transition:opacity .45s; }
 .link span::before { content:'↓ '; font-style:normal; font-weight:700; }
