@@ -7,23 +7,25 @@ clicks: 3
 
 ::stage::
 
-<div class="cols" style="--cols: 0.92fr 1fr; gap: 26px">
+<div class="cols" style="--cols: 0.86fr 1fr; gap: 24px">
 <div>
 
 <v-clicks>
 
 - **The complete spin state** of a <LaTeX formula="\tau^+\tau^-" /> pair
-  - all 15 coefficients of its spin density matrix, in one fit
-  - of the nine correlations, LEP measured two combinations, in 1997
-- **A quantum-information reading** of that state
+  - all 15 coefficients of its spin density matrix
+  - measured together, in one fit
+  - LEP, 1997: two combinations of the nine correlations
+- **A quantum-information reading**
   - entangled, steerable, Bell-nonlocal
-- **What made it possible**: <EveNetMark />, a foundation model
-  - pretrained for the LHC, *fine-tuned* to a detector of the 1990s
-  - it infers the neutrinos that every <LaTeX formula="\tau" /> decay hides
+- **What made it possible**: <EveNetMark />
+  - a foundation model, pretrained for the LHC
+  - *fine-tuned* to a detector of the 1990s
+  - it infers the neutrinos every <LaTeX formula="\tau" /> decay hides
 
 </v-clicks>
 
-<p class="note" style="margin-top:14px">Independent analysis of DELPHI open data, 1992–1995; not a DELPHI collaboration result. First public results.</p>
+<p class="note" style="margin-top:14px; white-space:nowrap">Independent analysis of DELPHI open data, 1992–1995.<br>Not a DELPHI collaboration result. First public results.</p>
 
 </div>
 <StateHierarchy results :step="$clicks >= 2 ? 3 : 0" />
@@ -42,3 +44,9 @@ This is a measurement on data recorded more than thirty years ago by the DELPHI 
 
 Most of you do not work on colliders, so I will build everything up.
 -->
+
+<style>
+.cols ul > li { font-size:18.5px; margin-bottom:11px; white-space:nowrap; }
+.cols ul ul { margin-top:3px; }
+.cols ul ul > li { font-size:15.4px; line-height:1.58; margin-bottom:0; white-space:nowrap; }
+</style>
