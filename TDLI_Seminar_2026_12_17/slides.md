@@ -101,6 +101,10 @@ src: ./slides/rebuild.md
 ---
 
 ---
+src: ./slides/samples.md
+---
+
+---
 src: ./slides/selection.md
 ---
 
