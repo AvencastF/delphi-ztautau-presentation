@@ -7,7 +7,7 @@ clicks: 3
 
 ::stage::
 
-<p class="q"><b>Question</b>Does a neutrino model trained on Standard Model simulation bias the result towards the Standard Model?</p>
+<p class="q"><b>Question</b>Does a neutrino model trained on Standard Model simulation bias the result?</p>
 
 <div class="proc">
 <div class="p"><i>Classifier</i><b>nominal</b><p>trained on KKMC, unchanged</p></div>
