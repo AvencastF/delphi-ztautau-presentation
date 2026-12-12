@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# From a matrix to quantum statements
+# Entanglement, steering, Bell nonlocality
 
 ::stage::
 
@@ -41,7 +41,7 @@ What does the Standard Model predict here? Take the state of the previous slide 
 
 Note the logic. We do not run a Bell experiment with detectors set at chosen angles. We measure the state, and we evaluate these quantities on the measured state. I will come back to what this implies at the end.
 
-So much for what we want. Now, how does one measure a spin correlation at all?
+A spin correlation alone is not entanglement: a classical mixture is also correlated. These criteria are what separates the two. One more point before the experiment: how does this compare with a Bell test in an optics laboratory?
 -->
 
 <style>

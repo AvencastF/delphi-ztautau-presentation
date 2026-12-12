@@ -108,3 +108,7 @@ from report.md.
   as an animated figure (`AnalyserDemo.vue`, still in export). The tree-level form diag(D, −D, 1) and
   the three functions of D on slide 7 are my derivation from the definitions in the deck; they reproduce
   the reference values (1.53, 1.48, 2.52) for D·C_TT = 0.768.
+
+## Part 1 reordered, 2026-12-12
+
+Owner asked to follow the talks of the 2024 Pittsburgh workshop "Exploring Quantum Mechanics in High Energy Physics" (indico.global/event/806; read: Afik, Howarth, Barr, Fabbri). Their order: the particle, its decay as a spin analyser, the angular distribution, then the quantum-information criteria. Part 1 now runs: tau-lepton (new), analysers, spin-correlation (new), two-qubits, sm-state, qi-questions, why-colliders, landscape, neutrino-problem. Titles are plain topic names. The distribution on the spin-correlation slide is the textbook form with the deck's sign convention (1 + kappa cos theta); tau properties are PDG values quoted from memory, to be checked.

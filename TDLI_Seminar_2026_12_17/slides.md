@@ -45,11 +45,15 @@ src: ./slides/ch-question.md
 ---
 
 ---
-src: ./slides/why-colliders.md
+src: ./slides/tau-lepton.md
 ---
 
 ---
-src: ./slides/landscape.md
+src: ./slides/analysers.md
+---
+
+---
+src: ./slides/spin-correlation.md
 ---
 
 ---
@@ -65,7 +69,11 @@ src: ./slides/qi-questions.md
 ---
 
 ---
-src: ./slides/analysers.md
+src: ./slides/why-colliders.md
+---
+
+---
+src: ./slides/landscape.md
 ---
 
 ---

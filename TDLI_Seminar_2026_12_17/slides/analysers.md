@@ -3,13 +3,13 @@ layout: model
 clicks: 6
 ---
 
-# Reading a spin from a decay
+# <LaTeX formula="\tau" /> decays: the spin analyser
 
 ::stage::
 
 <div class="cols" style="--cols: 300px minmax(0, 1fr); gap: 22px; height:auto; align-items:center">
 <div class="eq" style="margin:0"><LaTeX block formula="\frac{1}{\Gamma}\frac{d\Gamma}{d\cos\theta}=\tfrac12\big(1+\kappa\cos\theta\big)" /></div>
-<p class="note" style="margin:0; font-size:14px">A <LaTeX formula="\tau" /> with its <b>spin up</b> (arrow), in its rest frame. Each dot is one decay; <LaTeX formula="\theta" /> is the angle between the spin and the direction used. <b><LaTeX formula="\kappa" />, the analysing power</b>: how much that direction remembers the spin.</p>
+<p class="note" style="margin:0; font-size:14.5px; white-space:nowrap">A <LaTeX formula="\tau" /> with its <b>spin up</b> (arrow), in its rest frame. Each dot is one decay.<br><LaTeX formula="\theta" />: the angle between the spin and the direction used.<br><LaTeX formula="\kappa" />, <b>the analysing power</b>: how much that direction remembers the spin.</p>
 </div>
 
 <AnalyserDemo :step="$clicks" style="margin-top:10px" />
@@ -17,14 +17,14 @@ clicks: 6
 <div class="cols top" style="--cols: 1fr 1fr; gap: 30px; height:auto; margin-top:10px">
 <div v-click="5">
 
-- **Two decays, two directions**: their joint distribution gives <LaTeX formula="C_{ij}" />
+- **Two decays together give <LaTeX formula="C_{ij}" />**
   - each pair of decays weighs <LaTeX formula="\kappa_+^2\,\kappa_-^2" />
 
 </div>
 <div v-click="6">
 
-- **The catch**: <LaTeX formula="\theta" /> lives in the <LaTeX formula="\tau" /> rest frame
-  - and we do not know where the <LaTeX formula="\tau" /> went
+- **<LaTeX formula="\theta" /> is defined in the <LaTeX formula="\tau" /> rest frame**
+  - this needs the <LaTeX formula="\tau" /> direction, which the neutrinos hide
 
 </div>
 </div>

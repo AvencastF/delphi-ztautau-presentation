@@ -48,7 +48,7 @@ clicks: 1
 </style>
 
 <!--
-Before the state itself, two minutes on why anyone would ask this question at a collider, and on what is different there. Compare the two worlds, line by line.
+Compare the two worlds, line by line.
 
 The system. On the table: photons, atoms, spins in solids, at energies of electron-volts. At a collider: pairs of unstable particles, top quarks, hyperons, tau leptons, at energies nine to twelve orders of magnitude higher.
 

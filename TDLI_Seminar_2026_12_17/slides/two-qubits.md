@@ -3,7 +3,7 @@ layout: model
 clicks: 4
 ---
 
-# A <LaTeX formula="\tau" /> pair is a two-qubit system
+# The spin density matrix
 
 ::stage::
 
@@ -19,7 +19,7 @@ clicks: 4
 
 - **<LaTeX formula="\mathbf B^\pm=\langle\boldsymbol\sigma\rangle" />**: the polarisation of each <LaTeX formula="\tau" />, 3 + 3 numbers
 - **<LaTeX formula="C_{ij}=\langle\sigma_i\otimes\sigma_j\rangle" />**: the correlation of the two spins, 9 numbers
-- **Everything else is a function of the 15**: entanglement, Bell combinations, entropy
+- **Entanglement, Bell tests: all functions of the 15**
 
 </v-clicks>
 
@@ -63,7 +63,7 @@ clicks: 4
 </style>
 
 <!--
-Here is the system. An electron and a positron annihilate into a Z boson, and the Z decays into a tau plus and a tau minus. The tau is a heavy lepton, the heaviest of the three: spin one half, about 3500 times the electron mass. A spin one half is a qubit. So we have two qubits, produced together from a spin-one parent.
+The fifteen numbers together are the spin density matrix of the pair. Recall the system: an electron and a positron annihilate into a Z boson, and the Z decays into a tau plus and a tau minus. The tau is a heavy lepton, the heaviest of the three: spin one half, about 3500 times the electron mass. A spin one half is a qubit. So we have two qubits, produced together from a spin-one parent.
 
 The most general state of two qubits is a four by four density matrix: sixteen real parameters, minus one for the normalisation. Fifteen. Written in the basis of Pauli matrices it has this form, and the coefficients are all there is to know.
 
