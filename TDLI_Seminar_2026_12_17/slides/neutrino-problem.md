@@ -3,23 +3,23 @@ layout: model
 clicks: 3
 ---
 
-# The obstacle: the neutrinos
+# The neutrinos are not detected
 
 ::stage::
 
 <div class="cols top" style="--cols: 1fr 1.05fr; gap: 34px">
 <div>
 
-- **What the neutrinos take away**: the <LaTeX formula="\tau" /> direction
+- **The neutrinos hide the <LaTeX formula="\tau" /> direction**
   - the energy is known, <LaTeX formula="E_\tau=\sqrt s/2" />; the *direction* is not
   - no rest frame, no axes <LaTeX formula="n,r,k" />, no <LaTeX formula="\cos\theta" />
 
 <v-clicks>
 
-- **LEP, 1997: go around the neutrinos**
+- **LEP, 1997: measured without the neutrinos**
   - no attempt to reconstruct them
   - use only what is seen: the angle between the two decay planes
-- **The price**: 2 numbers out of 9
+- **Only 2 of the 9 correlations are accessible**
   - <LaTeX formula="C_{TT}\propto C_{nn}-C_{rr}" /> and <LaTeX formula="C_{TN}\propto C_{nr}+C_{rn}" />
   - not enough to test entanglement
 - **To get the full matrix**: reconstruct the neutrinos

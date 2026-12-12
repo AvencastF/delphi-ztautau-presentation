@@ -10,7 +10,7 @@ clicks: 2
 <div class="cols top" style="--cols: 1fr 1fr; gap: 36px; height:auto">
 <div v-click="1">
 
-## 1 · Which decays? <span class="tag">classification</span>
+## 1 · Decay classification <span class="tag">classification</span>
 
 - **16 classes of <LaTeX formula="\tau" /> pairs**
   - <LaTeX formula="e,\ \mu,\ \pi,\ \rho" /> on each side
@@ -22,7 +22,7 @@ clicks: 2
 </div>
 <div v-click="2">
 
-## 2 · Where did the neutrinos go? <span class="tag">generation</span>
+## 2 · Neutrino reconstruction <span class="tag">generation</span>
 
 - **A diffusion model**, conditioned on the visible particles and the decay class
 - **16 samples per event**

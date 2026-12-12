@@ -3,7 +3,7 @@ layout: model
 clicks: 2
 ---
 
-# Transverse correlations, then and now <span class="prelim">preliminary</span>
+# Transverse correlations: 1997 and this work <span class="prelim">preliminary</span>
 
 ::stage::
 

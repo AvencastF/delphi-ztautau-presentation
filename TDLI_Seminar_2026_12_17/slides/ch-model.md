@@ -3,7 +3,7 @@ layout: faculty-chapter
 section: Part 3 · The model
 ---
 
-# Inferring what<br>the detector did not see
+# Neutrino reconstruction<br>with EveNet
 
 <p class="context">EveNet: one pretrained model for collision events, adapted to each analysis.</p>
 

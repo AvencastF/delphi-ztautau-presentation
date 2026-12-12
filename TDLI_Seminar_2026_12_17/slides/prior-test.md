@@ -3,7 +3,7 @@ layout: model
 clicks: 4
 ---
 
-# Does the model put the answer in?
+# Does the model bias the result?
 
 ::stage::
 
@@ -19,7 +19,7 @@ clicks: 4
   - apply it to the nominal sample and repeat the fit
 - **The outcome**: the same expected precision on all 15 coefficients
   - the sensitivity comes from the event, not from the training sample
-- **And the fit returns what is injected**
+- **Injected correlations are recovered**
   - slopes compatible with 1 for the correlations (backup)
 
 </v-clicks>

@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# Bell-nonlocal: every expression, side by side <span class="prelim">preliminary</span>
+# Bell nonlocality: the CHSH results <span class="prelim">preliminary</span>
 
 ::stage::
 
@@ -51,8 +51,8 @@ clicks: 3
 </v-click>
 <v-click at="3">
 
-- **Two routes, one conclusion**
-  - every tested expression is above the bound, <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" />
+- **All tested expressions exceed the bound**
+  - significance from <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" />
   - first in a pair of leptons
 
 </v-click>

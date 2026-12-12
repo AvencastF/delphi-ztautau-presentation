@@ -3,7 +3,7 @@ layout: faculty-chapter
 section: Part 5 · The results
 ---
 
-# The quantum state<br>of the <LaTeX formula="\tau" /> pair
+# Results
 
 <p class="context">Observed results on DELPHI data, 1992–1995. Preliminary; the paper is in preparation.</p>
 

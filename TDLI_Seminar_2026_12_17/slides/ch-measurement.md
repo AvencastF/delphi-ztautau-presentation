@@ -3,7 +3,7 @@ layout: faculty-chapter
 section: Part 4 · The measurement
 ---
 
-# From events<br>to fifteen numbers
+# The measurement
 
 <p class="context">Selection, one simultaneous fit, and the checks behind it.</p>
 

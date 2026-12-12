@@ -16,9 +16,9 @@ clicks: 2
 - **Entangled, steerable, Bell-nonlocal**
   - <LaTeX formula="\gg 5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="4.1" />–<LaTeX formula="5.2\sigma" />
   - the first such results for leptons
-- **A foundation model inside a precision measurement**
+- **A foundation model used in a precision measurement**
   - pretrained for the LHC, fine-tuned to LEP
-  - the fit, not the model, carries the result
+  - the model reconstructs the events; the result comes from the fit
 
 </div>
 <div>

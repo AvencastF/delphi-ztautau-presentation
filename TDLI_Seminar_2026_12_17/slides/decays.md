@@ -2,7 +2,7 @@
 layout: model
 ---
 
-# Where the information sits
+# Sensitivity by decay channel
 
 ::stage::
 

@@ -3,7 +3,7 @@ layout: faculty-chapter
 section: Part 2 · The data
 ---
 
-# An experiment that ended<br>in 2000
+# LEP and<br>the DELPHI data
 
 <p class="context">LEP, DELPHI, and what it takes to analyse archived data again.</p>
 

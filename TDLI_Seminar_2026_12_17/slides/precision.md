@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# Where the precision comes from
+# The gain in precision
 
 ::subtitle::
 
@@ -22,7 +22,7 @@ The same events, analysed in four ways
 
 - **Information**, <LaTeX formula="1/\sigma^2" />: a factor 8.4 in total
   - as if the data sample were 8 times larger
-- **The model’s share**: a factor 2.2
+- **From the neutrino reconstruction**: a factor 2.2
   - from 0.071 to 0.047
 - **Expected CHSH significance**: from about <LaTeX formula="3\sigma" /> to about <LaTeX formula="5\sigma" />
   - Gaussian estimate, statistical only

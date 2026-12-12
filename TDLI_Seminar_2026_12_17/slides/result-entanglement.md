@@ -3,7 +3,7 @@ layout: model
 clicks: 2
 ---
 
-# The pair is entangled, and steerable <span class="prelim">preliminary</span>
+# Entanglement and steering <span class="prelim">preliminary</span>
 
 ::stage::
 

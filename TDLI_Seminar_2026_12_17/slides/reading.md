@@ -3,7 +3,7 @@ layout: model
 clicks: 4
 ---
 
-# How to read these results
+# Interpretation and caveats
 
 ::stage::
 
@@ -12,7 +12,7 @@ clicks: 4
 
 <v-clicks>
 
-- **A statement about the state**
+- **This measures the state of the pair**
   - the spins are read from the decays, with the known decay dynamics
   - we cannot choose the measurement axes
   - *not* a loophole-free test of local realism

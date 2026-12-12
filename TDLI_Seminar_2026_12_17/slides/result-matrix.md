@@ -18,7 +18,7 @@ clicks: 3
 
 <v-clicks>
 
-- **The diagonal is there**
+- **The diagonal correlations are large**
   - <LaTeX formula="C_{nn}=0.73" />, <LaTeX formula="C_{rr}=-0.69" />, <LaTeX formula="C_{kk}=1.06" />
   - reference: 0.77, −0.77, 1.00
 - **The six off-diagonal elements**: compatible with zero

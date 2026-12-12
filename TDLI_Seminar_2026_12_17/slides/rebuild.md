@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# Analysing a thirty-year-old experiment
+# Analysing archived DELPHI data
 
 ::subtitle::
 

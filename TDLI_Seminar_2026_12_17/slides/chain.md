@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-The model proposes; the fit decides
+Selection, classification, neutrinos, fit
 
 ::stage::
 

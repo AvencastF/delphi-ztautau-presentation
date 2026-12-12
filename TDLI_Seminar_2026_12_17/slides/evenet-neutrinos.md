@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# A benchmark first: two neutrinos in top-quark pairs
+# Benchmark: two neutrinos in top-quark pairs
 
 ::subtitle::
 

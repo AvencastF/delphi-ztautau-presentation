@@ -4,7 +4,7 @@ clicks: 2
 transition: fade
 ---
 
-# Two heads that generate
+# <EveNetMark />: the generative heads
 
 ::stage::
 

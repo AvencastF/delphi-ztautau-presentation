@@ -2,7 +2,7 @@
 layout: model
 ---
 
-# In context
+# Comparison with other collider results
 
 ::stage::
 

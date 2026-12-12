@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# One fit for everything
+# The fit
 
 ::stage::
 
