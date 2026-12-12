@@ -1,50 +1,70 @@
 ---
 layout: model
-clicks: 6
+clicks: 4
 ---
 
 # <LaTeX formula="\tau" /> decays: the spin analyser
 
 ::stage::
 
-<div class="cols" style="--cols: 300px minmax(0, 1fr); gap: 22px; height:auto; align-items:center">
-<div class="eq" style="margin:0"><LaTeX block formula="\frac{1}{\Gamma}\frac{d\Gamma}{d\cos\theta}=\tfrac12\big(1+\kappa\cos\theta\big)" /></div>
-<p class="note" style="margin:0; font-size:14.5px; white-space:nowrap">A <LaTeX formula="\tau" /> with its <b>spin up</b> (arrow), in its rest frame. Each dot is one decay.<br><LaTeX formula="\theta" />: the angle between the spin and the direction used.<br><LaTeX formula="\kappa" />, <b>the analysing power</b>: how much that direction remembers the spin.</p>
+<div class="cols top" style="--cols: 1.08fr 1fr; gap: 28px">
+<div>
+<SpinAnalyser :step="$clicks" />
+<div class="fm"><div class="eq an"><LaTeX block formula="\frac{1}{\Gamma}\frac{d\Gamma}{d\cos\theta}=\frac12\big(1+\kappa\cos\theta\big)" /></div>
+<p class="note def"><LaTeX formula="\theta" />: angle between the <LaTeX formula="\tau" /> spin and the analyser <LaTeX formula="\mathbf h" /><br><LaTeX formula="\kappa" />: the analysing power, between 0 and 1</p></div>
+</div>
+<div>
+
+- **The analyser <LaTeX formula="\mathbf h" /> of each decay**
+
+<div class="tab">
+<b>Decay</b><b>Share</b><b>Analyser</b><b><LaTeX formula="\kappa" /></b>
+<span v-click="1"><LaTeX formula="\pi\nu" /></span><span v-click="1">11%</span><span v-click="1">the <LaTeX formula="\pi" /> direction</span><span v-click="1" class="k">1</span>
+<span v-click="2"><LaTeX formula="\rho\nu\to\pi\pi^0\nu" /></span><span v-click="2">25%</span><span v-click="2">the <LaTeX formula="\rho" /> direction</span><span v-click="2" class="k lo">0.46</span>
+<span v-click="2"></span><span v-click="2"></span><span v-click="2"><LaTeX formula="2(q\!\cdot\!N)\,\mathbf q-q^2\,\mathbf N" /></span><span v-click="2" class="k">1</span>
+<span v-click="3"><LaTeX formula="e\nu\nu,\ \mu\nu\nu" /></span><span v-click="3">35%</span><span v-click="3">the lepton direction</span><span v-click="3" class="k lo">0.33</span>
 </div>
 
-<AnalyserDemo :step="$clicks" style="margin-top:10px" />
+<p class="note def" v-click="2"><LaTeX formula="q=p_\pi-p_{\pi^0}" />, <LaTeX formula="N" />: the neutrino; in the <LaTeX formula="\tau" /> rest frame, normalised<br><a href="https://doi.org/10.1016/0370-2693(93)90101-M">Davier et al., PLB 306 (1993) 411</a></p>
 
-<div class="cols top" style="--cols: 1fr 1fr; gap: 30px; height:auto; margin-top:10px">
-<div v-click="5">
+<div v-click="4">
 
-- **Two decays together give <LaTeX formula="C_{ij}" />**
-  - each pair of decays weighs <LaTeX formula="\kappa_+^2\,\kappa_-^2" />
+- **The fit uses <LaTeX formula="\mathbf h^+" /> and <LaTeX formula="\mathbf h^-" /> of every event**
+  - <LaTeX formula="\cos\theta^\pm_i=\mathbf h^\pm\!\cdot\hat{\mathbf e}_i" />, on the axes <LaTeX formula="n,\ r,\ k" />
+  - <LaTeX formula="\rho" />: needs the <LaTeX formula="\pi^0" /> and the neutrino
+  - all: need the <LaTeX formula="\tau" /> rest frame
 
 </div>
-<div v-click="6">
-
-- **<LaTeX formula="\theta" /> is defined in the <LaTeX formula="\tau" /> rest frame**
-  - this needs the <LaTeX formula="\tau" /> direction, which the neutrinos hide
-
 </div>
 </div>
 
 <!--
-How does one measure the spin of a particle that lives for three tenths of a picosecond? One cannot put it in a magnetic field. It flies about two millimetres and decays. But the decay is a weak decay, and the weak interaction violates parity. So the decay products are not emitted isotropically with respect to the spin. This is the formula: the direction follows one plus kappa times the cosine of the angle to the spin. Kappa is called the analysing power.
+How does one measure the spin of a particle that lives for three tenths of a picosecond? One cannot put it in a magnetic field. But the tau decays through the weak interaction, and the weak interaction violates parity. So the decay products are not emitted isotropically with respect to the spin.
 
-Let me show what that means. In each picture the tau sits at the centre, in its rest frame, with its spin pointing up.
+Take the simplest decay, tau minus to a pion and a neutrino, drawn on the left in the rest frame of the tau, with the tau spin pointing up. The pion has no spin, so the neutrino must carry the spin of the tau. The neutrino is left-handed: its spin points against its motion. So the neutrino has to fly down, against the tau spin, and the pion flies up, along the tau spin. For the tau plus the direction is reversed.
 
-[click] The simplest decay: tau to a pion and a neutrino. Each dot is a pion from one decay. They fly preferentially along the spin, and almost never against it. The outline is the distribution. Here kappa is one, the maximum. If I show you where the pions go, you can tell where the spin points.
+This is not all or nothing: it is a distribution, one plus kappa times the cosine of the angle between the spin and the direction we use, which I call the analyser h. Kappa is the analysing power. The plot shows the distribution: a flat line would mean no spin information; the steeper the line, the more one decay tells about the spin.
 
-[click] The most frequent decay is to a rho and a neutrino: a quarter of all tau decays. Suppose we only use the direction of the rho. The rho has spin one, and its own polarisation dilutes the information. Kappa is 0.46. Look at the picture: the pattern is much rounder. The spin is still up, but it is harder to tell. In statistical terms the weight of an event goes as kappa squared, 0.21: one needs almost five times more events for the same precision.
+[click] For the pion decay the analyser is the pion direction and kappa is one, the maximum.
 
-[click] But the information is not lost. It sits in how the rho then decays into a charged pion and a neutral pion. If the two pions are measured separately, one can build a direction that has the full analysing power again: kappa is one. Same decay, same events, five times more information. This is the first place where the reconstruction matters: the neutral pion, two photons in the calorimeter, has to be found. Keep this picture; it comes back when I show where our precision comes from.
+[click] The most frequent decay is to a rho and a neutrino, a quarter of all tau decays; the rho decays to a charged and a neutral pion. If we use only the direction of the rho, kappa is 0.46: the rho has spin one, and its own polarisation dilutes the information. But the information is not lost. It sits in how the rho decays. With the momenta of the two pions and of the neutrino one can build this vector, from Davier and collaborators, 1993, and it has the full analysing power again: kappa is one. Statistically an event counts with kappa squared, so this is a factor of almost five in information for a quarter of the decays. It needs the neutral pion and the neutrino: this is where the reconstruction matters, and it comes back when I show where our precision comes from.
 
-[click] For the decays to an electron or a muon there are two neutrinos. The information is shared among three particles, and what the charged lepton keeps is a third. These decays are a third of all taus, but they carry little spin information.
+[click] For the decays to an electron or a muon there are two neutrinos, and the charged lepton keeps a third of the information on average.
 
-[click] With two taus we get two directions per event. Their joint distribution, the product of two such cosines, measures the correlation matrix C, element by element. And the weights multiply: a pair of decays counts with the product of the two kappa squared. Two rho decays read by their directions alone are worth four per cent of two fully analysed ones.
-
-We use these four decays on each side. That is sixteen combinations for the pair.
-
-[click] And here is the catch. Everything I have drawn is in the rest frame of the tau. To go to that frame we need the momentum of the tau. And we do not have it.
+[click] These vectors are what goes into the fit. For every event we compute h plus and h minus, and their components along the three axes are the cosines of the previous formula. Note what is needed: for the rho, the neutral pion and the neutrino; for all of them, the rest frame of the tau. And we do not have it, because of the neutrinos. I come back to this.
 -->
+
+<style>
+.fm { display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:center; margin-top:10px; }
+.eq.an { margin:0 !important; padding:5px 14px !important; font-size:15px !important; }
+.note.def { margin:4px 0 0; font-size:13.5px; line-height:1.5; white-space:nowrap; }
+.note.def a { color:var(--blue); font-style:italic; text-decoration:none; border-bottom:0; }
+.cols ul > li { font-size:18.5px; margin-bottom:6px; white-space:nowrap; }
+.cols ul ul { margin-top:3px; }
+.cols ul ul > li { font-size:15.4px; line-height:1.6; margin-bottom:0; white-space:nowrap; }
+.tab { display:grid; grid-template-columns:auto auto 1fr auto; column-gap:14px; margin:2px 0 6px; }
+.tab > * { padding:8px 0; border-bottom:1px solid var(--model-line); font-size:15.5px; white-space:nowrap; color:var(--model-fg); }
+.tab > b { padding:0 0 6px; font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--model-muted); border-bottom:2px solid var(--model-muted); }
+.tab .k { font-weight:700; font-size:17px; color:var(--task-cls); text-align:right; }
+.tab .k.lo { color:var(--model-accent); }
+</style>
