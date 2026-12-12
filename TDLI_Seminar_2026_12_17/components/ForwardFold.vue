@@ -6,27 +6,27 @@ defineProps({ step: { type: Number, default: 99 } })
 <template>
   <div class="ff">
     <div class="flow">
-      <div class="bx s1"><h5><i>1</i>A trial spin state</h5><div class="fq"><LaTeX formula="\mathbf c=\mathbf c_{\rm ref}+\delta\mathbf c" /></div><p>15 coefficients</p><p>reference: the generator</p></div>
+      <div class="bx s1"><h5><i>1</i>Spin coefficients</h5><div class="fq"><LaTeX formula="\mathbf c=\mathbf c_{\rm ref}+\delta\mathbf c" /></div><p>15 free parameters</p><p>reference: the generator</p></div>
       <div class="ar">→</div>
-      <div class="bx s2" :class="{ off: step < 1 }"><h5><i>2</i>Reweight the simulation</h5><div class="fq"><LaTeX formula="r_e=1+\dfrac{\mathbf X_e\cdot\delta\mathbf c}{f_e}" /></div><p>with the true analysers of each event</p><p>at generator level</p></div>
+      <div class="bx s2" :class="{ off: step < 1 }"><h5><i>2</i>Event reweighting</h5><div class="fq"><LaTeX formula="r_e=1+\dfrac{\mathbf X_e\cdot\delta\mathbf c}{f_e}" /></div><p>generator-level spin analysers</p><p>of both <LaTeX formula="\tau" /> in each event</p></div>
       <div class="ar" :class="{ off: step < 2 }">→</div>
-      <div class="bx s3" :class="{ off: step < 2 }"><h5><i>3</i>Predict the bins</h5><div class="num"><b>2163</b><span>signal bins</span><b>441</b><span>control bins</span></div><p>15 angular distributions, 10 bins each</p><p>in 16 decay classes</p></div>
+      <div class="bx s3" :class="{ off: step < 2 }"><h5><i>3</i>Templates</h5><div class="num"><b>2163</b><span>signal bins</span><b>441</b><span>control bins</span></div><p>15 angular distributions, 10 bins each</p><p>in 16 decay classes</p></div>
       <div class="ar" :class="{ off: step < 3 }">→</div>
-      <div class="bx s4" :class="{ off: step < 3 }"><h5><i>4</i>Compare with the data</h5><div class="fq"><LaTeX formula="\chi^2=\Delta^{\sf T}V^{-1}\Delta,\ \ \Delta=\mathbf n-\mathbf N" /></div><p>data minus prediction, one covariance</p><p>16 neutrino draws count as one event</p></div>
+      <div class="bx s4" :class="{ off: step < 3 }"><h5><i>4</i>Least squares</h5><div class="fq"><LaTeX formula="\chi^2=\Delta^{\sf T}V^{-1}\Delta,\ \ \Delta=\mathbf n-\mathbf N" /></div><p>data minus prediction</p><p>event-level covariance</p></div>
     </div>
-    <div class="back" :class="{ off: step < 3 }"><span>change <LaTeX formula="\delta\mathbf c" /> until the prediction fits</span></div>
+    <div class="back" :class="{ off: step < 3 }"><span>minimise with respect to <LaTeX formula="\delta\mathbf c" />, the calibration factors and the nuisance parameters</span></div>
   </div>
 </template>
 
 <style scoped>
 .flow { display:grid; grid-template-columns:minmax(0, .82fr) 18px minmax(0, 1.08fr) 18px minmax(0, 1.08fr) 18px minmax(0, 1.14fr); align-items:stretch; column-gap:4px; }
-.bx { position:relative; padding:16px 12px 18px; border-radius:9px; background:var(--model-panel); border-top:3px solid var(--ink); transition:opacity .45s; }
+.bx { position:relative; padding:12px 12px 12px; border-radius:9px; background:var(--model-panel); border-top:3px solid var(--ink); transition:opacity .45s; }
 .s2 { border-top-color:var(--task-seg); } .s3 { border-top-color:var(--task-cls); } .s4 { border-top-color:var(--model-accent); }
 .off { opacity:.08; }
 h5 i { margin-right:7px; font-style:normal; font-size:12px; color:var(--model-muted); }
 h5 { margin:0 0 10px; font-size:15px; font-weight:700; color:var(--ink); white-space:nowrap; }
-.fq { height:84px; display:flex; align-items:center; justify-content:center; font-size:14.5px; color:var(--ink); }
-.num { height:84px; display:grid; grid-template-columns:auto 1fr; align-items:baseline; column-gap:8px; align-content:center; }
+.fq { height:62px; display:flex; align-items:center; justify-content:center; font-size:14.5px; color:var(--ink); }
+.num { height:62px; display:grid; grid-template-columns:auto 1fr; align-items:baseline; column-gap:8px; align-content:center; }
 .num b { font-size:23px; line-height:1.1; font-weight:700; color:var(--task-cls); text-align:right; } .num > span { font-size:12.5px; color:var(--model-fg); }
 p { margin:0; font-size:12.2px; line-height:1.5; color:var(--model-muted); white-space:nowrap; }
 .ar { align-self:center; font-size:20px; color:var(--model-muted); text-align:center; transition:opacity .45s; }
