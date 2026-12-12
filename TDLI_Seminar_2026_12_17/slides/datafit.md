@@ -19,7 +19,7 @@ layout: model
 
 <div class="gof"><b><LaTeX formula="p=0.78" /></b><div><strong>Goodness of fit</strong><span><LaTeX formula="\chi^2=2556" /> for about 2600 bins</span><span>probability from pseudo-experiments</span></div></div>
 
-<p class="note" style="white-space:nowrap">All classes and years summed here; fitted separately.</p>
+<p class="note" style="white-space:nowrap">The 16 classes are summed here; the fit uses them separately.</p>
 
 </div>
 </div>
@@ -31,7 +31,7 @@ So a correlation shows up as a tilt of the distribution between negative and pos
 
 The points are the data. The histogram is the fit. The lower panels show the ratio: the description is good within a few per cent everywhere.
 
-For display, all decay classes and all years are added. The fit uses them separately.
+For display, the sixteen decay classes are added. The fit uses the classes separately; the four years are fitted together, with only the pi0 scale factors determined per year.
 -->
 
 <style>
