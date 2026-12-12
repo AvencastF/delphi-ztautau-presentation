@@ -10,7 +10,7 @@ defineProps({ step: { type: Number, default: 99 } })
       <div class="ar">→</div>
       <div class="bx s2" :class="{ off: step < 1 }"><h5><i>2</i>Event reweighting</h5><div class="fq"><LaTeX formula="r_e=1+\dfrac{\mathbf X_e\cdot\delta\mathbf c}{f_e}" /></div><p>generator-level spin analysers</p><p>of both <LaTeX formula="\tau" /> in each event</p></div>
       <div class="ar" :class="{ off: step < 2 }">→</div>
-      <div class="bx s3" :class="{ off: step < 2 }"><h5><i>3</i>Templates</h5><div class="num"><b>2163</b><span>signal bins</span><b>441</b><span>control bins</span></div><p>15 angular distributions, 10 bins each</p><p>in 16 decay classes</p></div>
+      <div class="bx s3" :class="{ off: step < 2 }"><h5><i>3</i>Templates</h5><div class="num"><b>2163</b><span>signal bins</span><b>441</b><span>control bins</span></div><p>15 angular distributions, 10 bins each</p><p>normalised per region: shape only</p></div>
       <div class="ar" :class="{ off: step < 3 }">→</div>
       <div class="bx s4" :class="{ off: step < 3 }"><h5><i>4</i>Least squares</h5><div class="fq"><LaTeX formula="\chi^2=\Delta^{\sf T}V^{-1}\Delta,\ \ \Delta=\mathbf n-\mathbf N" /></div><p>data minus prediction</p><p>event-level covariance</p></div>
     </div>
