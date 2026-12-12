@@ -16,9 +16,8 @@ layout: model
 - **Lower strips: the asymmetry**
   - (right − left) / (right + left)
   - <LaTeX formula="C_{rr}" /> panel: 3% overall, 14% in the tails
-- **<LaTeX formula="\chi^2=2556" /> for about 2600 bins**
-  - goodness-of-fit probability 0.78
-  - from pseudo-experiments
+
+<div class="gof"><b><LaTeX formula="p=0.78" /></b><div><strong>Goodness of fit</strong><span><LaTeX formula="\chi^2=2556" /> for about 2600 bins</span><span>probability from pseudo-experiments</span></div></div>
 
 <p class="note" style="white-space:nowrap">All classes and years summed here; fitted separately.</p>
 
@@ -36,6 +35,10 @@ For display, all decay classes and all years are added. The fit uses them separa
 -->
 
 <style>
+.gof { display:flex; align-items:center; gap:16px; margin:14px 0 10px; padding:11px 16px; background:color-mix(in srgb, var(--model-accent) 9%, transparent); border-left:3px solid var(--model-accent); }
+.gof > b { font-size:30px; font-weight:700; color:var(--model-accent); white-space:nowrap; }
+.gof strong { display:block; font-size:16.5px; color:var(--ink); white-space:nowrap; }
+.gof div > span { display:block; font-size:13.4px; line-height:1.45; color:var(--model-fg); white-space:nowrap; }
 .cols ul > li { font-size:17px; margin-bottom:9px; white-space:nowrap; }
 .cols ul ul { margin-top:3px; }
 .cols ul ul > li { font-size:14.6px; line-height:1.55; margin-bottom:0; white-space:nowrap; }
