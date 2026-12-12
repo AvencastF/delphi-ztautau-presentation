@@ -1,57 +1,41 @@
 ---
 layout: model
-clicks: 3
+clicks: 4
 ---
 
-# The fit
+# The fit: which spin state describes the data?
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.05fr 1fr; gap: 34px">
-<div>
+<ForwardFold :step="$clicks" />
 
-<div class="eq"><LaTeX block formula="N_{\text{bin}}(\mathbf B,C)=N^{(0)}_{\text{bin}}+\sum_{a=1}^{15}c_a\,N^{(a)}_{\text{bin}}" /></div>
-
-<v-clicks>
-
-- **Linear in the coefficients**
-  - the decay distribution is linear in <LaTeX formula="\mathbf B^\pm" /> and <LaTeX formula="C" />
-  - 15 templates from one simulated sample
-- **Free factors, no priors**
-  - yields, migrations between classes, <LaTeX formula="\pi^0" /> reconstruction
-  - fixed by the data, with control samples in the same fit
-- **28 sources of systematic uncertainty**
-  - detector calibration, identification, decay modelling, backgrounds
-
-</v-clicks>
-
-</div>
-<div>
-
-## Does the fit describe the data?
-
-<div class="tiles" style="--n: 2; margin-top:4px">
-<div><b>2556</b><strong><LaTeX formula="\chi^2" /> for about 2600 bins</strong></div>
-<div><b>0.78</b><strong>goodness-of-fit probability</strong><span>from pseudo-experiments</span></div>
-</div>
-
-- **Validated on pseudo-experiments**
-  - spread of the results over quoted uncertainty: 0.96–1.04
-  - injected correlations recovered: slopes 0.97–1.05
-
-</div>
+<div class="two" v-click="4">
+<div class="k"><b>An example</b><p>a trial shift of +0.10 in <LaTeX formula="C_{nn}" /></p><p>a decay with <LaTeX formula="v_n^+v_n^-=0.30" /> gets the weight 1.025</p></div>
+<div class="k a"><b>The models are never asked for the spin</b><p>the spin enters only through the true decays of the simulation</p><p>the models only say in which bin an event is reconstructed</p></div>
 </div>
 
 <!--
-The fit. The prediction for the number of events in each bin of the decay angles is linear in the fifteen coefficients. That is because the decay distribution itself is linear in the polarisations and the correlations: the formula with one plus kappa P cosine theta, for two taus. So from one simulated sample we build fifteen templates, and the fit finds the fifteen coefficients that multiply them.
+Now the fit. I want to be precise here, because this is the step that turns a machine-learning output into a measurement.
 
-[click] Linearity is a real advantage. There is one minimum, the uncertainties are well behaved, and nothing constrains the answer to look like a physical state. The fit measures; it does not assume.
+The question is: which spin state of the tau pair describes the data? We answer it by forward folding. We do not correct the data. We change the simulation until it looks like the data.
 
-[click] The simulation is not perfect, so it has free factors: overall yields, the rates at which one decay is mistaken for another, the efficiency of reconstructing the neutral pion. These factors have no prior. They are determined by the data, with the help of control samples, in the same fit.
+Start with a trial state: the fifteen coefficients, written as the reference values of the generator plus a shift.
 
-[click] And there are twenty-eight sources of systematic uncertainty, each a parameter of the fit: detector calibrations, particle identification, the modelling of tau decays, the backgrounds.
+[click] For that trial state every simulated event gets a weight. The weight is computed at generator level, with the true analyser vectors of the two taus, which the generator stores. The distribution is linear in the coefficients, so the weight is one plus the shift projected on that event.
 
-Does it describe the data? The chi-square is 2556 for about 2600 bins. The goodness-of-fit probability, from pseudo-experiments, is 0.78.
+[click] The reweighted events are then counted in the reconstructed bins: fifteen angular distributions, ten bins each, in the sixteen decay classes, plus the control regions. About 2600 bins. The bin an event falls into comes from the reconstruction: the classifier gives the class, the neutrino model gives the angles.
 
-We also validated the fit itself on thousands of pseudo-experiments: the spread of the fitted values agrees with the quoted uncertainties within four per cent, and when a non-standard value is injected, the fit returns it.
+[click] The prediction is compared with the data by least squares. One covariance matrix covers all bins. It has to, because each event is drawn sixteen times by the neutrino model and fills several bins; the covariance counts it as one event. Then the shift is changed until the prediction fits.
+
+[click] An example. Try C_nn larger by 0.10. A simulated decay whose true analysers have a product of 0.30 along n gets the weight 1.025. Decays with the opposite sign are weighted down.
+
+And the point I want you to keep. The models are never asked what the spin state is. The spin enters only through the true decays in the simulation. The models decide in which bin an event is reconstructed, for data and for simulation alike. If the reconstruction smears an angle, it smears it in both.
 -->
+
+<style>
+.two { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.25fr); gap:16px; margin-top:34px; }
+.two .k { padding:14px 18px; background:var(--model-panel); border-left:3px solid var(--task-cls); }
+.two .k.a { border-left-color:var(--model-accent); }
+.two b { display:block; font-size:18px; color:var(--task-cls); white-space:nowrap; } .two .a b { color:var(--model-accent); }
+.two p { margin:3px 0 0; font-size:14.6px; line-height:1.5; color:var(--model-fg); white-space:nowrap; }
+</style>

@@ -3,7 +3,7 @@ layout: model
 clicks: 3
 ---
 
-# The measurement in four steps
+# From the events to the spin density matrix
 
 ::subtitle::
 

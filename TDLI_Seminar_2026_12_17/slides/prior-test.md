@@ -3,7 +3,7 @@ layout: model
 clicks: 4
 ---
 
-# Does the model bias the result?
+# Check 1: does the neutrino model bias the result?
 
 ::stage::
 

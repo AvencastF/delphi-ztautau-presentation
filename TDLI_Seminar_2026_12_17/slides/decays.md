@@ -2,7 +2,7 @@
 layout: model
 ---
 
-# Sensitivity by decay channel
+# Where the spin information is
 
 ::stage::
 

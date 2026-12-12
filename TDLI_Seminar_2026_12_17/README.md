@@ -124,3 +124,10 @@ energy point, good-run list; numbers from PROJECT_GUIDE 2026-11-16 and the 8 Dec
 `selection.md` (object and event selection, cutflow chart; numbers from the 8 December update) and
 `presel-plots.md` (two data/simulation plots copied from `artifacts/selection-r7-calib-20261201`:
 r7 selection, calibration constants of 1 December, not the final r8 constants).
+
+## Part 4 rebuilt, 2026-12-12
+
+Order: chain, decays ("Where the spin information is"), fit (forward folding), fit-calibration (label
+factors measured in the fit), then three checks: prior-test, toys (new, linearity figure from the backup),
+datafit. Numbers on `fit.md` and `fit-calibration.md` are from the fit slides of the 8 December update
+(2163 + 441 bins, reweighting example, label-factor table, pi0 factors).

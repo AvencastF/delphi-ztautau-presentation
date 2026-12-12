@@ -137,11 +137,19 @@ src: ./slides/decays.md
 ---
 
 ---
+src: ./slides/fit.md
+---
+
+---
+src: ./slides/fit-calibration.md
+---
+
+---
 src: ./slides/prior-test.md
 ---
 
 ---
-src: ./slides/fit.md
+src: ./slides/toys.md
 ---
 
 ---

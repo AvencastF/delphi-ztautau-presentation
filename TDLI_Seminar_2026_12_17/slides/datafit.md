@@ -2,7 +2,7 @@
 layout: model
 ---
 
-# The nine correlation observables in data
+# Check 3: does the fit describe the data?
 
 ::stage::
 
@@ -17,6 +17,9 @@ layout: model
 - **Lower strips**: right minus left, over the sum
   - the tilt of <LaTeX formula="\cos\theta_r^+\cos\theta_r^-" />: 3% overall, 14% in the tails
   - the fit follows the data in all nine
+
+- **<LaTeX formula="\chi^2=2556" /> for about 2600 bins**
+  - goodness-of-fit probability 0.78
 
 <p class="note">All decay classes and years together; the fit uses them separately.</p>
 
