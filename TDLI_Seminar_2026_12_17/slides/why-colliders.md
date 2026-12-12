@@ -1,86 +1,62 @@
 ---
 layout: model
-clicks: 2
+clicks: 1
 ---
 
-# Entanglement at high energy
+# Quantum correlations: table-top and collider
 
 ::stage::
 
-<div class="versus">
-<div>
-<h4>Table-top experiments</h4>
-<p><b>eV</b> · photons, atoms, circuits · stable</p>
-<p>the experimenter <b>chooses the measurement</b>: polarisers, set at will</p>
-<p>result: a Bell test with chosen settings</p>
+<div class="vs">
+<span></span><h4>Table-top Bell test</h4><h4 class="hep">Collider</h4>
+
+<b>System</b>
+<p>photons, atoms, spins in solids</p>
+<p>pairs of unstable particles: <LaTeX formula="t\bar t,\ \Lambda\bar\Lambda,\ \tau^+\tau^-" /></p>
+
+<b>Energy</b>
+<p>eV</p>
+<p>GeV to TeV: <LaTeX formula="10^{9}" /> to <LaTeX formula="10^{12}" /> eV</p>
+
+<b>Measurement</b>
+<p>a setting chosen by the experimenter, for each pair</p>
+<p><em>no setting to choose</em>: the particle decays, and the decay direction follows the spin</p>
+
+<b>What is recorded</b>
+<p>one outcome, ±1, on each side</p>
+<p>momenta of the decay products; from many events, the <em>spin density matrix</em></p>
+
+<b>What is concluded</b>
+<p>local hidden variables excluded, loophole-free since 2015</p>
+<p>which state was produced: entangled, steerable, Bell-nonlocal. <em>Quantum mechanics is assumed for the decay</em></p>
 </div>
-<div class="hep">
-<h4>Colliders</h4>
-<p><b><LaTeX formula="10^{11}" /> eV</b> · relativistic, <b>unstable</b> particles</p>
-<p>no polariser: <b>the decay is the measurement</b>, its direction follows the spin</p>
-<p>result: the <b>spin state</b>, reconstructed from many decays</p>
-</div>
-</div>
 
-<div class="cols top" style="--cols: 268px minmax(0, 1fr); gap: 22px; height:auto; margin-top:12px">
-<div>
+<p class="take" v-click="1">At a collider one measures <b>the state</b>, then asks what kind of state it is. It is not a test of local realism.</p>
 
-<v-click at="1">
-
-- **Seen so far** in quarks, bosons, hadrons
-  - never in a pair of leptons
-
-</v-click>
-<v-click at="2">
-
-- **<LaTeX formula="\tau" /> pairs: feasible**, if the neutrinos are inferred
-  - my LHC study: <a href="https://doi.org/10.1007/JHEP04(2026)190">JHEP 04 (2026) 190</a>
-  - today: the measurement, at LEP
-
-</v-click>
-
-</div>
-<div class="tight landscape" v-click="1">
-
-| System | Experiment | Observed | Signif. |
-|---|---|---|---|
-| <LaTeX formula="t\bar t" /> quarks | ATLAS, CMS <small>2024</small> | entanglement, near threshold | <LaTeX formula="> 5\sigma,\ 5.1\sigma" /> |
-| <LaTeX formula="t\bar t" /> quarks | CMS <small>2024</small> | entanglement, from all 15 coefficients | <LaTeX formula="6.7\sigma" /> |
-| <LaTeX formula="H\to ZZ^*" /> bosons | ATLAS <small>2026</small> | entanglement of the <LaTeX formula="Z" /> pair | <LaTeX formula="4.7\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>2025</small> | a Bell-type inequality violated | <LaTeX formula="5.2\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>2026</small> | CHSH violated, 2-parameter matrix | <LaTeX formula="3.7\sigma" /> |
-| <LaTeX formula="B^0\bar B^0" /> mesons | Belle <small>2007</small> | flavour entanglement | <LaTeX formula="13\sigma" /> |
-| <LaTeX formula="\tau^+\tau^-" /> leptons | <span class="win">this work</span> | <span class="win">the complete spin state</span> | |
-
-</div>
-</div>
+<div class="src">Loophole-free: <a href="https://doi.org/10.1038/nature15759">Hensen et al., Nature 526 (2015) 682</a> · on Bell tests with decays: <a href="https://doi.org/10.1016/0370-2693(92)90071-B">Abel, Dittmar, Dreiner, PLB 280 (1992) 304</a>; <a href="https://doi.org/10.1007/JHEP08(2026)067">Abel et al., JHEP 08 (2026) 067</a>; <a href="https://doi.org/10.1140/epjc/s10052-026-16099-9">Aguilar-Saavedra et al., EPJC 86 (2026) 868</a></div>
 
 <style>
-.versus { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-.versus > div { padding:8px 14px 9px; border-radius:8px; background:var(--model-panel); border-top:2.5px solid var(--model-muted); }
-.versus > div.hep { border-top-color:var(--model-accent); }
-.versus h4 { margin:0 0 3px; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--model-muted); }
-.versus .hep h4 { color:var(--model-accent); }
-.versus p { margin:0; font-size:14px; line-height:1.36; color:var(--model-fg); }
-.versus p b { font-weight:650; }
-.landscape td { padding-top:6px !important; padding-bottom:6px !important; font-size:13px !important; line-height:1.2; white-space:nowrap; }
-.landscape td:first-child { font-size:14px !important; }
-.cols > div:first-child ul > li { font-size:16.5px; margin-bottom:10px; }
-.cols > div:first-child ul ul > li { font-size:14.5px; }
+.vs { display:grid; grid-template-columns:150px 1fr 1.25fr; column-gap:22px; align-items:baseline; margin-top:2px; }
+.vs h4 { margin:0; padding:0 0 7px; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--model-muted); border-bottom:2px solid var(--model-muted); }
+.vs h4.hep { color:var(--model-accent); border-bottom-color:var(--model-accent); }
+.vs > b, .vs > p { margin:0; padding:10px 0 10px; border-bottom:1px solid var(--model-line); align-self:stretch; }
+.vs > b { font-size:14.5px; font-weight:700; color:var(--model-fg); }
+.vs > p { font-size:16.5px; line-height:1.3; color:var(--model-fg); }
+.vs > p em { font-style:normal; font-weight:650; color:var(--model-accent); }
+.take { margin:16px 0 0; padding:10px 16px; font-size:17.5px; line-height:1.35; color:var(--model-fg); background:var(--model-panel); border-left:3px solid var(--model-accent); }
+.take b { color:var(--model-accent); }
 </style>
 
-<div class="src">ATLAS, Nature 633 (2024) 542 · CMS, RPP 87 (2024) 117801; PRD 110 (2024) 112016 · ATLAS, PRL 137 (2026) 111804 · BESIII, Nat. Commun. 16 (2025) 4948; Sci. Bull. 71 (2026) 4404 · Belle, PRL 99 (2007) 131802</div>
-
 <!--
-Before the state itself, one minute on why anyone would ask this question at a collider. Compare the two worlds.
+Before the state itself, two minutes on why anyone would ask this question at a collider, and on what is different there. Compare the two worlds, line by line.
 
-On the left, the table-top experiments of quantum optics. Photons, atoms, superconducting circuits, at energies of electron-volts. The particles are stable, and the experimenter chooses what to measure: a polariser is set at an angle, at will. The result is a Bell test with chosen settings.
+The system. On the table: photons, atoms, spins in solids, at energies of electron-volts. At a collider: pairs of unstable particles, top quarks, hyperons, tau leptons, at energies nine to twelve orders of magnitude higher.
 
-On the right, a collider. The energy is eleven orders of magnitude higher. The particles are relativistic and unstable. And, the point to keep in mind for the whole talk: we have no polarisers. We cannot choose a measurement axis. The particle decays by itself, and the direction of its decay products follows, statistically, the direction of its spin. The decay is the measurement. What we obtain is not a Bell test with settings. It is the spin state itself, reconstructed from many decays.
+The measurement. This is the line that matters. In a Bell test the experimenter chooses a setting, a polariser angle, freely and for each pair. At a collider there is no setting to choose. The particle decays by itself, and the direction of its decay products follows, statistically, the direction of its spin. The decay is the measurement.
 
-[click] Here is what has been observed so far; I will come back to this table at the end. Top-quark pairs at the LHC: entanglement, observed by ATLAS and CMS in 2024. Hyperon pairs at BESIII in Beijing: a Bell-type inequality violated. The Higgs decay to two Z bosons, and B mesons long before.
+What is recorded. On the table, one outcome, plus or minus one, on each side. At a collider, the momenta of the decay products, and from many events one reconstructs the spin density matrix.
 
-Quarks, bosons, hadrons. There is no measurement for a pair of leptons. Leptons do not feel the strong interaction, so the state is clean and the prediction is precise. And the tau is the only lepton that decays inside the detector, so it is the only one whose spin can be read.
+What is concluded. On the table, local hidden-variable models are excluded, and since 2015 without loopholes. At a collider the conclusion is about which state was produced: whether it is entangled, steerable, Bell-nonlocal. To read the spin from the decay we assume quantum mechanics for the decay itself. This point was made for exactly our process, Z to tau tau, already in 1992, and again this year.
 
-[click] Why had nobody extracted the spin state of a tau pair? Because of the neutrinos, as we will see. In 2025 we studied whether it could be done for tau pairs at the LHC. The answer, published in JHEP, was yes, on one condition: the neutrinos have to be inferred event by event, and we showed that machine learning can do that. That study was the prior step for what I show today. Once the method was there, the question became where the cleanest tau pairs are. And they are not at the LHC. They are at LEP.
+[click] So, to be clear from the start: at a collider one measures the state, and then asks what kind of state it is. It is not a test of local realism. I will come back to this when I show the results.
 -->

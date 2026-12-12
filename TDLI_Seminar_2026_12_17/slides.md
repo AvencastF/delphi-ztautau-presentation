@@ -49,6 +49,10 @@ src: ./slides/why-colliders.md
 ---
 
 ---
+src: ./slides/landscape.md
+---
+
+---
 src: ./slides/two-qubits.md
 ---
 
