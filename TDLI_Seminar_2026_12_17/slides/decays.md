@@ -1,46 +1,50 @@
 ---
 layout: model
+clicks: 3
 ---
 
 # Where the spin information is
 
 ::stage::
 
-<div class="cols top" style="--cols: 1.3fr 1fr; gap: 34px">
+<div class="cols" style="--cols: minmax(0, 1.42fr) minmax(0, 1fr); gap: 26px">
 <div>
-
-| Reconstructed class | Events | Analysing power | Sensitivity |
-|---|---|---|---|
-| <LaTeX formula="\pi\,\pi" /> | <span class="num">4%</span> | 0.68 | <span class="win">18%</span> |
-| <LaTeX formula="\pi\,\rho" /> | <span class="num">10%</span> | 0.60 | <span class="win">33%</span> |
-| <LaTeX formula="\rho\,\rho" /> | <span class="num">12%</span> | 0.49 | <span class="win">27%</span> |
-| <LaTeX formula="\ell\,\pi" /> | <span class="num">15%</span> | 0.24 | 8% |
-| <LaTeX formula="\ell\,\rho" /> | <span class="num">35%</span> | 0.19 | 12% |
-| <LaTeX formula="\ell\,\ell" /> | <span class="num">23%</span> | 0.09 | 2% |
-
+<ChannelBars :step="$clicks" />
 </div>
 <div>
 
-- **Hadronic pairs**: 27% of the events, 79% of the sensitivity
-- **The <LaTeX formula="\rho" /> decay is everywhere**
-  - it needs the <LaTeX formula="\pi^0" />: two photons, often merged
-  - photon reconstruction and calibration matter
-- **Leptonic decays**: little spin information
-  - but they fix the composition and the calibration
+<v-clicks>
 
-<p class="note">Expected values, from the fit. Effective analysing power after reconstruction; the ideal value is 1 for hadronic pairs. <LaTeX formula="\ell=e,\mu" />.<br>Classes are mixtures: 59% of the <LaTeX formula="\rho\rho" /> class is true <LaTeX formula="\rho\rho" />, 30% is <LaTeX formula="a_1" />. The fit models the mixture.</p>
+- **The effective analysing power is lower**
+  - ideal: 1 for <LaTeX formula="\pi" /> and <LaTeX formula="\rho" />, 1/3 for a lepton
+  - diluted by the detector resolution
+  - by wrong labels: the classes are mixtures
+  - and by the neutrino reconstruction
+- **Sensitivity = events × (analysing power)²**
+  - hadronic pairs: 27% of the events
+  - and 79% of the sensitivity
+- **Leptons carry little spin information**
+  - they fix the composition and the calibration
+
+</v-clicks>
 
 </div>
 </div>
 
 <!--
-Not all events are equal. This table shows, for each reconstructed class of decay pair, the fraction of events, the effective analysing power after reconstruction, and the share of the sensitivity to the correlations. Sensitivity goes like the number of events times the square of the analysing power.
+Not all events are equal. The rows are the reconstructed classes of decay pairs, grouped. The first column is how many events each has.
 
-The three hadronic pairs, pion-pion, pion-rho and rho-rho, are a quarter of the events and carry four fifths of the information. A pion-pion event is worth about fifty lepton-lepton events.
+[click] The second column is the analysing power of the pair, the product of the two kappas I introduced at the beginning. The dashed outline is the ideal value: one for a pair of hadronic decays, one third when one side is a lepton, one ninth for two leptons. The filled bar is what we actually have, the effective value. It is lower for three reasons. The detector has a finite resolution. The classes are mixtures: 59 percent of the rho-rho class is true rho-rho, 30 percent contains an a1. And the neutrinos are reconstructed, not measured, so the tau rest frame is smeared. All three are in the simulation and therefore in the fit; the effective value is not put in by hand, it is what the templates contain.
 
-Two consequences. First, the rho decay is in most of the useful events. The rho gives a charged pion and a neutral pion, and the neutral pion gives two photons that often merge into one shower in the calorimeter. To get the full analysing power of the rho one has to use the charged and the neutral pion separately. So photon reconstruction and photon energy calibration turn out to be central to a spin measurement.
+[click] The sensitivity goes like the number of events times the square of the analysing power. So the three hadronic pairs, a quarter of the events, carry four fifths of the information. A pion-pion event is worth about fifty lepton-lepton events.
 
-Second, the events with leptons carry little spin information, but they are numerous and clean. In the fit they pin down the sample composition and the calibration.
+[click] The events with leptons carry little spin information, but they are numerous and clean. In the fit they pin down the sample composition and the calibration.
 
-The effective analysing powers are below the ideal value of one because of the smearing of the reconstruction and the impurity of the classes. These numbers are expected values, from the fit to simulation.
+These are expected values, from the fit to simulation.
 -->
+
+<style>
+.cols ul > li { font-size:17px; margin-bottom:9px; white-space:nowrap; }
+.cols ul ul { margin-top:3px; }
+.cols ul ul > li { font-size:14.6px; line-height:1.55; margin-bottom:0; white-space:nowrap; }
+</style>

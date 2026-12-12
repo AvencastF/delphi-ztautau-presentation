@@ -137,6 +137,10 @@ src: ./slides/decays.md
 ---
 
 ---
+src: ./slides/rho.md
+---
+
+---
 src: ./slides/fit.md
 ---
 
