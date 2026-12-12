@@ -1,6 +1,6 @@
 ---
 layout: model
-clicks: 1
+clicks: 2
 ---
 
 # <EveNetMark />: a foundation model
@@ -15,14 +15,16 @@ clicks: 1
 <div class="c g"><i>Generative heads</i><b>Diffusion</b><p>generates what the detector did not see</p><p>here: the neutrinos of the two τ decays</p></div>
 </div>
 
-<div class="arch"><EveNetArchitecture scene="core" :step="$clicks" /><span class="use u1">used here: decays</span><span class="use u2">used here: neutrinos</span></div>
+<div class="arch"><EveNetArchitecture scene="core" :step="Math.min($clicks, 1)" /><span class="use u1" v-click="2">used here: decays</span><span class="use u2" v-click="2">used here: neutrinos</span></div>
 
 <!--
 Now the model. EveNet is a foundation model for collision events. It is my paper, published this year in Nature Machine Intelligence; I led the project.
 
 The idea is the same as for language models. Instead of training one network from zero for each analysis, one trains a large model once, on a very large and varied sample, and then adapts it to each problem. EveNet was pretrained on 500 million simulated LHC collisions. The input is an event as a set of particles; the output can be five kinds of answers.
 
-[click] Inside: shared stages put each particle in the context of the whole event, and several heads read that context. Three are discriminative: classification, assignment, segmentation. Two are generative, diffusion decoders. The two marked heads are the ones used in this analysis: the classification head for the decays, and the supervised generation head for the neutrinos.
+[click] Inside: shared stages put each particle in the context of the whole event, and several heads read that context. Three are discriminative: classification, assignment, segmentation. Two are generative, diffusion decoders. 
+
+[click] Two of these heads are used in this analysis: the classification head for the decays, and the supervised generation head for the neutrinos.
 
 Two things matter for today. First, this measurement is a real test of transfer. The model was pretrained on proton collisions at 13 TeV and is used here on electron-positron collisions at 91 GeV, in a different detector. And the usual argument for pretraining, that simulation is scarce, does not apply: we run the DELPHI simulation ourselves and can produce as much as we want. So the question is clean: does pretraining at the LHC still help at LEP?
 
@@ -39,5 +41,5 @@ Second, the diffusion head. Given the visible particles, it generates the partic
 .three p { margin:0; font-size:12.6px; line-height:1.5; color:var(--model-fg); white-space:nowrap; }
 .arch { position:relative; width:690px; margin:10px auto 0; }
 .use { position:absolute; left:95.5%; transform:translateY(-50%); padding:2px 9px; border-radius:6px; font-size:12.5px; font-weight:700; white-space:nowrap; color:#fff; background:var(--task-cls); }
-.use.u1 { top:16.5%; } .use.u2 { top:75.5%; background:var(--model-accent); }
+.use.u1 { top:16.5%; } .use.u2 { top:73.4%; background:var(--model-accent); }
 </style>
