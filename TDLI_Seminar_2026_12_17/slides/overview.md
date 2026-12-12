@@ -7,7 +7,7 @@ clicks: 3
 
 ::subtitle::
 
-A measurement on archived DELPHI data, 1992–1995 · observed results, shown publicly for the first time <span class="prelim">preliminary</span>
+DELPHI open data, 1992–1995 · independent analysis, not a DELPHI collaboration result · first public results <span class="prelim">preliminary</span>
 
 ::stage::
 
@@ -34,7 +34,7 @@ A measurement on archived DELPHI data, 1992–1995 · observed results, shown pu
 <!--
 Thank you for the invitation. Let me start from the end, so that you know where the next forty-five minutes are going.
 
-This is a measurement on data recorded more than thirty years ago by the DELPHI experiment at the LEP collider at CERN. The results are observed results, on real data, shown in public for the first time. They are preliminary, and the paper is being written.
+This is a measurement on data recorded more than thirty years ago by the DELPHI experiment at the LEP collider at CERN. The results are observed results, on real data, shown in public for the first time. They are preliminary, and the paper is being written. One thing to be clear about from the start: the data are the DELPHI archive, released as open data by CERN. This is an independent analysis. It is not a result of the DELPHI collaboration, which has nothing to do with it; I lead the project.
 
 [click] We measure the spin state of a pair of tau leptons from the decay of a Z boson. Two spin-one-half particles: two qubits. Their state is fixed by fifteen real numbers, and we measure all fifteen in one fit. Of the nine spin correlations among them, LEP measured two combinations, in 1997.
 

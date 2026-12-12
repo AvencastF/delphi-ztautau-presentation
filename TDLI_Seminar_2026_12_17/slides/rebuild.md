@@ -31,5 +31,5 @@ I want to spend one slide on something that takes most of the time in such a pro
 
 [click] And the detector has to be calibrated again. Momentum scale, photon energies, particle identification. The collaboration did this in the 1990s, but the constants are tied to their analysis code. We measure the corrections again on the data themselves, in control samples where the answer is known. Each correction comes with an uncertainty, and every one of those uncertainties goes into the final fit.
 
-The calibration constants are the work of my colleague Chen-Hua Hsu. The data are the DELPHI archive, preserved as CERN open data. Only after all this does the physics start.
+The calibration constants are the work of my colleague Chen-Hua Hsu. The data are the DELPHI archive, preserved as CERN open data; the analysis is ours alone, not the collaboration's. Only after all this does the physics start.
 -->

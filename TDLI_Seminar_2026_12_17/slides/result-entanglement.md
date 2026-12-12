@@ -39,7 +39,7 @@ Two properties of the measured state, each against a bound that no state outside
 
 - **Steerable**: 8 standard deviations
   - to our knowledge, the first above <LaTeX formula="5\sigma" /> at a collider
-  - earlier: <LaTeX formula="3.6\sigma" />, from a reanalysis of published top-quark results
+  - earlier: evidence at <LaTeX formula="3.6\sigma" /> in top-quark pairs, from published CMS results
 
 </v-click>
 

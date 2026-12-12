@@ -166,6 +166,10 @@ src: ./slides/summary.md
 ---
 
 ---
+src: ./slides/thanks.md
+---
+
+---
 src: ./slides/backup.md
 ---
 

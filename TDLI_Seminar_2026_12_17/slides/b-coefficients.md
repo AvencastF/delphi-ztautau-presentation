@@ -6,8 +6,8 @@ layout: model
 
 ::subtitle::
 
-Observed and expected, with statistical and systematic uncertainties
+Observed, with the Standard Model reference as a grey tick · thick bar statistical, thin bar total
 
 ::stage::
 
-<figure class="plot"><img src="/figures/summary_5_spin_coefficients.png" alt="The fifteen measured coefficients compared with the reference" style="max-height:430px"></figure>
+<FitSummary set="coefficients" :columns="2" />

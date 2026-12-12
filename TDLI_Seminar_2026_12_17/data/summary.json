@@ -1,0 +1,382 @@
+{
+ "coefficients": [
+  {
+   "title": "Polarisation",
+   "rows": [
+    {
+     "name": "B_An",
+     "value": -0.024920357923929066,
+     "stat": 0.01921659476080435,
+     "syst": 0.00309100035415399,
+     "total": 0.01946360186066169,
+     "reference": 0.005418950570981625,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "B_Ar",
+     "value": 0.020362044177971793,
+     "stat": 0.019819725841367833,
+     "syst": 0.00304527957425053,
+     "total": 0.02005231308633324,
+     "reference": 0.0026198595608218442,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "B_Ak",
+     "value": 0.11773812307043588,
+     "stat": 0.021913588314089027,
+     "syst": 0.011523256667196956,
+     "total": 0.024758650953100782,
+     "reference": 0.14161151866524005,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "B_Bn",
+     "value": -0.01355197319238691,
+     "stat": 0.019157037687680296,
+     "syst": 0.0031304307422153252,
+     "total": 0.01941112283200047,
+     "reference": 0.005083945174866159,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "B_Br",
+     "value": -0.002296385277188324,
+     "stat": 0.019801934849166952,
+     "syst": 0.0030270314182112724,
+     "total": 0.020031963033549427,
+     "reference": -0.0020570555148056013,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "B_Bk",
+     "value": 0.09513651725324854,
+     "stat": 0.021989905626049768,
+     "syst": 0.01158806977594834,
+     "total": 0.024856373640875746,
+     "reference": 0.1407317138314719,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    }
+   ]
+  },
+  {
+   "title": "Spin correlations",
+   "rows": [
+    {
+     "name": "C_nn",
+     "value": 0.7316655223359128,
+     "stat": 0.052048673756487376,
+     "syst": 0.00982900754357998,
+     "total": 0.05296861173469633,
+     "reference": 0.7693660065932005,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_nr",
+     "value": -0.06352597996193832,
+     "stat": 0.0584653197578034,
+     "syst": 0.008847132035323961,
+     "total": 0.05913091712152495,
+     "reference": 0.011844258545162125,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_nk",
+     "value": 0.009935496487629699,
+     "stat": 0.056345603195762844,
+     "syst": 0.00852591443131457,
+     "total": 0.05698700041574796,
+     "reference": 0.00208537398590163,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_rn",
+     "value": 0.07161440989119974,
+     "stat": 0.05837657642050669,
+     "syst": 0.008905830853851196,
+     "total": 0.05905199825388355,
+     "reference": 0.009270169604507559,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_rr",
+     "value": -0.6894493056627148,
+     "stat": 0.05521555275855911,
+     "syst": 0.010964449431967999,
+     "total": 0.056293662323386,
+     "reference": -0.7676146513881409,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_rk",
+     "value": 0.06064730596236302,
+     "stat": 0.05757028193942064,
+     "syst": 0.008801840660151614,
+     "total": 0.05823924588789831,
+     "reference": -0.00018962035424907112,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_kn",
+     "value": 0.07307168544138769,
+     "stat": 0.056413175904482984,
+     "syst": 0.008572860722652433,
+     "total": 0.05706084784333419,
+     "reference": 0.00369385979894013,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_kr",
+     "value": -0.02513197674929747,
+     "stat": 0.05741759716128287,
+     "syst": 0.00866856577242996,
+     "total": 0.05806827443902826,
+     "reference": 0.0004033500560296848,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_kk",
+     "value": 1.0614266067787461,
+     "stat": 0.05375152639290614,
+     "syst": 0.012306796217032227,
+     "total": 0.05514239587372718,
+     "reference": 0.9971844780202067,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    }
+   ]
+  }
+ ],
+ "quantities": [
+  {
+   "title": "Quantum entanglement",
+   "rows": [
+    {
+     "name": "purity",
+     "value": 0.7950877708323936,
+     "stat": 0.040200864351007844,
+     "syst": 0.011303363086215906,
+     "total": 0.04175973553109456,
+     "reference": 0.8039257867575752,
+     "boundary": 0.3333333333333333,
+     "beyond": "above",
+     "nonlinear": true
+    },
+    {
+     "name": "W",
+     "value": 1.4825414347773735,
+     "stat": 0.09498238864662319,
+     "syst": 0.02573322655745666,
+     "total": 0.09840657042126591,
+     "reference": 1.534165136001548,
+     "boundary": 0.0,
+     "beyond": "above",
+     "nonlinear": false
+    },
+    {
+     "name": "concurrence",
+     "value": 0.7412707173886868,
+     "stat": 0.04749119432331159,
+     "syst": 0.01286661327872833,
+     "total": 0.049203285210632955,
+     "reference": 0.767082568000774,
+     "boundary": 0.0,
+     "beyond": "above",
+     "nonlinear": false
+    },
+    {
+     "name": "negativity",
+     "value": 0.3710891031207357,
+     "stat": 0.023750873669779137,
+     "syst": 0.006447432657837933,
+     "total": 0.024610432502399526,
+     "reference": 0.3835778221668956,
+     "boundary": 0.0,
+     "beyond": "above",
+     "nonlinear": true
+    }
+   ]
+  },
+  {
+   "title": "Steering",
+   "rows": [
+    {
+     "name": "steering",
+     "value": 1.4684050171343859,
+     "stat": 0.05460693865465867,
+     "syst": 0.015069974857133777,
+     "total": 0.05664822937593283,
+     "reference": 1.4750517288788012,
+     "boundary": 1.0,
+     "beyond": "above",
+     "nonlinear": true
+    },
+    {
+     "name": "steering_two_settings",
+     "value": 1.3215199573731973,
+     "stat": 0.054945717495758176,
+     "syst": 0.014001690236461547,
+     "total": 0.05670166841109253,
+     "reference": 1.259955220938736,
+     "boundary": 1.0,
+     "beyond": "above",
+     "nonlinear": true
+    }
+   ]
+  },
+  {
+   "title": "Bell",
+   "rows": [
+    {
+     "name": "Bell_kr",
+     "value": 1.7508759124414608,
+     "stat": 0.07846842192857512,
+     "syst": 0.019771901262500592,
+     "total": 0.08092108081022498,
+     "reference": 1.7647991294083476,
+     "boundary": 1.4142135623730951,
+     "beyond": "above",
+     "nonlinear": false
+    },
+    {
+     "name": "Bell_kn",
+     "value": 1.7930921291146589,
+     "stat": 0.07419636720747956,
+     "syst": 0.018458165990992047,
+     "total": 0.07645786289544172,
+     "reference": 1.7665504846134072,
+     "boundary": 1.4142135623730951,
+     "beyond": "above",
+     "nonlinear": false
+    },
+    {
+     "name": "Bell_nr",
+     "value": 1.4211148279986276,
+     "stat": 0.07750037614169981,
+     "syst": 0.017287358142281776,
+     "total": 0.07940504425818595,
+     "reference": 1.5369806579813414,
+     "boundary": 1.4142135623730951,
+     "beyond": "above",
+     "nonlinear": false
+    },
+    {
+     "name": "Bell_mean",
+     "value": 1.77198402077806,
+     "stat": 0.06673727066474662,
+     "syst": 0.018224019951933717,
+     "total": 0.06918076466033118,
+     "reference": 1.7656748070108774,
+     "boundary": 1.4142135623730951,
+     "beyond": "above",
+     "nonlinear": false
+    },
+    {
+     "name": "chsh",
+     "value": 2.6430399147463945,
+     "stat": 0.10989143499151635,
+     "syst": 0.028003380472923094,
+     "total": 0.11340333682218506,
+     "reference": 2.519910441877472,
+     "boundary": 2.0,
+     "beyond": "above",
+     "nonlinear": true
+    }
+   ]
+  },
+  {
+   "title": "Transverse correlations",
+   "rows": [
+    {
+     "name": "C_TT",
+     "value": 0.8953532254740483,
+     "stat": 0.04882801191489036,
+     "syst": 0.010891654613455882,
+     "total": 0.05002802102601591,
+     "reference": 0.9683528470059338,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    },
+    {
+     "name": "C_TN",
+     "value": 0.005096000466326876,
+     "stat": 0.05024663656099162,
+     "syst": 0.007606037364946484,
+     "total": 0.05081905439979518,
+     "reference": 0.013302845748552733,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": false
+    }
+   ]
+  },
+  {
+   "title": "Magic and entropy",
+   "rows": [
+    {
+     "name": "magic",
+     "value": 0.19297118095663804,
+     "stat": 0.0822195764629586,
+     "syst": 0.019109115441061607,
+     "total": 0.08441100074450081,
+     "reference": 0.2590581507926636,
+     "boundary": 0.0,
+     "beyond": "above",
+     "nonlinear": true
+    },
+    {
+     "name": "S(A|B)",
+     "value": -0.312804119231498,
+     "stat": 0.12715733486956315,
+     "syst": 0.026013638549860347,
+     "total": 0.1297909750396113,
+     "reference": -0.4741634819368401,
+     "boundary": 0.0,
+     "beyond": "below",
+     "nonlinear": true
+    },
+    {
+     "name": "S",
+     "value": 0.680520409353777,
+     "stat": 0.12729037589602532,
+     "syst": 0.026273279850732575,
+     "total": 0.12997355511744046,
+     "reference": 0.5114805528684823,
+     "boundary": null,
+     "beyond": null,
+     "nonlinear": true
+    }
+   ]
+  }
+ ]
+}

@@ -10,13 +10,14 @@ Up to 5 × 10⁷ simulated experiments at the bound, each refitted, systematic u
 
 ::stage::
 
-<div class="cols" style="--cols: 1.75fr 1fr; gap: 26px">
-<figure class="plot"><img src="/figures/validation_4_null.png" alt="Null distributions of the test statistics for the witness, two fixed-axis expressions and the optimal CHSH"></figure>
+<div class="cols" style="--cols: 1.7fr 1fr; gap: 26px">
+<NullCurves />
 <div>
 
 - **Curve**: how often a state *at the bound* fluctuates this far
 - **Point**: the data
-- **Faint lines**: two ways of placing a state on the bound; they agree
+- **Faint lines**: two other states on the bound; they agree
+- **Dashed**: extrapolation where the toys run out
 - **Thin grey line**: the Gaussian approximation
   - good for the fixed-axis expressions
   - too optimistic for the best-axes CHSH: <LaTeX formula="5.8\sigma" /> would be quoted instead of <LaTeX formula="5.2\sigma" />

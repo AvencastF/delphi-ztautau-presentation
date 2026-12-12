@@ -87,3 +87,16 @@ correlations, 0.88–1.03 for the polarisations); the 0.96–1.04 spread is from
 12-08 toy construction; slide numbers in the open points above predate the
 reorder; notes are about 7,500 words, long for 45 minutes; Obs. systematic errors in the two summary figures differ by 0.001
 from report.md.
+
+## Owner answers and redrawn figures, 2026-12-12
+
+- Afik et al., PRD 113 (2026) 096015 (arXiv:2602.15115) checked against the arXiv text: reanalysis of
+  CMS spin-density-matrix measurements; steering 3.6σ in one bin ("first evidence for steerability").
+- Owner: the analysis is on DELPHI open data and is not a DELPHI collaboration result (stated on the
+  overview, the thank-you slide and in the notes); the speaker is the project leader; the names on
+  the thank-you slide are placeholders (XXX) for the owner to fill in; the talk length is not a concern.
+- Overview: the Bell box shows the fixed-axes (5.1σ, mean) and best-axes (5.2σ) results at one size.
+- Three figures are drawn in the deck from the saved plot numbers: `components/NullCurves.vue`,
+  `ObservablePanels.vue`, `FitSummary.vue`, with `data/*.json` made by `data/make_data.py`
+  (argument: the `plots-observed-calibsyst` folder). Systematic uncertainties there are the observed
+  total minus the observed statistical one in quadrature, and agree with `report.md`.
