@@ -12,7 +12,7 @@ const W = 900, L = 96, cw = (W - L) / 15, RH = 40
 const x = i => L + cw * (i + 0.5)
 const ym = v => 4 + RH / 2 - (v / 1) * (RH / 2)
 const yw = v => 4 + RH + 8 + RH / 2 - ((v - 1) / 0.5) * (RH / 2)
-const hot = r => Math.abs(r[1]) > 0.1
+const hot = () => false
 </script>
 
 <template>
