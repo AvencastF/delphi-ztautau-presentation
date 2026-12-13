@@ -34,7 +34,7 @@ clicks: 1
 </div>
 </div>
 
-<div class="rsrc">ALEPH, Phys. Lett. B 405 (1997) 191 · DELPHI, Phys. Lett. B 404 (1997) 194 · PDG average: Particle Data Group, Phys. Rev. D 110 (2024) 030001</div>
+<div class="rsrc">ALEPH, Phys. Lett. B 405 (1997) 191 · DELPHI, Phys. Lett. B 404 (1997) 194 · PDG average: Particle Data Group, Phys. Rev. D 110 (2024) 030001, Z boson listings</div>
 
 <!--
 First, a comparison with history. From our matrix we can compute the two quantities that LEP measured in 1997. C T T is the difference of the two transverse diagonal elements, divided by a factor D that accounts for the average over the scattering angle. C T N is the corresponding off-diagonal combination.
