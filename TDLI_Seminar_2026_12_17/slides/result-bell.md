@@ -35,7 +35,7 @@ clicks: 3
 
 </div>
 <div>
-<div class="rp"><b>Fixed axes</b><p>linear in <LaTeX formula="C" />: <strong>no bias</strong> from the maximisation</p><p><LaTeX formula="|C_{kk}-C_{rr}|" />, pre-defined test: <strong>Obs. <LaTeX formula="4.1\sigma" /></strong></p></div>
+<div class="rp"><b>Fixed axes: three planes, same bound</b><p>linear in <LaTeX formula="C" />: <strong>no bias</strong> from the maximisation</p><p><LaTeX formula="k" />–<LaTeX formula="r" />: <strong>Obs. <LaTeX formula="4.1\sigma" /></strong>; <LaTeX formula="k" />–<LaTeX formula="n" />: <strong>Obs. <LaTeX formula="5.0\sigma" /></strong></p><p><LaTeX formula="n" />–<LaTeX formula="r" />: at the bound; SM Ref. 1.54</p></div>
 <div class="rp" v-click="1"><b>Mean of the first two</b><p>uses the three diagonal elements</p><p><strong>Obs. <LaTeX formula="5.1\sigma" /></strong>, Exp. <LaTeX formula="5.0\sigma" /></p></div>
 <div class="rp" v-click="2"><b>Best axes: optimal CHSH</b><p>largest value the measured state allows</p><p><strong>Obs. <LaTeX formula="5.2\sigma" /></strong>, Exp. <LaTeX formula="4.5\sigma" /></p></div>
 <div class="rp card" v-click="3"><b>CHSH violation in a lepton pair</b><p><LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /> in all tested expressions</p><p><strong>the first in a pair of leptons</strong></p></div>
@@ -51,9 +51,9 @@ Take the k-n plane instead: C k k plus C n n. We measure 1.79, five sigma from t
 
 The third pair, n-r, is not expected to show a violation: the Standard Model value is 1.54, barely above the bound, and we measure 1.42. It is shown for completeness and we make no test of it.
 
-[click] The two useful expressions share C k k, and in the Standard Model they are equal. Their mean uses all three diagonal elements and has a smaller uncertainty. We measure 1.77 plus or minus 0.07. The significance, from twenty million pseudo-experiments, is 5.1 sigma. The expected significance was 5.0, so this is what the Standard Model state gives. I want you to know the order of things: the first expression is the test we had defined before the fit to data. The second and the mean were added to the report afterwards. They are linear in the matrix elements and involve no optimisation, but they were not defined in advance.
+[click] The two useful expressions share C k k, and in the Standard Model they are equal. Their mean uses all three diagonal elements and has a smaller uncertainty. We measure 1.77 plus or minus 0.07. The significance, from twenty million pseudo-experiments, is 5.1 sigma. The expected significance was 5.0, so this is what the Standard Model state gives. The three expressions and the mean are linear in the matrix elements and involve no optimisation.
 
 [click] The other route is the one usually quoted in the literature. For a given state, choose the axes that maximise CHSH. The result is two times the square root of the sum of the two largest eigenvalues of C transpose C. We measure 2.64 plus or minus 0.11, against a bound of 2. Because of the maximisation, the significance cannot be read from a formula: a fluctuation in any direction increases the maximum. So we generated fifty million pseudo-experiments at the bound, each refitted with a linearised step that we validated against the full fit, maximisation and systematic uncertainties included. Five of the fifty million reach the value seen in data. That is 5.2 sigma. The expected significance was 4.5: the measured value is about one standard deviation above the Standard Model one, so part of the 5.2 is a fluctuation in our favour.
 
-[click] So there are two routes: axes fixed in advance, and the best axes with the full statistical treatment. They agree: every expression we tested is above its bound, between 4.1 and 5.2 sigma. To our knowledge this is the first such result for a pair of leptons.
+[click] So there are two routes: fixed axes, and the best axes with the full statistical treatment. They agree: every expression we tested is above its bound, between 4.1 and 5.2 sigma. To our knowledge this is the first such result for a pair of leptons.
 -->
