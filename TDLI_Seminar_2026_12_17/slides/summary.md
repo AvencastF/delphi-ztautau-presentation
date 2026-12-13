@@ -19,8 +19,7 @@ clicks: 1
 <div class="step s1"><b>Publication</b><p>paper in preparation</p></div>
 <div class="step s2"><b>New physics with the measured matrix</b><p>anomalous couplings of the <LaTeX formula="\tau" />, CP violation</p></div>
 <div class="step s3"><b>Archived data: ALEPH, L3, OPAL</b><p>new reconstruction methods on existing data</p></div>
-<div class="step s4"><b>Belle II, BESIII</b><p><LaTeX formula="\tau" /> pairs at lower <LaTeX formula="\sqrt s" /></p></div>
-<div class="step s5"><b>Z factories: CEPC, FCC-ee</b><p><LaTeX formula="10^{12}" /> <LaTeX formula="Z" /> bosons</p></div>
+<div class="step s5"><b>Z factories: CEPC, FCC-ee</b><p><LaTeX formula="10^{12}" /> <LaTeX formula="Z" /> bosons: <strong><LaTeX formula="2\times10^{5}" /> times</strong> this sample</p><p>statistical uncertainty on <LaTeX formula="C_{ij}" />: <strong><LaTeX formula="0.055\to1\times10^{-4}" /></strong></p><p class="hint">scaled as <LaTeX formula="1/\sqrt{N}" />; same selection and reconstruction assumed</p></div>
 </div>
 </div>
 
@@ -35,7 +34,7 @@ The reconstruction uses a foundation model, pretrained on LHC simulation and fin
 
 [click] What is next? First the publication. Then the matrix as a probe of new physics: the fifteen coefficients are sensitive to anomalous couplings of the tau to the Z, the weak dipole moments, and to CP violation. The off-diagonal correlations, which are close to zero in the Standard Model, are each measured with an uncertainty of 0.06.
 
-Further ahead, the same method can be applied to more data. ALEPH, L3 and OPAL recorded similar samples. Belle II and BESIII have tau pairs at lower energy. A future Z factory, CEPC or FCC-ee, would produce of the order of ten to the twelve Z bosons, and this measurement would become a precision test.
+Further ahead, the same method can be applied to more data. ALEPH, L3 and OPAL recorded similar samples. A future Z factory, CEPC or FCC-ee, would produce of the order of ten to the twelve Z bosons. That is about two hundred thousand times the sample used here: our data correspond to about 160 thousand tau pairs produced, or five million Z decays. Scaling the statistical uncertainty with the square root of the number of events, with the same selection and reconstruction, the uncertainty on each spin correlation would go from 0.055 to about one part in ten thousand. This is statistics only; at that level the systematic uncertainties and the theory reference would decide the precision.
 
 Finally, the data used here were recorded thirty years ago. The gain in precision comes from the reconstruction, not from new data, and the same can be tried on other archived datasets.
 
@@ -47,11 +46,13 @@ Thank you.
 .rp { margin-bottom:20px; } .rp > b { font-size:19px; } .rp > p { font-size:15.4px; line-height:1.65; }
 .rp.card { padding:12px 16px 13px; background:color-mix(in srgb, #f1efea 90%, transparent) !important; }
 .path { position:relative; padding-left:44px; margin-top:2px; }
-.path::before { content:''; position:absolute; left:15px; top:20px; bottom:34px; width:2px; background:var(--brass); }
-.step { position:relative; margin-bottom:15px; padding:7px 14px 8px; background:color-mix(in srgb, var(--paper) 86%, transparent); border-radius:3px; }
+.path::before { content:''; position:absolute; left:15px; top:20px; bottom:62px; width:2px; background:var(--brass); }
+.step { position:relative; margin-bottom:22px; padding:7px 14px 8px; background:color-mix(in srgb, var(--paper) 86%, transparent); border-radius:3px; }
 .step > b { display:block; font-size:17.5px; color:var(--burgundy); white-space:nowrap; }
 .step > p { margin:1px 0 0 !important; font-size:15px; line-height:1.5; white-space:nowrap; }
 .step::before { content:''; position:absolute; top:50%; left:-28px; width:var(--d); height:var(--d); transform:translate(-50%, -50%); border-radius:50%; border:2px solid var(--brass); background:var(--paper); box-sizing:border-box; }
 .s1 { --d:10px; } .s2 { --d:13px; } .s3 { --d:17px; } .s4 { --d:22px; } .s5 { --d:30px; }
+.step > p.hint { font-size:11.5px; color:var(--model-muted); }
+.step > p strong { color:var(--ink); }
 .s5::before { background:color-mix(in srgb, var(--brass) 30%, var(--paper)); }
 </style>
