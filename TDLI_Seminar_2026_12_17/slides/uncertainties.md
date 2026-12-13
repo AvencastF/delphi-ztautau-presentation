@@ -9,9 +9,9 @@ layout: model
 <div class="cols top" style="--cols: minmax(0, 1.45fr) minmax(0, 1fr); gap: 30px; padding-top:14px">
 <SystBars />
 <div>
-<div class="rp card"><b>Statistically limited</b><p>total systematic: <strong>0.22 to 0.27</strong> of the statistical</p><p>total uncertainty larger by <strong>2–4%</strong></p></div>
-<div class="rp card"><b>Leading sources</b><p>MC sample size</p><p><LaTeX formula="\tau" /> decay modelling: <LaTeX formula="3\pi" /> decays in the <LaTeX formula="\rho" /> class</p></div>
-<div class="rp card"><b>Treatment</b><p><strong>28 sources</strong>, nuisance parameters in the fit</p><p>grouped here by origin</p></div>
+<div class="rp card"><b>Statistically limited measurement</b><p>total systematic: <strong>0.22 to 0.27</strong> of <LaTeX formula="\sigma_\text{{stat}}" /></p><p>total uncertainty: <strong>2–4%</strong> above <LaTeX formula="\sigma_\text{{stat}}" /></p></div>
+<div class="rp card"><b>Leading systematic sources</b><p>MC statistics: <strong>0.15</strong></p><p><LaTeX formula="\tau" /> decay modelling: <strong>0.14 to 0.19</strong></p><p>mainly <LaTeX formula="a_1" /> feed-down into the <LaTeX formula="\rho" /> class</p></div>
+<div class="rp card"><b>Systematic model</b><p><strong>28 nuisance parameters</strong> in the fit</p><p>Gaussian constraints; grouped by source</p></div>
 </div>
 </div>
 
