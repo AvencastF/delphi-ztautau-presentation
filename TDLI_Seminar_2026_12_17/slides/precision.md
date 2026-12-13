@@ -18,7 +18,7 @@ clicks: 3
 </div>
 
 <div class="g3">
-<div class="rp card"><b>Information <LaTeX formula="1/\sigma^2" />: ×8.4</b><p>same events, four reconstructions</p><p>equivalent to <strong>8 times the data sample</strong></p></div>
+<div class="rp card"><b>Information <LaTeX formula="1/\sigma^2" />: ×8.4</b><p>same events, four reconstructions</p><p>as with <strong>8 times the data</strong></p></div>
 <div class="rp card"><b>Neutrino reconstruction: ×2.2</b><p><LaTeX formula="\sigma(C_{TT})" />: <strong>0.071 → 0.047</strong></p><p>16 solutions: 0.056 → 0.047</p></div>
 <div class="rp card"><b>Exp. CHSH significance: <LaTeX formula="3\sigma\to5\sigma" /></b><p>Gaussian estimate, statistical only</p><p>full treatment: Exp. <LaTeX formula="4.5\sigma" />, <strong>Obs. <LaTeX formula="5.2\sigma" /></strong></p></div>
 </div>
