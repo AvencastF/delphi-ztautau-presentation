@@ -8,10 +8,10 @@ clicks: 3
 ::stage::
 
 <div class="g4">
-<div class="rp card"><b>What is measured</b><p>the spin state of the <LaTeX formula="\tau" /> pair, from the decay distributions</p><p>measurement axes not chosen by the experiment</p><p><strong>not a loophole-free test</strong> of local realism</p></div>
-<div class="rp card" v-click="1"><b>Assumptions</b><p>15 coefficients free in the fit; <strong>no SM constraint</strong></p><p><LaTeX formula="\tau" /> decay dynamics (spin analysers) from simulation</p><p>all 15 coefficients within <LaTeX formula="2\sigma" /> of the SM Ref.</p></div>
-<div class="rp card" v-click="2"><b>Significances</b><p>pseudo-experiments: <LaTeX formula="|C_{kk}-C_{rr}|" />, mean, optimal CHSH</p><p>from the fit: witness, steering, <LaTeX formula="|C_{kk}+C_{nn}|" /></p><p>witness cross-checked with pseudo-experiments</p></div>
-<div class="rp card" v-click="3"><b>Status: preliminary</b><p>detector and decay simulation: uncertainties in the fit</p><p>independent analysis of DELPHI open data</p><p><strong>paper in preparation</strong></p></div>
+<div class="rp card"><b>Measured quantity</b><p>spin density matrix of the <LaTeX formula="\tau^+\tau^-" /> pair</p><p>spins analysed by the decays: <strong>no choice of measurement axes</strong></p><p><strong>not a loophole-free Bell test</strong></p></div>
+<div class="rp card" v-click="1"><b>Model dependence</b><p>15 coefficients unconstrained; <strong>SM not assumed</strong></p><p>spin analysers (<LaTeX formula="\tau" /> decay dynamics) from simulation</p><p>compatible with the SM: all coefficients within <LaTeX formula="2\sigma" /></p></div>
+<div class="rp card" v-click="2"><b>Significance</b><p>pseudo-experiments: <LaTeX formula="k" />–<LaTeX formula="r" />, combination, optimal CHSH</p><p>asymptotic: witness, steering, <LaTeX formula="k" />–<LaTeX formula="n" /></p><p>witness cross-checked with pseudo-experiments</p></div>
+<div class="rp card" v-click="3"><b>Status</b><p><strong>preliminary</strong>; paper in preparation</p><p>independent analysis of DELPHI open data</p><p>systematic uncertainties included in the fit</p></div>
 </div>
 
 <!--
