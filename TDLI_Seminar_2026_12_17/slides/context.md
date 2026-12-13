@@ -8,16 +8,18 @@ layout: model
 
 <div class="tight">
 
-| System | Experiment | <LaTeX formula="\sqrt s" /> | Observable | Result |
-|---|---|---|---|---|
-| <LaTeX formula="t\bar t" /> | ATLAS, CMS <small>Nature 633 (2024) 542</small><small>RPP 87 (2024) 117801</small> | 13 TeV <small>LHC</small> | entanglement marker <LaTeX formula="D" />, at threshold <small>one combination of the spin correlations</small> | entanglement, <LaTeX formula="> 5\sigma" /> |
-| <LaTeX formula="t\bar t" /> | CMS <small>PRD 110 (2024) 112016</small> | 13 TeV <small>LHC</small> | full spin density matrix, differential <small>all coefficients measured; Peres–Horodecki criterion</small> | entanglement, <LaTeX formula="6.7\sigma" /> at high <LaTeX formula="m_{t\bar t}" /> |
-| <LaTeX formula="H\to ZZ^*" /> | ATLAS <small>PRL 137 (2026) 111804</small> | 13–13.6 TeV <small>LHC</small> | hypothesis test, full angular distribution <small>SM decays assumed; two matrix coefficients also measured</small> | separable disfavoured, <LaTeX formula="4.7\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Nat. Commun. 16 (2025) 4948</small> | 3.1 GeV <small><LaTeX formula="J/\psi" /> mass</small> | CH-type inequality on the <LaTeX formula="p\bar p" /> angle <small>spin singlet fixed by <LaTeX formula="\eta_c\to\Lambda\bar\Lambda" />; no matrix measured</small> | violation, <LaTeX formula=">" /> <LaTeX formula="5.2\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Sci. Bull. 71 (2026) 4404</small> | 3.7 GeV <small><LaTeX formula="\psi(3686)" /> mass</small> | CHSH from the spin density matrix <small>matrix fixed by two fitted parameters, <LaTeX formula="\alpha_\psi" /> and <LaTeX formula="\Delta\Phi" /></small> | CHSH violation, <LaTeX formula="3.7\sigma" /> |
-| <LaTeX formula="\tau^+\tau^-" /> | <span class="win">this work</span> | 91 GeV <small><LaTeX formula="Z" /> pole</small> | full spin density matrix, unconstrained <small>15 coefficients free; state not assumed</small> | <span class="win"><LaTeX formula="\gg5\sigma" />, steering <LaTeX formula="8.3\sigma" />, CHSH <LaTeX formula="5.2\sigma" /></span> |
+| System | Experiment | <LaTeX formula="\sqrt s" /> | Spin state | Entanglement | Steering | Bell inequality |
+|---|---|---|---|:-:|:-:|:-:|
+| <LaTeX formula="t\bar t" /> | ATLAS, CMS <small>Nature 633 (2024) 542</small><small>RPP 87 (2024) 117801</small> | 13 TeV | one observable, <LaTeX formula="D" /> <small>at the production threshold</small> | <LaTeX formula="> 5\sigma" /> | <span class="no">–</span> | <span class="no">–</span> |
+| <LaTeX formula="t\bar t" /> | CMS <small>PRD 110 (2024) 112016</small> | 13 TeV | measured matrix, differential <small>all coefficients, in bins</small> | <LaTeX formula="6.7\sigma" /><small>high <LaTeX formula="m_{t\bar t}" /></small> | <span class="no">–</span> | <span class="no">–</span> |
+| <LaTeX formula="H\to ZZ^*" /> | ATLAS <small>PRL 137 (2026) 111804</small> | 13–13.6 TeV | hypothesis test <small>full angular distribution; SM decays assumed</small> | <LaTeX formula="4.7\sigma" /> | <span class="no">–</span> | <span class="no">–</span> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Nat. Commun. 16 (2025) 4948</small> | 3.1 GeV <small><LaTeX formula="J/\psi" /> mass</small> | assumed: singlet from <LaTeX formula="\eta_c\to\Lambda\bar\Lambda" /> <small>inequality tested on the <LaTeX formula="p\bar p" /> angle</small> | <span class="no">–</span> | <span class="no">–</span> | <LaTeX formula="> 5.2\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Sci. Bull. 71 (2026) 4404</small> | 3.7 GeV <small><LaTeX formula="\psi(3686)" /> mass</small> | matrix from two fitted parameters <small>production model, <LaTeX formula="\alpha_\psi" /> and <LaTeX formula="\Delta\Phi" /></small> | <span class="no">–</span> | <span class="no">–</span> | <LaTeX formula="3.7\sigma" /> |
+| <LaTeX formula="\tau^+\tau^-" /> | <span class="win">this work</span> | 91 GeV <small><LaTeX formula="Z" /> pole</small> | <span class="win">measured matrix, unconstrained</span> <small>15 coefficients free</small> | <span class="win"><LaTeX formula="\gg5\sigma" /></span> | <span class="win"><LaTeX formula="8.3\sigma" /></span> | <span class="win"><LaTeX formula="5.2\sigma" /></span> |
 
 </div>
+
+<div class="rsrc leg">– : no significance quoted</div>
 
 <div class="g3">
 <div class="rp card"><b>First in a lepton pair</b><p>entangled, steerable, <strong>Bell-nonlocal</strong></p></div>
@@ -38,8 +40,9 @@ What is new in our measurement? It is the first for a pair of leptons. All fifte
 -->
 
 <style>
-.tight td, .tight th { white-space:nowrap; } .tight td { font-size:15px !important; padding-top:12px !important; padding-bottom:12px !important; }
-.g3 { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:22px; } .g3 .rp { margin:0; }
+.tight td, .tight th { white-space:nowrap; } .tight th { font-size:11.5px !important; } .tight td { font-size:14.5px !important; padding-top:12px !important; padding-bottom:12px !important; }
+.g3 { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:12px; }
+.leg { text-align:right; color:var(--model-muted); margin-top:4px; } .tight .no { color:var(--model-muted); } .g3 .rp { margin:0; }
 .rsrc { font-size:9.6px; }
 .tight td small { display:block !important; margin:0 !important; font-size:10.5px !important; line-height:1.25; color:var(--model-muted); }
 .tight td { padding-top:7px !important; padding-bottom:7px !important; }
