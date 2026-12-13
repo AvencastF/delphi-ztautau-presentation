@@ -36,7 +36,8 @@ An independent analysis of DELPHI open data
   - Tao Han, Kun Chen, Sang Hyun Ko
   - D. Liko and U. Schwickerath
 - **Data**
-  - the DELPHI collaboration and CERN, for preserving and opening the data
+  - the DELPHI collaboration and CERN
+  - data preserved and released as open data
 
 </div>
 </div>
