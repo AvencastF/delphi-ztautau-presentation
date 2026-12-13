@@ -12,15 +12,15 @@ clicks: 1
 
 ## <LaTeX formula="C_{TT}=(C_{nn}-C_{rr})/2D" />
 
-<Tracks :lo="0.5" :hi="1.4" :ticks="[0.6, 0.8, 1.0, 1.2]" label-width="104px" value-width="104px"
+<Tracks :lo="0.5" :hi="1.4" :ticks="[0.6, 0.8, 1.0, 1.2]" label-width="128px" value-width="100px"
   :refs="[0.968, 0.968, 0.968, 0.968]"
-  :rows="[{ name: 'This work', v: 0.895, e: 0.050, txt: '0.895 ± 0.050' }, { name: 'ALEPH 1997', v: 1.06, e: 0.14, txt: '1.06 ± 0.14', tone: 'old' }, { name: 'DELPHI 1997', v: 0.87, e: 0.225, txt: '0.87 ± 0.23', tone: 'old' }, { name: 'PDG average', v: 1.01, e: 0.12, txt: '1.01 ± 0.12', tone: 'old' }]" />
+  :rows="[{ name: 'This work', v: 0.895, e: 0.050, txt: '0.895 ± 0.050' }, { name: 'ALEPH 1997', sub: 'PLB 405 (1997) 191', v: 1.06, e: 0.14, txt: '1.06 ± 0.14', tone: 'old' }, { name: 'DELPHI 1997', sub: 'PLB 404 (1997) 194', v: 0.87, e: 0.225, txt: '0.87 ± 0.23', tone: 'old' }, { name: 'PDG average', sub: 'PRD 110 (2024) 030001', v: 1.01, e: 0.12, txt: '1.01 ± 0.12', tone: 'old' }]" />
 
 <h2 style="margin-top:20px"><LaTeX formula="C_{TN}=(C_{nr}+C_{rn})/2D" /></h2>
 
-<Tracks :lo="-0.4" :hi="0.4" :ticks="[-0.2, 0, 0.2]" label-width="104px" value-width="104px"
+<Tracks :lo="-0.4" :hi="0.4" :ticks="[-0.2, 0, 0.2]" label-width="128px" value-width="100px"
   :refs="[0.013, 0.013]"
-  :rows="[{ name: 'This work', v: 0.005, e: 0.051, txt: '0.005 ± 0.051' }, { name: 'ALEPH 1997', v: 0.08, e: 0.14, txt: '0.08 ± 0.14', tone: 'old' }]" />
+  :rows="[{ name: 'This work', v: 0.005, e: 0.051, txt: '0.005 ± 0.051' }, { name: 'ALEPH 1997', sub: 'PLB 405 (1997) 191', v: 0.08, e: 0.14, txt: '0.08 ± 0.14', tone: 'old' }]" />
 
 <p class="rline">Grey tick: SM Ref. · <LaTeX formula="D=0.79" />: angular factor averaged over the selection</p>
 
@@ -33,8 +33,6 @@ clicks: 1
 </div>
 </div>
 </div>
-
-<div class="rsrc">ALEPH, Phys. Lett. B 405 (1997) 191 · DELPHI, Phys. Lett. B 404 (1997) 194 · PDG average: Particle Data Group, Phys. Rev. D 110 (2024) 030001, Z boson listings</div>
 
 <!--
 First, a comparison with history. From our matrix we can compute the two quantities that LEP measured in 1997. C T T is the difference of the two transverse diagonal elements, divided by a factor D that accounts for the average over the scattering angle. C T N is the corresponding off-diagonal combination.
