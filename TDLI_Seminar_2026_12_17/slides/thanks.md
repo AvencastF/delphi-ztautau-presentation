@@ -33,10 +33,10 @@ An independent analysis of DELPHI open data
 <div>
 
 - **Thanks to**
-  - XXX, XXX, XXX, XXX
-- **Data and computing**
+  - Tao Han, Kun Chen, Sang Hyun Ko
+  - D. Liko and U. Schwickerath
+- **Data**
   - the DELPHI collaboration and CERN, for preserving and opening the data
-  - NERSC
 
 </div>
 </div>
