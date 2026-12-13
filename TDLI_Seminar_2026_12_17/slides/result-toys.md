@@ -6,19 +6,19 @@ layout: model
 
 ::stage::
 
-<p class="rq"><b>Question</b>How often does a state at the bound fluctuate as far from it as the data?</p>
+<p class="rq"><b>Question</b>How often would a state at the bound give data as far from the bound as observed?</p>
 
 <div class="cols" style="--cols: minmax(0, 1.42fr) minmax(0, 1fr); gap: 26px; height:auto; margin-top:16px">
 <NullCurves />
 <div>
-<div class="rp"><b>Curve: a state at the bound</b><p>fraction of pseudo-experiments beyond a distance</p><p>up to <LaTeX formula="5\times10^7" />, each with the full fit</p></div>
-<div class="rp"><b>Point: the data</b><p><strong>significance</strong> from the tail fraction</p><p>dashed: extrapolation beyond the sample</p></div>
-<div class="rp"><b>Faint lines: two other such states</b><p>consistent with the nominal one</p></div>
-<div class="rp"><b>Thin grey line: Gaussian approximation</b><p>valid for the fixed-axis expressions</p><p>optimal CHSH: <LaTeX formula="5.8\sigma" /> instead of <LaTeX formula="5.2\sigma" /></p></div>
+<div class="rp"><b>Null hypothesis: a state at the bound</b><p>pseudo-experiments generated at the bound</p><p>up to <LaTeX formula="5\times10^7" /> per test, <strong>full fit on each</strong></p><p>two other states at the bound: same curve (faint)</p></div>
+<div class="rp"><b>Test statistic <LaTeX formula="\sqrt q" /></b><p>distance of the fit from the bound, in units of <LaTeX formula="\sigma" /></p></div>
+<div class="rp"><b><LaTeX formula="p" />-value and significance</b><p>fraction of pseudo-experiments above the data (point)</p><p>dashed: extrapolation of the tail</p></div>
+<div class="rp"><b>Asymptotic approximation (grey)</b><p>valid for the fixed-axis expressions</p><p>optimal CHSH: <LaTeX formula="5.8\sigma" />; pseudo-experiments: <strong><LaTeX formula="5.2\sigma" /></strong></p></div>
 </div>
 </div>
 
-<p class="rline" style="margin-top:16px">95% ranges of the significance from pseudo-experiments: 4.89–5.31 (mean of the first two), 5.04–5.40 (optimal CHSH)</p>
+<p class="rline" style="margin-top:14px">95% intervals of the significance: 4.89–5.31 (combination of <LaTeX formula="k" />–<LaTeX formula="r" /> and <LaTeX formula="k" />–<LaTeX formula="n" />), 5.04–5.40 (optimal CHSH)</p>
 
 <!--
 Since the claim rests on these significances, here is how they are obtained.

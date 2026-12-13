@@ -2,7 +2,7 @@
 // Share of the pseudo-experiments at the bound with a test statistic at or above a value, one panel
 // per test, drawn from data/null.json (made by data/make_data.py from the saved plot numbers).
 import numbers from '../data/null.json'
-const names = { witness: ['Entanglement', 'witness'], bell: ['Fixed axes', '|Ckk − Crr|'], bell_mean: ['Fixed axes', 'mean'], chsh: ['Best axes', 'CHSH'] }
+const names = { witness: ['Entanglement', 'witness'], bell: ['Fixed axes', 'k–r'], bell_mean: ['Fixed axes', 'combination'], chsh: ['Optimal', 'CHSH'] }
 const W = 640, H = 366, L = 58, R = 38, T = 44, B = 72
 const pow = { 0: '1', '-2': '10⁻²', '-4': '10⁻⁴', '-6': '10⁻⁶', '-8': '10⁻⁸', '-10': '10⁻¹⁰' }
 const n = numbers.tests.length, pw = (W - L - R) / n, ph = H - T - B, floor = numbers.floor
@@ -28,11 +28,11 @@ const panels = numbers.tests.map((t, i) => {
       <text class="tick" :x="L - 6" :y="y(e) + 3.5" text-anchor="end">{{ pow[e] }}</text>
     </g>
     <text v-for="s in sigma" :key="s[0]" class="tick sig" :x="W - R + 7" :y="y(s[1]) + 3.5">{{ s[0] }}σ</text>
-    <text class="ax" :x="11" :y="T + ph / 2" :transform="`rotate(-90 11 ${T + ph / 2})`" text-anchor="middle">share of pseudo-experiments beyond</text>
+    <text class="ax" :x="11" :y="T + ph / 2" :transform="`rotate(-90 11 ${T + ph / 2})`" text-anchor="middle">fraction of pseudo-experiments above</text>
     <g v-for="p in panels" :key="p.test">
       <rect class="frame" :x="p.x0" :y="T" :width="pw" :height="ph" />
       <text class="z" :x="p.x0 + pw / 2" :y="T - 20" text-anchor="middle">{{ p.sig }}</text>
-      <text class="zs" :x="p.x0 + pw / 2" :y="T - 7" text-anchor="middle">{{ p.how || p.count + ' toys' }}</text>
+      <text class="zs" :x="p.x0 + pw / 2" :y="T - 7" text-anchor="middle">{{ p.how || p.count + ' pseudo-exp.' }}</text>
       <line class="one" :x1="p.x0" :x2="p.x0 + pw" :y1="p.one" :y2="p.one" />
       <path class="gauss" :d="p.path(p.gauss)" />
       <path v-for="(s, k) in p.states" :key="k" class="state" :d="p.path(s)" />
@@ -52,7 +52,7 @@ const panels = numbers.tests.map((t, i) => {
       <text class="name" :x="p.x0 + pw / 2" :y="T + ph + 31" text-anchor="middle">{{ p.label[0] }}</text>
       <text class="name b" :x="p.x0 + pw / 2" :y="T + ph + 45" text-anchor="middle">{{ p.label[1] }}</text>
     </g>
-    <text class="ax" :x="L + (W - L - R) / 2" :y="H - 4" text-anchor="middle">distance from the bound, √q</text>
+    <text class="ax" :x="L + (W - L - R) / 2" :y="H - 4" text-anchor="middle">test statistic √q</text>
   </svg>
 </template>
 
