@@ -8,7 +8,7 @@ clicks: 3
 ::stage::
 
 <div class="g4">
-<div class="rp card"><b>Measured quantity</b><p>spin density matrix of the <LaTeX formula="\tau^+\tau^-" /> pair</p><p>spins analysed by the decays: <strong>no choice of measurement axes</strong></p><p><strong>not a loophole-free Bell test</strong></p></div>
+<div class="rp card"><b>Measured quantity</b><p>spin density matrix of the <LaTeX formula="\tau^+\tau^-" /> pair</p><p>spins analysed by the decays</p><p><strong>measurement axes not chosen</strong> by the experiment</p><p><strong>not a loophole-free Bell test</strong></p></div>
 <div class="rp card" v-click="1"><b>Model dependence</b><p>15 coefficients unconstrained; <strong>SM not assumed</strong></p><p>spin analysers (<LaTeX formula="\tau" /> decay dynamics) from simulation</p><p>compatible with the SM: all coefficients within <LaTeX formula="2\sigma" /></p></div>
 <div class="rp card" v-click="2"><b>Significance</b><p>pseudo-experiments: <LaTeX formula="k" />–<LaTeX formula="r" />, combination, optimal CHSH</p><p>asymptotic: witness, steering, <LaTeX formula="k" />–<LaTeX formula="n" /></p><p>witness cross-checked with pseudo-experiments</p></div>
 <div class="rp card" v-click="3"><b>Status</b><p><strong>preliminary</strong>; paper in preparation</p><p>independent analysis of DELPHI open data</p><p>systematic uncertainties included in the fit</p></div>
