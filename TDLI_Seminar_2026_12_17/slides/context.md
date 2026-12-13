@@ -38,7 +38,7 @@ What is new in our measurement? It is the first for a pair of leptons. All fifte
 -->
 
 <style>
-.tight td, .tight th { white-space:nowrap; } .tight td { font-size:15.5px !important; padding-top:12px !important; padding-bottom:12px !important; }
+.tight td, .tight th { white-space:nowrap; } .tight td { font-size:15px !important; padding-top:12px !important; padding-bottom:12px !important; }
 .g3 { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:22px; } .g3 .rp { margin:0; }
 .rsrc { font-size:9.6px; }
 .tight td small { display:block !important; margin:0 !important; font-size:10.5px !important; line-height:1.25; color:var(--model-muted); }
