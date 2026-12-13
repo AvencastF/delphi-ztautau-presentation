@@ -10,11 +10,11 @@ layout: model
 
 | System | Experiment | Energy | Measured | Result |
 |---|---|---|---|---|
-| <LaTeX formula="t\bar t" /> quarks | ATLAS, CMS <small>2024</small> | 13 TeV | one entanglement marker, at threshold | entangled, <LaTeX formula="> 5\sigma" /> |
-| <LaTeX formula="t\bar t" /> quarks | CMS <small>2024</small> | 13 TeV | the 15 coefficients, in bins | entangled, <LaTeX formula="6.7\sigma" /> at high mass |
-| <LaTeX formula="H\to ZZ^*" /> bosons | ATLAS <small>2026</small> | 13 TeV | two coefficients, two-qutrit state | evidence, <LaTeX formula="4.7\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>2025</small> | 3.1 GeV | inequality test, space-like separation | violated, <LaTeX formula="5.2\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>2026</small> | 3.7 GeV | matrix from two production parameters | CHSH, <LaTeX formula="3.7\sigma" /> |
+| <LaTeX formula="t\bar t" /> quarks | ATLAS, CMS <small>Nature 633 (2024) 542</small><small>RPP 87 (2024) 117801</small> | 13 TeV | one entanglement marker, at threshold | entangled, <LaTeX formula="> 5\sigma" /> |
+| <LaTeX formula="t\bar t" /> quarks | CMS <small>PRD 110 (2024) 112016</small> | 13 TeV | the 15 coefficients, in bins | entangled, <LaTeX formula="6.7\sigma" /> at high mass |
+| <LaTeX formula="H\to ZZ^*" /> bosons | ATLAS <small>PRL 137 (2026) 111804</small> | 13 TeV | two coefficients, two-qutrit state | evidence, <LaTeX formula="4.7\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>Nat. Commun. 16 (2025) 4948</small> | 3.1 GeV | inequality test, space-like separation | violated, <LaTeX formula="5.2\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> hyperons | BESIII <small>Sci. Bull. 71 (2026) 4404</small> | 3.7 GeV | matrix from two production parameters | CHSH, <LaTeX formula="3.7\sigma" /> |
 | <LaTeX formula="\tau^+\tau^-" /> leptons | <span class="win">this work</span> | 91 GeV | the 15 coefficients, unconstrained | <span class="win"><LaTeX formula="\gg5\sigma" />, steering <LaTeX formula="8.3\sigma" />, CHSH <LaTeX formula="5.2\sigma" /></span> |
 
 </div>
@@ -24,8 +24,6 @@ layout: model
 <div class="rp card"><b>All 15 coefficients free</b><p>state with parity-violating polarisation</p></div>
 <div class="rp card"><b>One measured matrix</b><p>all three results from the same fit</p></div>
 </div>
-
-<div class="rsrc">ATLAS, Nature 633 (2024) 542 · CMS, RPP 87 (2024) 117801; PRD 110 (2024) 112016 · ATLAS, PRL 137 (2026) 111804 · BESIII, Nat. Commun. 16 (2025) 4948; Sci. Bull. 71 (2026) 4404</div>
 
 <!--
 Where does this stand among other collider results? This table is not complete, but it has the measurements closest to ours.
@@ -43,4 +41,6 @@ What is new in our measurement? It is the first for a pair of leptons. All fifte
 .tight td, .tight th { white-space:nowrap; } .tight td { font-size:15.5px !important; padding-top:12px !important; padding-bottom:12px !important; }
 .g3 { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; margin-top:22px; } .g3 .rp { margin:0; }
 .rsrc { font-size:9.6px; }
+.tight td small { display:block !important; margin:0 !important; font-size:10.5px !important; line-height:1.25; color:var(--model-muted); }
+.tight td { padding-top:7px !important; padding-bottom:7px !important; }
 </style>

@@ -19,14 +19,12 @@ clicks: 1
 <h2>Steering · unsteerable states: <LaTeX formula="\lVert C\rVert\le1" /></h2>
 <Tracks :lo="0.6" :hi="1.8" :bound="1" :ticks="[0.8, 1.2, 1.6]" bound-label="1" label-width="170px" value-width="110px" sig-width="70px"
   :refs="[1.475]"
-  :rows="[{ f: '\\lVert C\\rVert', sub: 'three measurement settings', v: 1.468, e: 0.057, txt: '1.47 ± 0.06', sig: '8.3σ' }]" />
+  :rows="[{ f: '\\lVert C\\rVert', sub: 'Costa, Angelo, PRA 93 (2016) 020103', v: 1.468, e: 0.057, txt: '1.47 ± 0.06', sig: '8.3σ' }]" />
 </div>
-<div class="rp card" v-click="1"><b>Steering: <LaTeX formula="8.3\sigma" /></b><p><LaTeX formula="\lVert C\rVert=1.47\pm0.06" />; SM Ref. 1.48</p><p>first above <LaTeX formula="5\sigma" /> at a collider, to our knowledge</p><p><LaTeX formula="t\bar t" />: evidence, <LaTeX formula="3.6\sigma" />, from published CMS results</p></div>
+<div class="rp card" v-click="1"><b>Steering: <LaTeX formula="8.3\sigma" /></b><p><LaTeX formula="\lVert C\rVert=1.47\pm0.06" />; SM Ref. 1.48</p><p>first above <LaTeX formula="5\sigma" /> at a collider, to our knowledge</p><p><LaTeX formula="t\bar t" />: <LaTeX formula="3.6\sigma" />, Afik et al., PRD 113 (2026) 096015</p></div>
 </div>
 
 <p class="rline" style="margin-top:34px">Shaded: region of separable (unsteerable) states · grey tick: SM Ref. · uncertainties: statistical and systematic</p>
-
-<div class="rsrc">Steering criterion: Costa, Angelo, Phys. Rev. A 93 (2016) 020103 · top quarks: Afik et al., Phys. Rev. D 113 (2026) 096015</div>
 
 <!--
 Now the quantum-information reading. First, entanglement. The witness is the sum of the three diagonal elements with the appropriate signs, minus one. For any separable state it is zero or negative: that is the shaded region. We measure 1.48 plus or minus 0.10. The Standard Model value is 1.53.
