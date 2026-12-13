@@ -13,7 +13,7 @@ layout: model
 <div>
 <div class="rp"><b>Null hypothesis: a state at the bound</b><p>pseudo-experiments generated at the bound</p><p>up to <LaTeX formula="5\times10^7" /> per test, <strong>full fit on each</strong></p><p>two other states at the bound: same curve (faint)</p></div>
 <div class="rp"><b>Test statistic <LaTeX formula="\sqrt q" /></b><p>distance of the fit from the bound, in units of <LaTeX formula="\sigma" /></p></div>
-<div class="rp"><b><LaTeX formula="p" />-value and significance</b><p>fraction of pseudo-experiments above the data (point)</p><p>dashed: extrapolation of the tail</p></div>
+<div class="rp"><b><LaTeX formula="p" />-value and significance</b><p>fraction of the curve above the data (point)</p><p>dashed: extrapolation of the tail</p></div>
 <div class="rp"><b>Asymptotic approximation (grey)</b><p>valid for the fixed-axis expressions</p><p>optimal CHSH: <LaTeX formula="5.8\sigma" />; pseudo-experiments: <strong><LaTeX formula="5.2\sigma" /></strong></p></div>
 </div>
 </div>
