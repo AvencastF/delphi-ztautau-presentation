@@ -12,15 +12,15 @@ layout: model
 |---|---|---|---|---|
 | <LaTeX formula="t\bar t" /> | ATLAS, CMS <small>Nature 633 (2024) 542</small><small>RPP 87 (2024) 117801</small> | 13 TeV | entanglement marker <LaTeX formula="D" />, at threshold | entanglement, <LaTeX formula="> 5\sigma" /> |
 | <LaTeX formula="t\bar t" /> | CMS <small>PRD 110 (2024) 112016</small> | 13 TeV | full spin density matrix, differential | entanglement, <LaTeX formula="6.7\sigma" /> at high <LaTeX formula="m_{t\bar t}" /> |
-| <LaTeX formula="H\to ZZ^*" /> | ATLAS <small>PRL 137 (2026) 111804</small> | 13 TeV | two coefficients of the two-qutrit matrix | evidence, <LaTeX formula="4.7\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Nat. Commun. 16 (2025) 4948</small> | 3.1 GeV | Bell-type inequality, space-like separation | violation, <LaTeX formula="5.2\sigma" /> |
-| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Sci. Bull. 71 (2026) 4404</small> | 3.7 GeV | matrix from two production parameters | CHSH violation, <LaTeX formula="3.7\sigma" /> |
+| <LaTeX formula="H\to ZZ^*" /> | ATLAS <small>PRL 137 (2026) 111804</small> | 13–13.6 TeV | hypothesis test, full angular distribution <small>SM decays assumed; two matrix coefficients also measured</small> | separable disfavoured, <LaTeX formula="4.7\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Nat. Commun. 16 (2025) 4948</small> | 3.1 GeV | three Bell-like inequalities, space-like decays | violation, <LaTeX formula=">" /> <LaTeX formula="5.2\sigma" /> |
+| <LaTeX formula="\Lambda\bar\Lambda" /> | BESIII <small>Sci. Bull. 71 (2026) 4404</small> | 3.7 GeV | spin density matrix from <LaTeX formula="\alpha_\psi" />, <LaTeX formula="\Delta\Phi" /> | CHSH violation, <LaTeX formula="3.7\sigma" /> |
 | <LaTeX formula="\tau^+\tau^-" /> | <span class="win">this work</span> | 91 GeV | full spin density matrix, unconstrained | <span class="win"><LaTeX formula="\gg5\sigma" />, steering <LaTeX formula="8.3\sigma" />, CHSH <LaTeX formula="5.2\sigma" /></span> |
 
 </div>
 
 <div class="g3">
-<div class="rp card"><b>First in a lepton pair</b><p>entanglement, steering, <strong>CHSH violation</strong></p></div>
+<div class="rp card"><b>First in a lepton pair</b><p>entangled, steerable, <strong>Bell-nonlocal</strong></p></div>
 <div class="rp card"><b>Full spin density matrix</b><p><strong>15 coefficients</strong>, incl. polarisation</p></div>
 <div class="rp card"><b>Single fit</b><p>all quantities from <strong>one matrix</strong></p></div>
 </div>
