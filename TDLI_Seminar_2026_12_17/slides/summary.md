@@ -7,16 +7,20 @@ clicks: 1
 
 ::stage::
 
+<SummaryArt />
+
 <div class="cols top" style="--cols: 1.12fr 1fr; gap: 30px; padding-top:12px">
 <div>
 <div class="rp card"><b>Spin density matrix of <LaTeX formula="\tau^+\tau^-" />: 15 coefficients</b><p>DELPHI open data 1992–1995; <strong>37,894 events</strong> in the signal region</p><p>unconstrained fit; all coefficients <strong>within <LaTeX formula="2\sigma" /></strong> of the SM Ref.</p><p><LaTeX formula="C_{TT}" />: <strong>4.5 times more precise</strong> than DELPHI 1997</p></div>
 <div class="rp card"><b>Entanglement, steering, Bell nonlocality</b><p>entanglement <strong><LaTeX formula="\gg5\sigma" /></strong>, steering <strong><LaTeX formula="8.3\sigma" /></strong></p><p>CHSH violation: <strong>Obs. <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /></strong></p><p><strong>first in a lepton pair</strong></p></div>
 <div class="rp card"><b>Foundation model in the reconstruction</b><p>EveNet: pretrained on LHC simulation, fine-tuned to DELPHI</p><p>decay-mode classification and neutrino momenta</p></div>
 </div>
-<div v-click="1" class="rcol">
-<div class="rp"><b>Next steps</b><p>publication of the measurement</p><p>anomalous couplings of the <LaTeX formula="\tau" />, CP violation</p></div>
-<div class="rp"><b>Outlook: the same method on more data</b><p>ALEPH, L3, OPAL</p><p>Belle II and BESIII, at lower <LaTeX formula="\sqrt s" /></p><p>CEPC, FCC-ee: <LaTeX formula="10^{12}" /> <LaTeX formula="Z" /> bosons</p></div>
-<div class="rp"><b>Archived data</b><p>new reconstruction methods on existing data</p></div>
+<div v-click="1" class="path">
+<div class="step s1"><b>Publication</b><p>paper in preparation</p></div>
+<div class="step s2"><b>New physics with the measured matrix</b><p>anomalous couplings of the <LaTeX formula="\tau" />, CP violation</p></div>
+<div class="step s3"><b>Archived data: ALEPH, L3, OPAL</b><p>new reconstruction methods on existing data</p></div>
+<div class="step s4"><b>Belle II, BESIII</b><p><LaTeX formula="\tau" /> pairs at lower <LaTeX formula="\sqrt s" /></p></div>
+<div class="step s5"><b>Z factories: CEPC, FCC-ee</b><p><LaTeX formula="10^{12}" /> <LaTeX formula="Z" /> bosons</p></div>
 </div>
 </div>
 
@@ -39,6 +43,15 @@ Thank you.
 -->
 
 <style>
-.rp { margin-bottom:20px; } .rp > b { font-size:19px; } .rp > p { font-size:15.4px; line-height:1.65; } .rp.card { padding:12px 16px 13px; }
-.rcol .rp { margin-bottom:46px; } .rcol .rp > p { line-height:1.95; }
+.cols { position:relative; z-index:1; }
+.rp { margin-bottom:20px; } .rp > b { font-size:19px; } .rp > p { font-size:15.4px; line-height:1.65; }
+.rp.card { padding:12px 16px 13px; background:color-mix(in srgb, #f1efea 90%, transparent) !important; }
+.path { position:relative; padding-left:44px; margin-top:2px; }
+.path::before { content:''; position:absolute; left:15px; top:20px; bottom:34px; width:2px; background:var(--brass); }
+.step { position:relative; margin-bottom:15px; padding:7px 14px 8px; background:color-mix(in srgb, var(--paper) 86%, transparent); border-radius:3px; }
+.step > b { display:block; font-size:17.5px; color:var(--burgundy); white-space:nowrap; }
+.step > p { margin:1px 0 0 !important; font-size:15px; line-height:1.5; white-space:nowrap; }
+.step::before { content:''; position:absolute; top:50%; left:-28px; width:var(--d); height:var(--d); transform:translate(-50%, -50%); border-radius:50%; border:2px solid var(--brass); background:var(--paper); box-sizing:border-box; }
+.s1 { --d:10px; } .s2 { --d:13px; } .s3 { --d:17px; } .s4 { --d:22px; } .s5 { --d:30px; }
+.s5::before { background:color-mix(in srgb, var(--brass) 30%, var(--paper)); }
 </style>
