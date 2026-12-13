@@ -14,7 +14,7 @@ clicks: 1
   :refs="[1.534, 0.767]"
   :rows="[{ f: 'C_{kk}+C_{nn}-C_{rr}-1', v: 1.483, e: 0.098, txt: '1.48 ± 0.10', sig: '≫ 5σ' }, { f: '\\mathcal{C}[\\rho]', sub: 'concurrence, Wootters', v: 0.640, e: 0.059, txt: '0.64 ± 0.06', sig: '' }]" />
 </div>
-<div class="rp card"><b>Entanglement: <LaTeX formula="\gg5\sigma" /></b><p>witness <strong><LaTeX formula="W=1.48\pm0.10" /></strong>; SM Ref. 1.53</p><p><strong><LaTeX formula="15\sigma" /></strong> from the fit; pseudo-experiments: <strong>0 of 20,000</strong></p><p>concurrence, full <LaTeX formula="\rho" />: <strong><LaTeX formula="0.64\pm0.06" /></strong>; SM Ref. 0.77</p><p>its 68% interval, pseudo-experiments: <strong>0.66 to 0.74</strong></p></div>
+<div class="rp card"><b>Entanglement: <LaTeX formula="\gg5\sigma" /></b><p>witness <strong><LaTeX formula="W=1.48\pm0.10" /></strong>; SM Ref. 1.53</p><p><strong><LaTeX formula="15\sigma" /></strong> (fit); pseudo-experiments: <strong>0 of 20,000</strong></p><p>concurrence, full <LaTeX formula="\rho" />: <strong><LaTeX formula="0.64\pm0.06" /></strong>; SM Ref. 0.77</p><p>68% interval, pseudo-experiments: <strong>0.66 to 0.74</strong></p></div>
 <div v-click="1">
 <h2>Steering · unsteerable states: <LaTeX formula="\lVert C\rVert\le1" /></h2>
 <Tracks :lo="0.6" :hi="1.8" :bound="1" :ticks="[0.8, 1.2, 1.6]" bound-label="1" label-width="170px" value-width="110px" sig-width="70px"
