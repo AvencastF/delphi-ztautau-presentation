@@ -20,7 +20,7 @@ layout: model
 </div>
 
 <div class="g3">
-<div class="rp card"><b>First in a lepton pair</b><p>entanglement, steering, <strong>Bell nonlocality</strong></p></div>
+<div class="rp card"><b>First in a lepton pair</b><p>entanglement, steering, <strong>CHSH violation</strong></p></div>
 <div class="rp card"><b>Full spin density matrix</b><p><strong>15 coefficients</strong>, incl. polarisation</p></div>
 <div class="rp card"><b>Single fit</b><p>all quantities from <strong>one matrix</strong></p></div>
 </div>
