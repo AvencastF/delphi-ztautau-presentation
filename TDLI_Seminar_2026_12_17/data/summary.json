@@ -12,7 +12,8 @@
      "reference": 0.005418950570981625,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.001020492641938623
     },
     {
      "name": "B_Ar",
@@ -23,7 +24,8 @@
      "reference": 0.0026198595608218442,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0010206856543206544
     },
     {
      "name": "B_Ak",
@@ -34,7 +36,8 @@
      "reference": 0.14161151866524005,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.006226161942478031
     },
     {
      "name": "B_Bn",
@@ -45,7 +48,8 @@
      "reference": 0.005083945174866159,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0010207089641975132
     },
     {
      "name": "B_Br",
@@ -56,7 +60,8 @@
      "reference": -0.0020570555148056013,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0010204711289500089
     },
     {
      "name": "B_Bk",
@@ -67,7 +72,8 @@
      "reference": 0.1407317138314719,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.006226077673657891
     }
    ]
   },
@@ -83,7 +89,8 @@
      "reference": 0.7693660065932005,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.008237883909346119
     },
     {
      "name": "C_nr",
@@ -94,7 +101,8 @@
      "reference": 0.011844258545162125,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.020102058974699747
     },
     {
      "name": "C_nk",
@@ -105,7 +113,8 @@
      "reference": 0.00208537398590163,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.002022369884330128
     },
     {
      "name": "C_rn",
@@ -116,7 +125,8 @@
      "reference": 0.009270169604507559,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.02010209189938041
     },
     {
      "name": "C_rr",
@@ -127,7 +137,8 @@
      "reference": -0.7676146513881409,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0019650042732567478
     },
     {
      "name": "C_rk",
@@ -138,7 +149,8 @@
      "reference": -0.00018962035424907112,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0020231235253924504
     },
     {
      "name": "C_kn",
@@ -149,7 +161,8 @@
      "reference": 0.00369385979894013,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0020232480314713807
     },
     {
      "name": "C_kr",
@@ -160,7 +173,8 @@
      "reference": 0.0004033500560296848,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.002023546748473632
     },
     {
      "name": "C_kk",
@@ -171,7 +185,8 @@
      "reference": 0.9971844780202067,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0019225579836488534
     }
    ]
   }
@@ -189,7 +204,8 @@
      "reference": 0.8039257867575752,
      "boundary": 0.3333333333333333,
      "beyond": "above",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.003512427194584698
     },
     {
      "name": "W",
@@ -200,7 +216,8 @@
      "reference": 1.534165136001548,
      "boundary": 0.0,
      "beyond": "above",
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.008684480542799109
     },
     {
      "name": "concurrence",
@@ -211,7 +228,8 @@
      "reference": 0.767082568000774,
      "boundary": 0.0,
      "beyond": "above",
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0043422402713995546
     },
     {
      "name": "negativity",
@@ -222,7 +240,8 @@
      "reference": 0.3835778221668956,
      "boundary": 0.0,
      "beyond": "above",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.002175287455656558
     }
    ]
   },
@@ -238,7 +257,8 @@
      "reference": 1.4750517288788012,
      "boundary": 1.0,
      "beyond": "above",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.004612974051265715
     },
     {
      "name": "steering_two_settings",
@@ -249,7 +269,8 @@
      "reference": 1.259955220938736,
      "boundary": 1.0,
      "beyond": "above",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.00427536325871006
     }
    ]
   },
@@ -265,7 +286,8 @@
      "reference": 1.7647991294083476,
      "boundary": 1.4142135623730951,
      "beyond": "above",
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0027490854832848614
     },
     {
      "name": "Bell_kn",
@@ -276,7 +298,8 @@
      "reference": 1.7665504846134072,
      "boundary": 1.4142135623730951,
      "beyond": "above",
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.008459252951906561
     },
     {
      "name": "Bell_nr",
@@ -287,7 +310,8 @@
      "reference": 1.5369806579813414,
      "boundary": 1.4142135623730951,
      "beyond": "above",
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.008469000714238084
     },
     {
      "name": "Bell_mean",
@@ -298,7 +322,8 @@
      "reference": 1.7656748070108774,
      "boundary": 1.4142135623730951,
      "beyond": "above",
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.004650507765271745
     },
     {
      "name": "chsh",
@@ -309,7 +334,8 @@
      "reference": 2.519910441877472,
      "boundary": 2.0,
      "beyond": "above",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.00855072651742012
     }
    ]
   },
@@ -325,7 +351,8 @@
      "reference": 0.9683528470059338,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.0053357736874199676
     },
     {
      "name": "C_TN",
@@ -336,7 +363,8 @@
      "reference": 0.013302845748552733,
      "boundary": null,
      "beyond": null,
-     "nonlinear": false
+     "nonlinear": false,
+     "reference_band": 0.025265825251644766
     }
    ]
   },
@@ -352,7 +380,8 @@
      "reference": 0.2590581507926636,
      "boundary": 0.0,
      "beyond": "above",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.003732239569443749
     },
     {
      "name": "S(A|B)",
@@ -363,7 +392,8 @@
      "reference": -0.4741634819368401,
      "boundary": 0.0,
      "beyond": "below",
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.007306460857686335
     },
     {
      "name": "S",
@@ -374,7 +404,8 @@
      "reference": 0.5114805528684823,
      "boundary": null,
      "beyond": null,
-     "nonlinear": true
+     "nonlinear": true,
+     "reference_band": 0.007501979938515851
     }
    ]
   }

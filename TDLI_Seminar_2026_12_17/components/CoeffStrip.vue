@@ -1,8 +1,8 @@
 <script setup>
-// (observed - SM reference) / total uncertainty for the 15 coefficients. Numbers: data/summary.json.
+// (observed - SM reference) / (total uncertainty of the measurement and uncertainty of the reference, in quadrature), 15 coefficients. Numbers: data/summary.json.
 import numbers from '../data/summary.json'
 const rows = numbers.coefficients.flatMap(g => g.rows).map(r => ({
-  f: r.name.replace(/^B_A(.)$/, 'B^+_$1').replace(/^B_B(.)$/, 'B^-_$1').replace(/^C_(..)$/, 'C_{$1}'), d: (r.value - r.reference) / r.total }))
+  f: r.name.replace(/^B_A(.)$/, 'B^+_$1').replace(/^B_B(.)$/, 'B^-_$1').replace(/^C_(..)$/, 'C_{$1}'), d: (r.value - r.reference) / Math.hypot(r.total, r.reference_band) }))
 const W = 900, L = 96, cw = (W - L) / 15, H = 92
 const x = i => L + cw * (i + 0.5), y = v => 3 + H / 2 - (v / 3) * (H / 2)
 </script>

@@ -77,7 +77,8 @@ def rows(path):
             total, stat = row['observed_error'][0], row['observed_statistical'][0]
             entries.append({'name': row['name'], 'value': row['observed'][0], 'stat': stat,
                             'syst': math.sqrt(max(total**2 - stat**2, 0.0)), 'total': total,
-                            'reference': row['reference'][0], 'boundary': row['boundary'],
+                            'reference': row['reference'][0], 'reference_band': row['reference_band'][0],
+                            'boundary': row['boundary'],
                             'beyond': row['beyond'], 'nonlinear': row['nonlinear']})
         groups.append({'title': group['title'], 'rows': entries})
     return groups

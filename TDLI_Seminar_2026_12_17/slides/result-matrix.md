@@ -19,7 +19,7 @@ clicks: 1
 </div>
 
 <div v-click="1" style="margin-top:4px">
-<p class="rhd"><b>Comparison with the SM reference</b><span>(observed − SM Ref.) / total uncertainty</span><em>all 15 coefficients within <LaTeX formula="2\sigma" /></em></p>
+<p class="rhd"><b>Comparison with the SM reference</b><span>(Obs. − SM Ref.) / total uncertainty, including that of the SM Ref.</span><em>all 15 coefficients within <LaTeX formula="2\sigma" /></em></p>
 <CoeffStrip />
 </div>
 
