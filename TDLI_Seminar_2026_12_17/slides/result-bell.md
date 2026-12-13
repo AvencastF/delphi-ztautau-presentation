@@ -35,10 +35,10 @@ clicks: 3
 
 </div>
 <div>
-<div class="rp"><b>Fixed axes</b><p>linear in <LaTeX formula="C" />: no bias from the maximisation</p><p><LaTeX formula="|C_{kk}-C_{rr}|" />, pre-defined test: Obs. <LaTeX formula="4.1\sigma" /></p></div>
-<div class="rp" v-click="1"><b>Mean of the first two</b><p>uses the three diagonal elements</p><p>Obs. <LaTeX formula="5.1\sigma" />, Exp. <LaTeX formula="5.0\sigma" /></p></div>
-<div class="rp" v-click="2"><b>Best axes: optimal CHSH</b><p>largest value the measured state allows</p><p>Obs. <LaTeX formula="5.2\sigma" />, Exp. <LaTeX formula="4.5\sigma" /></p></div>
-<div class="rp card" v-click="3"><b>CHSH violation in a lepton pair</b><p><LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /> in all tested expressions</p><p>the first in a pair of leptons</p></div>
+<div class="rp"><b>Fixed axes</b><p>linear in <LaTeX formula="C" />: <strong>no bias</strong> from the maximisation</p><p><LaTeX formula="|C_{kk}-C_{rr}|" />, pre-defined test: <strong>Obs. <LaTeX formula="4.1\sigma" /></strong></p></div>
+<div class="rp" v-click="1"><b>Mean of the first two</b><p>uses the three diagonal elements</p><p><strong>Obs. <LaTeX formula="5.1\sigma" /></strong>, Exp. <LaTeX formula="5.0\sigma" /></p></div>
+<div class="rp" v-click="2"><b>Best axes: optimal CHSH</b><p>largest value the measured state allows</p><p><strong>Obs. <LaTeX formula="5.2\sigma" /></strong>, Exp. <LaTeX formula="4.5\sigma" /></p></div>
+<div class="rp card" v-click="3"><b>CHSH violation in a lepton pair</b><p><LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /> in all tested expressions</p><p><strong>the first in a pair of leptons</strong></p></div>
 </div>
 </div>
 

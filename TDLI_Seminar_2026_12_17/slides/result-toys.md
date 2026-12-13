@@ -12,7 +12,7 @@ layout: model
 <NullCurves />
 <div>
 <div class="rp"><b>Curve: a state at the bound</b><p>fraction of pseudo-experiments beyond a distance</p><p>up to <LaTeX formula="5\times10^7" />, each with the full fit</p></div>
-<div class="rp"><b>Point: the data</b><p>significance from the tail fraction</p><p>dashed: extrapolation beyond the sample</p></div>
+<div class="rp"><b>Point: the data</b><p><strong>significance</strong> from the tail fraction</p><p>dashed: extrapolation beyond the sample</p></div>
 <div class="rp"><b>Faint lines: two other such states</b><p>consistent with the nominal one</p></div>
 <div class="rp"><b>Thin grey line: Gaussian approximation</b><p>valid for the fixed-axis expressions</p><p>optimal CHSH: <LaTeX formula="5.8\sigma" /> instead of <LaTeX formula="5.2\sigma" /></p></div>
 </div>

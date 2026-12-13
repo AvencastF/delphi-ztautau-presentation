@@ -9,9 +9,9 @@ layout: model
 <div class="cols top" style="--cols: minmax(0, 1.45fr) minmax(0, 1fr); gap: 30px; padding-top:14px">
 <SystBars />
 <div>
-<div class="rp card"><b>Statistically limited</b><p>total systematic: 0.22 to 0.27 of the statistical</p><p>total uncertainty larger by 2–4%</p></div>
+<div class="rp card"><b>Statistically limited</b><p>total systematic: <strong>0.22 to 0.27</strong> of the statistical</p><p>total uncertainty larger by <strong>2–4%</strong></p></div>
 <div class="rp card"><b>Leading sources</b><p>MC sample size</p><p><LaTeX formula="\tau" /> decay modelling: <LaTeX formula="3\pi" /> decays in the <LaTeX formula="\rho" /> class</p></div>
-<div class="rp card"><b>Treatment</b><p>28 sources, nuisance parameters in the fit</p><p>grouped here by origin</p></div>
+<div class="rp card"><b>Treatment</b><p><strong>28 sources</strong>, nuisance parameters in the fit</p><p>grouped here by origin</p></div>
 </div>
 </div>
 

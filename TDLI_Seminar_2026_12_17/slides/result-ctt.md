@@ -26,7 +26,7 @@ clicks: 1
 
 </div>
 <div>
-<div class="rp card"><b>Precision on <LaTeX formula="C_{TT}" /></b><p>4.5 times better than DELPHI 1997 (1992–1994 data)</p><p>2.4 times better than the PDG average</p></div>
+<div class="rp card"><b>Precision on <LaTeX formula="C_{TT}" /></b><p><strong>4.5 times better</strong> than DELPHI 1997 (1992–1994 data)</p><p><strong>2.4 times better</strong> than the PDG average</p></div>
 <div v-click="1">
 <PrecisionSteps />
 <p class="rline">Information on <LaTeX formula="C_{TT}" />: ×8.4 in total; factors depend on the order</p>

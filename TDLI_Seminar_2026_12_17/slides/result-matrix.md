@@ -13,8 +13,8 @@ clicks: 1
   :e="[[0.05, 0.06, 0.06], [0.06, 0.06, 0.06], [0.06, 0.06, 0.06]]" />
 <div>
 <div class="rp"><b>Diagonal correlations</b><p><LaTeX formula="C_{nn}=0.73\pm0.05" />, <LaTeX formula="C_{rr}=-0.69\pm0.06" />, <LaTeX formula="C_{kk}=1.06\pm0.06" /></p><p>SM Ref.: 0.77, −0.77, 1.00</p></div>
-<div class="rp"><b>Off-diagonal correlations</b><p>six elements, each measured to ±0.06</p><p>compatible with zero</p></div>
-<div class="rp"><b>Polarisations</b><p><LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" />; SM Ref. 0.14</p><p>transverse components: ±0.02, compatible with zero</p></div>
+<div class="rp"><b>Off-diagonal correlations</b><p>six elements, each measured to ±0.06</p><p><strong>compatible with zero</strong></p></div>
+<div class="rp"><b>Polarisations</b><p><LaTeX formula="B^+_k=0.118\pm0.025" />, <LaTeX formula="B^-_k=0.095\pm0.025" />; SM Ref. 0.14</p><p>transverse components: ±0.02, <strong>compatible with zero</strong></p></div>
 </div>
 </div>
 

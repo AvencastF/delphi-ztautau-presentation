@@ -9,8 +9,8 @@ clicks: 1
 
 <div class="cols top" style="--cols: 1.12fr 1fr; gap: 30px; padding-top:12px">
 <div>
-<div class="rp card"><b>Spin density matrix of <LaTeX formula="\tau" /> pairs: all 15 coefficients</b><p>DELPHI open data 1992–1995; 37,894 events in the fit</p><p><LaTeX formula="C_{TT}" />: 4 times more precise than DELPHI 1997</p></div>
-<div class="rp card"><b>Entanglement, steering, Bell nonlocality</b><p><LaTeX formula="\gg5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /></p><p>the first such results in a lepton pair</p></div>
+<div class="rp card"><b>Spin density matrix of <LaTeX formula="\tau" /> pairs: all 15 coefficients</b><p>DELPHI open data 1992–1995; <strong>37,894 events</strong> in the fit</p><p><LaTeX formula="C_{TT}" />: <strong>4 times more precise</strong> than DELPHI 1997</p></div>
+<div class="rp card"><b>Entanglement, steering, Bell nonlocality</b><p><LaTeX formula="\gg5\sigma" />, <LaTeX formula="8.3\sigma" />, <LaTeX formula="4.1\sigma" /> to <LaTeX formula="5.2\sigma" /></p><p><strong>the first such results</strong> in a lepton pair</p></div>
 <div class="rp card"><b>Foundation model in a precision measurement</b><p>EveNet: pretrained on LHC simulation, fine-tuned to LEP</p><p>reconstruction by the model; measurement by the fit</p></div>
 </div>
 <div v-click="1">
