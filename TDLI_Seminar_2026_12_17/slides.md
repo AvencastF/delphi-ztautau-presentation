@@ -37,6 +37,10 @@ team: Boxun Yu, Yi Chen, Chen-Hua Hsu, Shih-Chieh Hsu, Ting-Hsiang Hsu, Colby La
 
 
 ---
+src: ./slides/about.md
+---
+
+---
 src: ./slides/overview.md
 ---
 
